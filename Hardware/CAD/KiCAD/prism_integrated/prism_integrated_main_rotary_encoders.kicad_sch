@@ -1,0 +1,1073 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0485e105-1917-5b7c-97b4-dcaf7ae19b0c")
+	(paper "A3")
+	(title_block
+		(title "MAIN ROTARY ENCODERS")
+		(date "2026-10-30")
+		(rev "v0.03 PROTOTYPE")
+		(company "Stark Interests")
+		(comment 1 "PROPOSED PARTS - PENDING APPROVAL; NOT FOR FABRICATION")
+	)
+	(lib_symbols
+		(symbol "SamacSys:PEC16-4220F-S0024"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 21.59 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "PEC16-4220F-S0024"
+				(at 21.59 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "PEC164120FS0012"
+				(at 21.59 -89.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.bourns.com/pdfs/PEC16.pdf"
+				(at 21.59 -189.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Bourns Encoder 24ppr ppr 5 V dc"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "28"
+				(at 21.59 -389.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "652-PEC16-4220FS0024"
+				(at 21.59 -489.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/PEC16-4220F-S0024?qs=6FD5PBp7ZtQte%252Bg7b%2FiMUw%3D%3D"
+				(at 21.59 -589.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Bourns"
+				(at 21.59 -689.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "PEC16-4220F-S0024"
+				(at 21.59 -789.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "PEC16-4220F-S0024_1_1"
+				(rectangle
+					(start 5.08 7.62)
+					(end 20.32 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 10.16 -12.7 90)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -12.7 90)
+					(length 5.08)
+					(name "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -12.7 90)
+					(length 5.08)
+					(name "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 12.7 270)
+					(length 5.08)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 12.7 270)
+					(length 5.08)
+					(name "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys:PEC16-4220F-S0024")
+		(at 43.18 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5e0cf5e-75a0-4cfe-99b5-b32a27493b65")
+		(property "Reference" "U8"
+			(at 43.18 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PEC16-4220F-S0024"
+			(at 43.18 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "prism_integrated:PEC164120FS0012"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/pdfs/PEC16.pdf"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Bourns Encoder 24ppr ppr 5 V dc"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "28"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "652-PEC16-4220FS0024"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/PEC16-4220F-S0024?qs=6FD5PBp7ZtQte%252Bg7b%2FiMUw%3D%3D"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Bourns"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PEC16-4220F-S0024"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Approval" "SOURCE RETAINED"
+			(at 43.18 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "SourceReference" "mainboard:U8"
+			(at 43.18 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/b7ee0d75-d597-42aa-b567-b6bd9aedde27"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+		(pin "A1"
+			(uuid "1806076b-df36-581c-af05-1ab7aecb09ef")
+		)
+		(pin "B1"
+			(uuid "28c2f505-beac-5587-bd41-3249b7b5ab73")
+		)
+		(pin "C1"
+			(uuid "7f177f19-4a74-5b2c-8e90-bb2d7a643ff3")
+		)
+		(pin "D1"
+			(uuid "d2f21fc5-a737-5ed4-88d8-c6cee1263230")
+		)
+		(pin "E1"
+			(uuid "bcc8c8b3-7341-5de8-a5af-bfb6065a9d69")
+		)
+		(pin "MH1"
+			(uuid "334e6a27-8b24-5bdf-a966-a3dda949c26d")
+		)
+		(pin "MH2"
+			(uuid "6f1a673c-02d1-50d1-845b-2ceb63e002ed")
+		)
+	)
+	(symbol
+		(lib_id "SamacSys:PEC16-4220F-S0024")
+		(at 114.3 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "faa35204-62e0-4a8c-a583-b9e7ef4dbcaa")
+		(property "Reference" "U3"
+			(at 114.3 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PEC16-4220F-S0024"
+			(at 114.3 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "prism_integrated:PEC164120FS0012"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/pdfs/PEC16.pdf"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Bourns Encoder 24ppr ppr 5 V dc"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "28"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "652-PEC16-4220FS0024"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/PEC16-4220F-S0024?qs=6FD5PBp7ZtQte%252Bg7b%2FiMUw%3D%3D"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Bourns"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PEC16-4220F-S0024"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Approval" "SOURCE RETAINED"
+			(at 114.3 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "SourceReference" "mainboard:U3"
+			(at 114.3 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/b7ee0d75-d597-42aa-b567-b6bd9aedde27"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+		(pin "A1"
+			(uuid "b8152f0f-d692-5527-b4c8-a4f9d604d7c8")
+		)
+		(pin "B1"
+			(uuid "2b6e2f7f-22d3-5cc2-97da-cc2ddeb2e0b1")
+		)
+		(pin "C1"
+			(uuid "2762904c-caeb-5e6b-b564-70841ab38119")
+		)
+		(pin "D1"
+			(uuid "bafcc99a-4b33-59e3-a3e0-c35909a6cd1d")
+		)
+		(pin "E1"
+			(uuid "0547ce42-f476-5438-89f0-94f05a6a9160")
+		)
+		(pin "MH1"
+			(uuid "d7e3c3f3-e185-5088-b05d-e1c78eaa8cbf")
+		)
+		(pin "MH2"
+			(uuid "607d7e7b-7733-5ca7-8750-4e145525ffdf")
+		)
+	)
+	(text "INTEGRATION REVIEW: proposed replacements require BOM approval."
+		(at 210.0 257 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+		(uuid "5918e451-959b-433a-bd90-02fecf7c4990")
+	)
+	(wire
+		(pts
+			(xy 53.34 66.04)
+			(xy 53.34 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60486408-e003-4f28-b480-c8f54928927e")
+	)
+	(global_label "ENC2_A"
+		(shape passive)
+		(at 53.34 68.58 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "9bfd3ed8-74a1-418e-ba93-b62650959b93")
+		(property "Intersheetrefs" ""
+			(at 53.34 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55.88 66.04)
+			(xy 55.88 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa35b14-3b58-4760-99a0-8d37437dd418")
+	)
+	(global_label "ENC2_B"
+		(shape passive)
+		(at 55.88 68.58 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "7458e6da-2e17-45eb-ae88-5d5716998700")
+		(property "Intersheetrefs" ""
+			(at 55.88 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 58.42 66.04)
+			(xy 58.42 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e77e803-5530-4846-bdc5-84ac65b69a45")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 58.42 68.58 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "94987208-2c85-492f-884b-51ec463f847a")
+		(property "Intersheetrefs" ""
+			(at 58.42 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 53.34 40.64)
+			(xy 53.34 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d6dd74b-ee26-47b5-93b0-26cbd80c82ea")
+	)
+	(global_label "ENC2_SW"
+		(shape passive)
+		(at 53.34 38.1 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "2af28793-c3a2-4303-9150-157733607a98")
+		(property "Intersheetrefs" ""
+			(at 53.34 38.1 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55.88 40.64)
+			(xy 55.88 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6190e2fd-d55c-48a2-9694-b8fd6239890a")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 55.88 38.1 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "8009856a-de21-4879-8342-a7425d593e03")
+		(property "Intersheetrefs" ""
+			(at 55.88 38.1 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 53.34)
+			(xy 40.64 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87a481c2-0329-457b-8b39-b36eddd0e86a")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 40.64 53.34 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "818bff6d-3616-4397-9bbc-f9145f9ec24a")
+		(property "Intersheetrefs" ""
+			(at 40.64 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 68.58 53.34)
+			(xy 71.12 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64587a00-2c0c-4246-ae52-6ce3464bae93")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 71.12 53.34 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "6e864391-868f-47c7-ad50-2a03fa8a8546")
+		(property "Intersheetrefs" ""
+			(at 71.12 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 124.46 66.04)
+			(xy 124.46 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "259d3247-82b2-4895-8cca-fcf909112f55")
+	)
+	(global_label "ENC1_A"
+		(shape passive)
+		(at 124.46 68.58 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "8af1090f-b75c-49ee-b085-479545dc6eb5")
+		(property "Intersheetrefs" ""
+			(at 124.46 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.0 66.04)
+			(xy 127.0 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec657ebc-0926-466a-84d6-bec6b4f37eed")
+	)
+	(global_label "ENC1_B"
+		(shape passive)
+		(at 127.0 68.58 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "fb2b4a3b-ab0b-449d-9e0e-67c096058b6e")
+		(property "Intersheetrefs" ""
+			(at 127.0 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 129.54 66.04)
+			(xy 129.54 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f07a46-34a7-4c48-bf4d-b387652f4aa6")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 129.54 68.58 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "04d60c87-dbe6-4156-96f7-e05206b05e6d")
+		(property "Intersheetrefs" ""
+			(at 129.54 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 124.46 40.64)
+			(xy 124.46 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dadf9a3c-5229-4c1f-9c19-ca2ee9038f28")
+	)
+	(global_label "ENC1_SW"
+		(shape passive)
+		(at 124.46 38.1 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "7a7c68b7-f7a1-4712-9a10-ef8cc44ae2b3")
+		(property "Intersheetrefs" ""
+			(at 124.46 38.1 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.0 40.64)
+			(xy 127.0 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc8bf8ad-e2f7-4d96-9a21-02bcf9d66e98")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 127.0 38.1 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d6282e0c-39e1-41b3-aa97-71f237b3d644")
+		(property "Intersheetrefs" ""
+			(at 127.0 38.1 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 114.3 53.34)
+			(xy 111.76 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb3fe77-dc3f-4a6e-bb52-67da5b91c7a0")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 111.76 53.34 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "93026fba-80cc-4b8f-862a-8a777f89984d")
+		(property "Intersheetrefs" ""
+			(at 111.76 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 139.7 53.34)
+			(xy 142.24 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06016e37-7283-4e8b-b84f-a33700e86c47")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 142.24 53.34 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "acf96bdb-ec90-4085-a86d-406d3bd88e9d")
+		(property "Intersheetrefs" ""
+			(at 142.24 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+)

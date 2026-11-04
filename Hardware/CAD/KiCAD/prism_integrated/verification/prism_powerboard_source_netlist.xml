@@ -1,0 +1,2189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>E:\Projects\PRISM\Hardware\CAD\KiCAD\prism_powerboard\prism_powerboard.kicad_sch</source>
+    <date>2026-10-02T23:42:28</date>
+    <tool>Eeschema 10.0.2</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>prism_powerboard.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>prism_powerboard_lp87564w_buck_regulator.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/STM32G031 Controller/" tstamps="/b034b59f-81b0-4395-9c56-0258adc1e6aa/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>prism_powerboard_stm32g031_controller.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/MAX17048 Fuel Gauge/" tstamps="/fd678644-5a4c-4cf5-a663-86572bee62d2/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>prism_powerboard_max17048_fuel_gauge.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>prism_powerboard_bq25895_battery_charger.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/USB-C Power Input/" tstamps="/e87287bd-1251-4d75-a949-70cab8f293ec/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>prism_powerboard_usb_c_input.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C14">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor - X7R or X7T</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor - X7R or X7T</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>2d676841-fbff-4cf2-be49-98cbe6d5304c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>5fae5379-588d-403f-bcc5-fec495624431</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>6d985b7b-23b9-4e12-bb7d-26aa59ee0982</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>5276a4fc-9a7d-4fd5-b97d-b3e3cfb033e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>127995bc-37dd-4574-b9bc-dd434ee7ed08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>1edd6b68-ce01-44da-856d-9c208c012429</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>b4af5202-67bf-4d4b-b5e8-cea060d496dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_01005_0402Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_01005_0402Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>c6643e7e-ae7b-4c2e-8ba4-e4fd4d0cd148</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0201_0603Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>d72af76e-d29b-4fda-a1c5-fc5603e01436</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>a239c085-137a-47ad-943d-d1f1832cb2a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C44">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>94535545-9a65-4f9b-b5b8-b64e5b4d74ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C45">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>588fd107-7c40-4971-afa8-58606d26f57c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C46">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>0a27ad12-56b3-4350-8089-669c82c33e25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C47">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>81c12aaa-a108-4cb6-b6b8-94ef28154a7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC2">
+      <value>LP87564WRNFTQ1</value>
+      <footprint>LP87564RNFRQ1:RNF0026C</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/LP87561-Q1</datasheet>
+      <description>Four-phase 16-A buck converter with integrated switches</description>
+      <fields>
+        <field name="Height">0.9</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">LP875610RNFTQ1</field>
+        <field name="Mouser Part Number">595-LP875610RNFTQ1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LP875610RNFTQ1?qs=gZXFycFWdANDzNJ%2FVznnWQ%3D%3D</field>
+        <field name="Arrow Part Number"/>
+        <field name="Arrow Price/Stock"/>
+        <field name="Footprint">LP87564RNFRQ1:RNF0026C</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/LP87561-Q1</field>
+        <field name="Description">Four-phase 16-A buck converter with integrated switches</field>
+      </fields>
+      <libsource lib="SamacSys" part="LP875610RNFTQ1" description="Four-phase 16-A buck converter with integrated switches"/>
+      <property name="Height" value="0.9"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="LP875610RNFTQ1"/>
+      <property name="Mouser Part Number" value="595-LP875610RNFTQ1"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LP875610RNFTQ1?qs=gZXFycFWdANDzNJ%2FVznnWQ%3D%3D"/>
+      <property name="Arrow Part Number" value=""/>
+      <property name="Arrow Price/Stock" value=""/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>05bb0fb5-dd7f-47bf-97fd-f874343068df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="9"/>
+            <pin num="13"/>
+            <pin num="26"/>
+            <pin num="22"/>
+            <pin num="18"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="16"/>
+            <pin num="7"/>
+            <pin num="15"/>
+            <pin num="2"/>
+            <pin num="10"/>
+            <pin num="8"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="25"/>
+            <pin num="1"/>
+            <pin num="23"/>
+            <pin num="21"/>
+            <pin num="4"/>
+            <pin num="17"/>
+            <pin num="24"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L5">
+      <value>0.47uH</value>
+      <footprint>Inductor_SMD:L_Vishay_IHLP-1616</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Vishay_IHLP-1616</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>80938b38-7786-42f5-8d10-a11d8cf4bd24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L6">
+      <value>0.47uH</value>
+      <footprint>Inductor_SMD:L_Vishay_IHLP-1616</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Vishay_IHLP-1616</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>311a32cd-17f4-4397-b096-4fc69600b2d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L7">
+      <value>0.47uH</value>
+      <footprint>Inductor_SMD:L_Vishay_IHLP-1616</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Vishay_IHLP-1616</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>311dbc60-0990-48e2-b101-51f48c7163bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L8">
+      <value>0.47uH</value>
+      <footprint>Inductor_SMD:L_Vishay_IHLP-1616</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Vishay_IHLP-1616</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>858e00e3-5cb5-403b-a865-021086bda07a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="LP87564W Buck Regulator"/>
+      <property name="Sheetfile" value="prism_powerboard_lp87564w_buck_regulator.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/LP87564W Buck Regulator/" tstamps="/c8aeb594-0349-4010-87c2-8307b4d58cb8/"/>
+      <tstamps>6c571362-018f-439b-b11b-598f11a1c9c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>STM32G031F6Px</value>
+      <footprint>Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/stm32g031f6.pdf</datasheet>
+      <description>STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 1.7-3.6V, 18 GPIO, TSSOP20</description>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/stm32g031f6.pdf</field>
+        <field name="Description">STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 1.7-3.6V, 18 GPIO, TSSOP20</field>
+      </fields>
+      <libsource lib="MCU_ST_STM32G0" part="STM32G031F6Px" description="STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 1.7-3.6V, 18 GPIO, TSSOP20"/>
+      <property name="Sheetname" value="STM32G031 Controller"/>
+      <property name="Sheetfile" value="prism_powerboard_stm32g031_controller.kicad_sch"/>
+      <property name="ki_keywords" value="Arm Cortex-M0+ STM32G0 STM32G0x1"/>
+      <property name="ki_fp_filters" value="TSSOP*4.4x6.5mm*P0.65mm*"/>
+      <sheetpath names="/STM32G031 Controller/" tstamps="/b034b59f-81b0-4395-9c56-0258adc1e6aa/"/>
+      <tstamps>4dcda619-75fa-4a81-8780-515fc7ec8c01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="20"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>AMS1117-1.8</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>http://www.advanced-monolithic.com/pdf/ds1117.pdf</datasheet>
+      <description>1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
+        <field name="Description">1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="AMS1117-1.8" description="1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223"/>
+      <property name="Sheetname" value="STM32G031 Controller"/>
+      <property name="Sheetfile" value="prism_powerboard_stm32g031_controller.kicad_sch"/>
+      <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
+      <property name="ki_fp_filters" value="SOT?223*TabPin2*"/>
+      <sheetpath names="/STM32G031 Controller/" tstamps="/b034b59f-81b0-4395-9c56-0258adc1e6aa/"/>
+      <tstamps>c479e446-93d3-4c7e-9c22-7a4e9995f112</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MAX17048 Fuel Gauge"/>
+      <property name="Sheetfile" value="prism_powerboard_max17048_fuel_gauge.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MAX17048 Fuel Gauge/" tstamps="/fd678644-5a4c-4cf5-a663-86572bee62d2/"/>
+      <tstamps>39469dad-53d1-4179-9e4a-3520d2bb462a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="MAX17048 Fuel Gauge"/>
+      <property name="Sheetfile" value="prism_powerboard_max17048_fuel_gauge.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MAX17048 Fuel Gauge/" tstamps="/fd678644-5a4c-4cf5-a663-86572bee62d2/"/>
+      <tstamps>01327523-c4c1-4fbb-839e-5f45b9aada02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>MAX17048G+T10</value>
+      <footprint>MAX17048G:21-0168E_T822-3_MXM</footprint>
+      <datasheet>MAX17048G+T10</datasheet>
+      <fields>
+        <field name="Footprint">MAX17048G:21-0168E_T822-3_MXM</field>
+        <field name="Datasheet">MAX17048G+T10</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="2026-07-07_23-39-17" part="MAX17048G+T10" description=""/>
+      <property name="Sheetname" value="MAX17048 Fuel Gauge"/>
+      <property name="Sheetfile" value="prism_powerboard_max17048_fuel_gauge.kicad_sch"/>
+      <property name="ki_keywords" value="MAX17048G+T10"/>
+      <property name="ki_fp_filters" value="21-0168E_T822-3_MXM 21-0168E_T822-3_MXM-M 21-0168E_T822-3_MXM-L"/>
+      <sheetpath names="/MAX17048 Fuel Gauge/" tstamps="/fd678644-5a4c-4cf5-a663-86572bee62d2/"/>
+      <tstamps>7c7a1441-849a-4cc5-bdbd-7c47e2fd0213</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>4b50ec0d-895f-479f-8091-ad3db37414b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>47nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>66216f08-6d60-45ff-b36b-1185eabc9897</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>2a511dae-6d56-440b-8b58-ad2c543649d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>31a74650-5e53-4244-88fc-87595160c95d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>4bd77a7b-d248-4540-b2a4-caca5debc92f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>106b7665-b756-47aa-9df8-ea26d904de95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>af486ca6-74fc-4235-8f5e-04d4c53c7983</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>beadf6b7-2d8b-4f9c-85c5-5cac02fe919a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>2.2uH</value>
+      <footprint>Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>4efaf395-cb39-458a-a278-87f428a43ad3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>b6d3c989-b577-4711-8eb3-0e5d705e6bf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>eb645818-053e-4031-b16a-a3617dfddedf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>e1ceb518-9c0f-4898-85ab-149a4169149c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>1ce45625-1b37-4fac-8924-a673e13c4338</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>62165f02-c615-4dd4-ae69-149390347777</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>7f2b8c0f-d6a3-4e04-b5e6-31ea2b6187fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>5.23k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>19ed0b6d-87eb-421b-ad93-d75f7a69c3b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>30.1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>f48374dd-d18b-404a-8e1b-8d2f1cde6b46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>260</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>1d6d838c-b045-4649-bbd8-759fad76b2b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>e82bddb8-9598-47a7-8f33-2ec42afd2780</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>387141e8-3fa4-4dab-8d31-39d00e330ed4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TH1">
+      <value>Thermistor_NTC_10k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical</footprint>
+      <description>Temperature dependent resistor, negative temperature coefficient</description>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Temperature dependent resistor, negative temperature coefficient</field>
+      </fields>
+      <libsource lib="Device" part="Thermistor_NTC" description="Temperature dependent resistor, negative temperature coefficient"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="thermistor NTC resistor sensor RTD"/>
+      <property name="ki_fp_filters" value="R_* RV_*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>90e4ab59-947e-456b-aa94-e446c10db4a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>BQ25895RTW</value>
+      <footprint>BQ25895:RTW0024H</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/bq25895.pdf</datasheet>
+      <description>I2C Controlled Single Cell (Li-Ion / Li-Polymer) 5A Fast Charger with MaxCharge, USB BC1.2 Detection, 3.9..14V VBUS, 3.840..4.608V charge voltage range, 1.5 MHz (buck mode) and 500 kHz /1.5 MHz (boost mode), WQFN-24</description>
+      <fields>
+        <field name="Footprint">BQ25895:RTW0024H</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25895.pdf</field>
+        <field name="Description">I2C Controlled Single Cell (Li-Ion / Li-Polymer) 5A Fast Charger with MaxCharge, USB BC1.2 Detection, 3.9..14V VBUS, 3.840..4.608V charge voltage range, 1.5 MHz (buck mode) and 500 kHz /1.5 MHz (boost mode), WQFN-24</field>
+      </fields>
+      <libsource lib="Battery_Management" part="BQ25895RTW" description="I2C Controlled Single Cell (Li-Ion / Li-Polymer) 5A Fast Charger with MaxCharge, USB BC1.2 Detection, 3.9..14V VBUS, 3.840..4.608V charge voltage range, 1.5 MHz (buck mode) and 500 kHz /1.5 MHz (boost mode), WQFN-24"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="1-cell Battery-Charger Power-Path-Management OTG"/>
+      <property name="ki_fp_filters" value="*WQFN*4x4mm*P0.5mm*EP2.7*x2.7*mm*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>94224074-efaf-4ab2-b657-25c0219739eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="12"/>
+            <pin num="10"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="25"/>
+            <pin num="4"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="22"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>BQ297xy</value>
+      <footprint>Package_SON:WSON-6_1.5x1.5mm_P0.5mm</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/bq2970.pdf</datasheet>
+      <description>Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries</description>
+      <fields>
+        <field name="Footprint">Package_SON:WSON-6_1.5x1.5mm_P0.5mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq2970.pdf</field>
+        <field name="Description">Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries</field>
+      </fields>
+      <libsource lib="Battery_Management" part="BQ297xy" description="Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries"/>
+      <property name="Sheetname" value="BQ25895 Battery Charger"/>
+      <property name="Sheetfile" value="prism_powerboard_bq25895_battery_charger.kicad_sch"/>
+      <property name="ki_keywords" value="protection Li-Ion Li-Pol"/>
+      <property name="ki_fp_filters" value="WSON*1.5x1.5mm*P0.5mm*"/>
+      <sheetpath names="/BQ25895 Battery Charger/" tstamps="/bc6ed191-e146-462d-990e-a6d332793a8f/"/>
+      <tstamps>914d6987-1dd8-4124-bc10-82087f7b3122</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>UJ32-21-C-H-G-HMT-LT-P24-TR</value>
+      <footprint>LIB_UJ32-21-C-H-G-HMT-LT-P24-TR:UJ3221CHGHMTLTP24TR</footprint>
+      <datasheet>https://www.sameskydevices.com/product/resource/uj32-21-c-h-g-hmt-lt-p24-tr.pdf</datasheet>
+      <description>Type C, USB 3.2 Gen 2x1, 10 Gbps, 20 Vdc, 5 A, Horizontal, Hybrid Mount, Long Anchor Pins, Hybrid Contacts, Gold Flash, 24 Pins, USB Receptacle</description>
+      <fields>
+        <field name="Height">3.51</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Manufacturer_Name">Same Sky</field>
+        <field name="Manufacturer_Part_Number">UJ32-21-C-H-G-HMT-LT-P24-TR</field>
+        <field name="Footprint">LIB_UJ32-21-C-H-G-HMT-LT-P24-TR:UJ3221CHGHMTLTP24TR</field>
+        <field name="Datasheet">https://www.sameskydevices.com/product/resource/uj32-21-c-h-g-hmt-lt-p24-tr.pdf</field>
+        <field name="Description">Type C, USB 3.2 Gen 2x1, 10 Gbps, 20 Vdc, 5 A, Horizontal, Hybrid Mount, Long Anchor Pins, Hybrid Contacts, Gold Flash, 24 Pins, USB Receptacle</field>
+      </fields>
+      <libsource lib="SamacSys" part="UJ32-21-C-H-G-HMT-LT-P24-TR" description="Type C, USB 3.2 Gen 2x1, 10 Gbps, 20 Vdc, 5 A, Horizontal, Hybrid Mount, Long Anchor Pins, Hybrid Contacts, Gold Flash, 24 Pins, USB Receptacle"/>
+      <property name="Height" value="3.51"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Manufacturer_Name" value="Same Sky"/>
+      <property name="Manufacturer_Part_Number" value="UJ32-21-C-H-G-HMT-LT-P24-TR"/>
+      <property name="Sheetname" value="USB-C Power Input"/>
+      <property name="Sheetfile" value="prism_powerboard_usb_c_input.kicad_sch"/>
+      <sheetpath names="/USB-C Power Input/" tstamps="/e87287bd-1251-4d75-a949-70cab8f293ec/"/>
+      <tstamps>d8f0f2a2-7ec6-4a14-b64e-bc0fb8852c4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A2"/>
+            <pin num="A3"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A10"/>
+            <pin num="A11"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B2"/>
+            <pin num="B3"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B10"/>
+            <pin num="B11"/>
+            <pin num="B12"/>
+            <pin num="MH1"/>
+            <pin num="MH2"/>
+            <pin num="MH3"/>
+            <pin num="MH4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="2026-07-07_23-39-17" part="MAX17048G+T10">
+      <docs>MAX17048G+T10</docs>
+      <footprints>
+        <fp>21-0168E_T822-3_MXM</fp>
+        <fp>21-0168E_T822-3_MXM-M</fp>
+        <fp>21-0168E_T822-3_MXM-L</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX17048G+T10</field>
+        <field name="Footprint">21-0168E_T822-3_MXM</field>
+        <field name="Datasheet">MAX17048G+T10</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CTG" type="unspecified"/>
+        <pin num="2" name="CELL" type="unspecified"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="*ALRT" type="output"/>
+        <pin num="6" name="QSTRT" type="input"/>
+        <pin num="7" name="SCL" type="input"/>
+        <pin num="8" name="SDA" type="bidirectional"/>
+        <pin num="9" name="EPAD" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="Battery_Management" part="BQ25895RTW">
+      <description>I2C Controlled Single Cell (Li-Ion / Li-Polymer) 5A Fast Charger with MaxCharge, USB BC1.2 Detection, 3.9..14V VBUS, 3.840..4.608V charge voltage range, 1.5 MHz (buck mode) and 500 kHz /1.5 MHz (boost mode), WQFN-24</description>
+      <docs>http://www.ti.com/lit/ds/symlink/bq25895.pdf</docs>
+      <footprints>
+        <fp>*WQFN*4x4mm*P0.5mm*EP2.7*x2.7*mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ25895RTW</field>
+        <field name="Footprint">Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25895.pdf</field>
+        <field name="Description">I2C Controlled Single Cell (Li-Ion / Li-Polymer) 5A Fast Charger with MaxCharge, USB BC1.2 Detection, 3.9..14V VBUS, 3.840..4.608V charge voltage range, 1.5 MHz (buck mode) and 500 kHz /1.5 MHz (boost mode), WQFN-24</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_in"/>
+        <pin num="2" name="D+" type="bidirectional"/>
+        <pin num="3" name="D-" type="bidirectional"/>
+        <pin num="4" name="STAT" type="open_collector"/>
+        <pin num="5" name="SCL" type="input"/>
+        <pin num="6" name="SDA" type="bidirectional"/>
+        <pin num="7" name="~{INT}" type="open_collector"/>
+        <pin num="8" name="OTG" type="input"/>
+        <pin num="9" name="~{CE}" type="input"/>
+        <pin num="10" name="ILIM" type="passive"/>
+        <pin num="11" name="TS" type="passive"/>
+        <pin num="12" name="~{QON}" type="input"/>
+        <pin num="13" name="BAT" type="passive"/>
+        <pin num="14" name="BAT" type="passive"/>
+        <pin num="15" name="SYS" type="passive"/>
+        <pin num="16" name="SYS" type="passive"/>
+        <pin num="17" name="PGND" type="power_in"/>
+        <pin num="18" name="PGND" type="passive"/>
+        <pin num="19" name="SW" type="power_out"/>
+        <pin num="20" name="SW" type="passive"/>
+        <pin num="21" name="BTST" type="passive"/>
+        <pin num="22" name="REGN" type="power_out"/>
+        <pin num="23" name="PMID" type="power_out"/>
+        <pin num="24" name="DSEL" type="open_collector"/>
+        <pin num="25" name="PGND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Battery_Management" part="BQ297xy">
+      <description>Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries</description>
+      <docs>http://www.ti.com/lit/ds/symlink/bq2970.pdf</docs>
+      <footprints>
+        <fp>WSON*1.5x1.5mm*P0.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ297xy</field>
+        <field name="Footprint">Package_SON:WSON-6_1.5x1.5mm_P0.5mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq2970.pdf</field>
+        <field name="Description">Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="Cout" type="output"/>
+        <pin num="3" name="Dout" type="output"/>
+        <pin num="4" name="VSS" type="power_in"/>
+        <pin num="5" name="BAT" type="input"/>
+        <pin num="6" name="V-" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Thermistor_NTC">
+      <description>Temperature dependent resistor, negative temperature coefficient</description>
+      <footprints>
+        <fp>R_*</fp>
+        <fp>RV_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TH</field>
+        <field name="Value">Thermistor_NTC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Temperature dependent resistor, negative temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MCU_ST_STM32G0" part="STM32G031F6Px">
+      <description>STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 1.7-3.6V, 18 GPIO, TSSOP20</description>
+      <docs>https://www.st.com/resource/en/datasheet/stm32g031f6.pdf</docs>
+      <footprints>
+        <fp>TSSOP*4.4x6.5mm*P0.65mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">STM32G031F6Px</field>
+        <field name="Footprint">Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/stm32g031f6.pdf</field>
+        <field name="Description">STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 1.7-3.6V, 18 GPIO, TSSOP20</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PB7/PB8" type="bidirectional"/>
+        <pin num="2" name="PB9/PC14" type="bidirectional"/>
+        <pin num="3" name="PC15" type="bidirectional"/>
+        <pin num="4" name="VDD" type="power_in"/>
+        <pin num="5" name="VSS" type="power_in"/>
+        <pin num="6" name="PF2" type="bidirectional"/>
+        <pin num="7" name="PA0" type="bidirectional"/>
+        <pin num="8" name="PA1" type="bidirectional"/>
+        <pin num="9" name="PA2" type="bidirectional"/>
+        <pin num="10" name="PA3" type="bidirectional"/>
+        <pin num="11" name="PA4" type="bidirectional"/>
+        <pin num="12" name="PA5" type="bidirectional"/>
+        <pin num="13" name="PA6" type="bidirectional"/>
+        <pin num="14" name="PA7" type="bidirectional"/>
+        <pin num="15" name="PA8/PB0/PB1/PB2" type="bidirectional"/>
+        <pin num="16" name="PA9/PA11" type="bidirectional"/>
+        <pin num="17" name="PA10/PA12" type="bidirectional"/>
+        <pin num="18" name="PA13" type="bidirectional"/>
+        <pin num="19" name="PA14/PA15" type="bidirectional"/>
+        <pin num="20" name="PB3/PB4/PB5/PB6" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="AMS1117-1.8">
+      <description>1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</description>
+      <docs>http://www.advanced-monolithic.com/pdf/ds1117.pdf</docs>
+      <footprints>
+        <fp>SOT?223*TabPin2*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AMS1117-1.8</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
+        <field name="Description">1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys" part="LP875610RNFTQ1">
+      <description>Four-phase 16-A buck converter with integrated switches</description>
+      <docs>http://www.ti.com/lit/gpn/LP87561-Q1</docs>
+      <fields>
+        <field name="Reference">IC1</field>
+        <field name="Value">LP875610RNFTQ1</field>
+        <field name="Footprint">LP87524TRNFRQ1</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/LP87561-Q1</field>
+        <field name="Description">Four-phase 16-A buck converter with integrated switches</field>
+        <field name="Height">0.9</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">LP875610RNFTQ1</field>
+        <field name="Mouser Part Number">595-LP875610RNFTQ1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LP875610RNFTQ1?qs=gZXFycFWdANDzNJ%2FVznnWQ%3D%3D</field>
+        <field name="Arrow Part Number"/>
+        <field name="Arrow Price/Stock"/>
+      </fields>
+      <pins>
+        <pin num="1" name="FB_B2_1" type="passive"/>
+        <pin num="2" name="EN3" type="passive"/>
+        <pin num="3" name="CLKIN" type="passive"/>
+        <pin num="4" name="AGND_1" type="passive"/>
+        <pin num="5" name="SCL" type="passive"/>
+        <pin num="6" name="SDA" type="passive"/>
+        <pin num="7" name="EN1" type="passive"/>
+        <pin num="8" name="FB_B0_1" type="passive"/>
+        <pin num="9" name="VIN_B0" type="passive"/>
+        <pin num="10" name="SW_B0" type="passive"/>
+        <pin num="11" name="PGND_B01" type="passive"/>
+        <pin num="12" name="SW_B1" type="passive"/>
+        <pin num="13" name="VIN_B1" type="passive"/>
+        <pin num="14" name="FB_B1_1" type="passive"/>
+        <pin num="15" name="EN2" type="passive"/>
+        <pin num="16" name="PGOOD" type="passive"/>
+        <pin num="17" name="AGND_2" type="passive"/>
+        <pin num="18" name="VANA" type="passive"/>
+        <pin num="19" name="NINT" type="passive"/>
+        <pin num="20" name="NRST" type="passive"/>
+        <pin num="21" name="FB_B3_1" type="passive"/>
+        <pin num="22" name="VIN_B3" type="passive"/>
+        <pin num="23" name="SW_B3" type="passive"/>
+        <pin num="24" name="PGND_B23" type="passive"/>
+        <pin num="25" name="SW_B2" type="passive"/>
+        <pin num="26" name="VIN_B2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys" part="UJ32-21-C-H-G-HMT-LT-P24-TR">
+      <description>Type C, USB 3.2 Gen 2x1, 10 Gbps, 20 Vdc, 5 A, Horizontal, Hybrid Mount, Long Anchor Pins, Hybrid Contacts, Gold Flash, 24 Pins, USB Receptacle</description>
+      <docs>https://www.sameskydevices.com/product/resource/uj32-21-c-h-g-hmt-lt-p24-tr.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">UJ32-21-C-H-G-HMT-LT-P24-TR</field>
+        <field name="Footprint">UJ3221CHGHMTLTP24TR</field>
+        <field name="Datasheet">https://www.sameskydevices.com/product/resource/uj32-21-c-h-g-hmt-lt-p24-tr.pdf</field>
+        <field name="Description">Type C, USB 3.2 Gen 2x1, 10 Gbps, 20 Vdc, 5 A, Horizontal, Hybrid Mount, Long Anchor Pins, Hybrid Contacts, Gold Flash, 24 Pins, USB Receptacle</field>
+        <field name="Height">3.51</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Manufacturer_Name">Same Sky</field>
+        <field name="Manufacturer_Part_Number">UJ32-21-C-H-G-HMT-LT-P24-TR</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND_1" type="passive"/>
+        <pin num="A2" name="SSTXP1" type="passive"/>
+        <pin num="A3" name="SSTXN1" type="passive"/>
+        <pin num="A4" name="VBUS_1" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="DP1" type="passive"/>
+        <pin num="A7" name="DN1" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS_2" type="passive"/>
+        <pin num="A10" name="SSRXN2" type="passive"/>
+        <pin num="A11" name="SSRXP2" type="passive"/>
+        <pin num="A12" name="GND_2" type="passive"/>
+        <pin num="B1" name="GND_3" type="passive"/>
+        <pin num="B2" name="SSTXP2" type="passive"/>
+        <pin num="B3" name="SSTXN2" type="passive"/>
+        <pin num="B4" name="VBUS_3" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="DP2" type="passive"/>
+        <pin num="B7" name="DN2" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS_4" type="passive"/>
+        <pin num="B10" name="SSRXN1" type="passive"/>
+        <pin num="B11" name="SSRXP1" type="passive"/>
+        <pin num="B12" name="GND_4" type="passive"/>
+        <pin num="MH1" name="MH1" type="passive"/>
+        <pin num="MH2" name="MH2" type="passive"/>
+        <pin num="MH3" name="MH3" type="passive"/>
+        <pin num="MH4" name="MH4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="AO3400A">
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <docs>http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3400A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="2026-07-07_23-39-17">
+      <uri>${KIPRJMOD}/prism_powerboard_max17048g_t10_symbols.kicad_sym</uri>
+    </library>
+    <library logical="Battery_Management">
+      <uri>${KICAD9_SYMBOL_DIR}/Battery_Management.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD9_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="MCU_ST_STM32G0">
+      <uri>${KICAD9_SYMBOL_DIR}/MCU_ST_STM32G0.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>${KICAD9_SYMBOL_DIR}/Regulator_Linear.kicad_sym</uri>
+    </library>
+    <library logical="SamacSys">
+      <uri>${KIPRJMOD}/prism_powerboard_samacsys_symbols.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD9_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+1V8" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="+BATT" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U2" pin="13" pinfunction="BAT_13" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="BAT_14" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="CELL_2" pintype="unspecified"/>
+      <node ref="U4" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="VI_3" pintype="power_in"/>
+    </net>
+    <net code="3" name="-BATT" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="VSS_4" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+    </net>
+    <net code="4" name="ALRT_GAUGE" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="*ALRT_5" pintype="output"/>
+    </net>
+    <net code="5" name="CE_CHRG" class="Default">
+      <node ref="U1" pin="15" pinfunction="PA8/PB0/PB1/PB2_15" pintype="bidirectional"/>
+      <node ref="U2" pin="9" pinfunction="~{CE}_9" pintype="input"/>
+    </net>
+    <net code="6" name="CLK_IN_PS" class="Default">
+      <node ref="IC2" pin="3" pinfunction="CLKIN_3" pintype="passive"/>
+    </net>
+    <net code="7" name="EN1" class="Default">
+      <node ref="IC2" pin="7" pinfunction="EN1_7" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="PA9/PA11_16" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="EN2" class="Default">
+      <node ref="IC2" pin="15" pinfunction="EN2_15" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="PC15_3" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="EN3" class="Default">
+      <node ref="IC2" pin="2" pinfunction="EN3_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="PB9/PC14_2" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="FB_B0" class="Default">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="IC2" pin="8" pinfunction="FB_B0_1_8" pintype="passive"/>
+      <node ref="L5" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="11" name="FB_B1" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="IC2" pin="14" pinfunction="FB_B1_1_14" pintype="passive"/>
+      <node ref="L6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="12" name="FB_B2" class="Default">
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="C45" pin="1" pintype="passive"/>
+      <node ref="IC2" pin="1" pinfunction="FB_B2_1_1" pintype="passive"/>
+      <node ref="L7" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="13" name="FB_B3" class="Default">
+      <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="C47" pin="1" pintype="passive"/>
+      <node ref="IC2" pin="21" pinfunction="FB_B3_1_21" pintype="passive"/>
+      <node ref="L8" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="14" name="GND" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="C44" pin="2" pintype="passive"/>
+      <node ref="C45" pin="2" pintype="passive"/>
+      <node ref="C46" pin="2" pintype="passive"/>
+      <node ref="C47" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="IC2" pin="11" pinfunction="PGND_B01_11" pintype="passive"/>
+      <node ref="IC2" pin="17" pinfunction="AGND_2_17" pintype="passive"/>
+      <node ref="IC2" pin="24" pinfunction="PGND_B23_24" pintype="passive"/>
+      <node ref="IC2" pin="4" pinfunction="AGND_1_4" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_1_A1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="TH1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VSS_5" pintype="power_in"/>
+      <node ref="U2" pin="17" pinfunction="PGND_17" pintype="power_in"/>
+      <node ref="U2" pin="18" pinfunction="PGND_18" pintype="passive"/>
+      <node ref="U2" pin="25" pinfunction="PGND_25" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="OTG_8" pintype="input"/>
+      <node ref="U4" pin="1" pinfunction="CTG_1" pintype="unspecified"/>
+      <node ref="U4" pin="6" pinfunction="QSTRT_6" pintype="input"/>
+      <node ref="U4" pin="9" pinfunction="EPAD_9" pintype="unspecified"/>
+    </net>
+    <net code="15" name="I2C_SCL_1V8" class="Default">
+      <node ref="IC2" pin="5" pinfunction="SCL_5" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="PB3/PB4/PB5/PB6_20" pintype="bidirectional"/>
+      <node ref="U2" pin="5" pinfunction="SCL_5" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="SCL_7" pintype="input"/>
+    </net>
+    <net code="16" name="I2C_SDA_1V8" class="Default">
+      <node ref="IC2" pin="6" pinfunction="SDA_6" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="PB7/PB8_1" pintype="bidirectional"/>
+      <node ref="U2" pin="6" pinfunction="SDA_6" pintype="bidirectional"/>
+      <node ref="U4" pin="8" pinfunction="SDA_8" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="INT_CHRG" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="PA10/PA12_17" pintype="bidirectional"/>
+      <node ref="U2" pin="7" pinfunction="~{INT}_7" pintype="open_collector"/>
+    </net>
+    <net code="18" name="INT_PMIC" class="Default">
+      <node ref="U1" pin="12" pinfunction="PA5_12" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="NC" class="Default">
+      <node ref="U2" pin="12" pinfunction="~{QON}_12" pintype="input"/>
+      <node ref="U2" pin="24" pinfunction="DSEL_24" pintype="open_collector"/>
+    </net>
+    <net code="20" name="NRST" class="Default">
+      <node ref="U1" pin="6" pinfunction="PF2_6" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="Net-(C2-Pad2)" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="19" pinfunction="SW_19" pintype="power_out"/>
+      <node ref="U2" pin="20" pinfunction="SW_20" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(IC2-NINT)" class="Default">
+      <node ref="IC2" pin="19" pinfunction="NINT_19" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(Q1-D)" class="Default">
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(Q1-G)" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="U3" pin="2" pinfunction="Cout_2" pintype="output"/>
+    </net>
+    <net code="25" name="Net-(Q2-G)" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="Dout_3" pintype="output"/>
+    </net>
+    <net code="26" name="Net-(U1-VDD)" class="Default">
+      <node ref="U1" pin="4" pinfunction="VDD_4" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="VO_2" pintype="power_out"/>
+    </net>
+    <net code="27" name="Net-(U2-BTST)" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="U2" pin="21" pinfunction="BTST_21" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(U2-ILIM)" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="ILIM_10" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(U2-PMID)" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="23" pinfunction="PMID_23" pintype="power_out"/>
+    </net>
+    <net code="30" name="Net-(U2-REGN)" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U2" pin="22" pinfunction="REGN_22" pintype="power_out"/>
+    </net>
+    <net code="31" name="Net-(U2-TS)" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TH1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="TS_11" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(U3-BAT)" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="BAT_5" pintype="input"/>
+    </net>
+    <net code="33" name="Net-(U3-V-)" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="V-_6" pintype="input"/>
+    </net>
+    <net code="34" name="PGD_S" class="Default">
+      <node ref="IC2" pin="16" pinfunction="PGOOD_16" pintype="passive"/>
+    </net>
+    <net code="35" name="PMIC_RST" class="Default">
+      <node ref="IC2" pin="20" pinfunction="NRST_20" pintype="passive"/>
+    </net>
+    <net code="36" name="SPI_MISO_1V8" class="Default">
+      <node ref="U1" pin="13" pinfunction="PA6_13" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="SPI_MOSI_1V8" class="Default">
+      <node ref="U1" pin="14" pinfunction="PA7_14" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="SPI_NSS_1V8" class="Default">
+      <node ref="U1" pin="11" pinfunction="PA4_11" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="SPI_SCK_1V8" class="Default">
+      <node ref="U1" pin="8" pinfunction="PA1_8" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="STAT_CHG" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="STAT_4" pintype="open_collector"/>
+    </net>
+    <net code="41" name="SWCLK" class="Default">
+      <node ref="U1" pin="19" pinfunction="PA14/PA15_19" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="SWDIO" class="Default">
+      <node ref="U1" pin="18" pinfunction="PA13_18" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="SW_B1" class="Default">
+      <node ref="IC2" pin="12" pinfunction="SW_B1_12" pintype="passive"/>
+      <node ref="L6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="44" name="SW_B2" class="Default">
+      <node ref="IC2" pin="25" pinfunction="SW_B2_25" pintype="passive"/>
+      <node ref="L7" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="45" name="SW_B3" class="Default">
+      <node ref="IC2" pin="23" pinfunction="SW_B3_23" pintype="passive"/>
+      <node ref="L8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="46" name="SW__B0" class="Default">
+      <node ref="IC2" pin="10" pinfunction="SW_B0_10" pintype="passive"/>
+      <node ref="L5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="47" name="SYS_3V5" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="IC2" pin="13" pinfunction="VIN_B1_13" pintype="passive"/>
+      <node ref="IC2" pin="18" pinfunction="VANA_18" pintype="passive"/>
+      <node ref="IC2" pin="22" pinfunction="VIN_B3_22" pintype="passive"/>
+      <node ref="IC2" pin="26" pinfunction="VIN_B2_26" pintype="passive"/>
+      <node ref="IC2" pin="9" pinfunction="VIN_B0_9" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="SYS_15" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="SYS_16" pintype="passive"/>
+    </net>
+    <net code="48" name="USART_RX_1V8" class="Default">
+      <node ref="U1" pin="10" pinfunction="PA3_10" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="USART_TX_1V8" class="Default">
+      <node ref="U1" pin="9" pinfunction="PA2_9" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="USB_D_Minus" class="Default">
+      <node ref="J1" pin="A7" pinfunction="DN1_A7" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="D-_3" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="USB_D_Plus" class="Default">
+      <node ref="J1" pin="A6" pinfunction="DP1_A6" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="D+_2" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="USB_VCC" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_1_A4" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VBUS_1" pintype="power_in"/>
+    </net>
+    <net code="53" name="unconnected-(J1-CC1-PadA5)" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+    </net>
+    <net code="54" name="unconnected-(J1-CC2-PadB5)" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+    </net>
+    <net code="55" name="unconnected-(J1-DN2-PadB7)" class="Default">
+      <node ref="J1" pin="B7" pinfunction="DN2_B7" pintype="passive"/>
+    </net>
+    <net code="56" name="unconnected-(J1-DP2-PadB6)" class="Default">
+      <node ref="J1" pin="B6" pinfunction="DP2_B6" pintype="passive"/>
+    </net>
+    <net code="57" name="unconnected-(J1-GND_2-PadA12)" class="Default">
+      <node ref="J1" pin="A12" pinfunction="GND_2_A12" pintype="passive"/>
+    </net>
+    <net code="58" name="unconnected-(J1-GND_3-PadB1)" class="Default">
+      <node ref="J1" pin="B1" pinfunction="GND_3_B1" pintype="passive"/>
+    </net>
+    <net code="59" name="unconnected-(J1-GND_4-PadB12)" class="Default">
+      <node ref="J1" pin="B12" pinfunction="GND_4_B12" pintype="passive"/>
+    </net>
+    <net code="60" name="unconnected-(J1-PadMH1)" class="Default">
+      <node ref="J1" pin="MH1" pinfunction="MH1_MH1" pintype="passive"/>
+    </net>
+    <net code="61" name="unconnected-(J1-PadMH2)" class="Default">
+      <node ref="J1" pin="MH2" pinfunction="MH2_MH2" pintype="passive"/>
+    </net>
+    <net code="62" name="unconnected-(J1-PadMH3)" class="Default">
+      <node ref="J1" pin="MH3" pinfunction="MH3_MH3" pintype="passive"/>
+    </net>
+    <net code="63" name="unconnected-(J1-PadMH4)" class="Default">
+      <node ref="J1" pin="MH4" pinfunction="MH4_MH4" pintype="passive"/>
+    </net>
+    <net code="64" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive"/>
+    </net>
+    <net code="65" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive"/>
+    </net>
+    <net code="66" name="unconnected-(J1-SSRXN1-PadB10)" class="Default">
+      <node ref="J1" pin="B10" pinfunction="SSRXN1_B10" pintype="passive"/>
+    </net>
+    <net code="67" name="unconnected-(J1-SSRXN2-PadA10)" class="Default">
+      <node ref="J1" pin="A10" pinfunction="SSRXN2_A10" pintype="passive"/>
+    </net>
+    <net code="68" name="unconnected-(J1-SSRXP1-PadB11)" class="Default">
+      <node ref="J1" pin="B11" pinfunction="SSRXP1_B11" pintype="passive"/>
+    </net>
+    <net code="69" name="unconnected-(J1-SSRXP2-PadA11)" class="Default">
+      <node ref="J1" pin="A11" pinfunction="SSRXP2_A11" pintype="passive"/>
+    </net>
+    <net code="70" name="unconnected-(J1-SSTXN1-PadA3)" class="Default">
+      <node ref="J1" pin="A3" pinfunction="SSTXN1_A3" pintype="passive"/>
+    </net>
+    <net code="71" name="unconnected-(J1-SSTXN2-PadB3)" class="Default">
+      <node ref="J1" pin="B3" pinfunction="SSTXN2_B3" pintype="passive"/>
+    </net>
+    <net code="72" name="unconnected-(J1-SSTXP1-PadA2)" class="Default">
+      <node ref="J1" pin="A2" pinfunction="SSTXP1_A2" pintype="passive"/>
+    </net>
+    <net code="73" name="unconnected-(J1-SSTXP2-PadB2)" class="Default">
+      <node ref="J1" pin="B2" pinfunction="SSTXP2_B2" pintype="passive"/>
+    </net>
+    <net code="74" name="unconnected-(J1-VBUS_2-PadA9)" class="Default">
+      <node ref="J1" pin="A9" pinfunction="VBUS_2_A9" pintype="passive"/>
+    </net>
+    <net code="75" name="unconnected-(J1-VBUS_3-PadB4)" class="Default">
+      <node ref="J1" pin="B4" pinfunction="VBUS_3_B4" pintype="passive"/>
+    </net>
+    <net code="76" name="unconnected-(J1-VBUS_4-PadB9)" class="Default">
+      <node ref="J1" pin="B9" pinfunction="VBUS_4_B9" pintype="passive"/>
+    </net>
+    <net code="77" name="unconnected-(U1-PA0-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="PA0_7" pintype="bidirectional"/>
+    </net>
+    <net code="78" name="unconnected-(U3-NC-Pad1)" class="Default">
+      <node ref="U3" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,788 @@
+
+--- PDF page 1 ---
+ 
+ 
+ 
+Dual Bidirectional I2C-Bus and SMBus Voltage-Level Translator 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2 1 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Description 
+ 
+Block Diagram 
+ 
+ 
+Function Table 
+EN Function 
+H SCL1 = SCL2; 
+ SDA1 = SDA2 
+L disabled 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Features 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Notes:  
+1. No purposely added lead. Fully EU Directive 2002/95/EC (RoHS), 2011/65/EU (RoHS 2) & 2015/863/EU (RoHS 3) compliant.  
+2. See https://www.diodes.com/quality/lead-free/ for more information about Diodes Incorporated’s definitions of Halogen - and Antimony-free, "Green" and Lead-free.  
+3. Halogen- and Antimony-free "Green” products are defined as those which contain <900ppm bromine, <900ppm chlorine (<1500 ppm total Br + Cl) and <1000ppm  
+antimony compounds. 
+ 
+
+--- PDF page 2 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  2 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Pin Configuration 
+Top View 
+  
+  
+MSOP-8(U)/SOIC-8(W)/VSSOP-8(V)/SSOP-8(SS)               TDFN2x3-8(ZE) 
+/SOT28(TA) 
+ 
+ 
+     X2-DFN-8(HK) 
+ 
+Pin Description 
+ 
+Pin# Name Description 
+1 GND Ground (0V) 
+2 VREF1 Low-voltage side reference supply voltage for SCL1 and SDA1 
+3 SCL1 Serial clock, low-voltage side; connect to VREF1 through a pullup resistor 
+4 SDA1 Serial data, low-voltage side; connect to VREF1 through a pullup resistor 
+5 SDA2 Serial data, high-voltage side; connect to VREF2 through a pullup resistor 
+6 SCL2 Serial clock, high-voltage side; connect to VREF2 through a pullup resistor 
+7 VREF2 High-voltage side reference supply voltage for SCL2 and SDA2 
+8 EN Switch enable input; connect to VREF2 and pullup through a high resistor 
+ 
+SCL2 
+ 
+SDA2 
+
+--- PDF page 3 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  3 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Maximum Ratings 
+ 
+Storage Temperature ........................................................... -65°C to +150°C 
+Reference Voltage (2) .............................................................. -0.5V to +6.0V 
+Reference Bias Voltage........................................................... -0.5V to+6.0V 
+DC Input Voltage  .................................................................. -0.5V to +6.0V 
+Control Input Voltage (EN) .................................................... -0.5V to+6.0V 
+Channel Current (DC) ......................................................................... 128mA 
+Input Clamping Current ...................................................................... -50mA 
+ESD: HBM Mode ................................................................................ 4000V 
+Junction Temperature under Bias (TJ)  ................................................. 125°C 
+ 
+ 
+Recommended Operation Conditions 
+VCC = 2.7V to 5.5V; GND = 0V; TA = -40°C to +85°C; unless otherwise specified. 
+Symbol Parameter Test Conditions Min. Typ. Max. Unit 
+VI/O Voltage on an Input/Output Pin SCL1, SDA1, SCL2, SDA2 0 — 5 V 
+VREF1 Reference Voltage(1) VREF1 0.9 — 3.3 V 
+VREF2 Reference Bias Voltage(2) VREF2 1.8 — 5 V 
+VI(EN) Input Voltage on Pin EN — 0 — 5 V 
+I(pass) Pass Switch Current — — — 64 mA 
+TA Ambient Temperature — -40 — 85 °C 
+ 
+DC Electrical Characteristics 
+TA = -40°C to +85°C; unless otherwise specified. 
+Parameter Description Test Conditions(1) Min Typ.(2) Max Unit 
+Input and Output SDAB and SCLB 
+VIK Input Clamping Voltage II = -18mA; VI(EN) = 0V — — -1.2 V 
+IIH HIGH-Level Input Current VI = 5V; VI(EN) = 0V — — 5 µA 
+Ci(EN) Input Capacitance on pin EN VI = 3V or 0V — 11 — pF 
+Cio(off) Off-State Input/Output Capacitance 
+(SCLn, SDAn) VO = 3V or 0V; VI(EN) = 0V — 4 — pF 
+Cio(on) On-State Input/Output Capacitance 
+(SCLn, SDAn) VO = 3V or 0V; VI(EN) = 3V — 10.5 — pF 
+Ron ON-State Resistance(2) 
+(SCLn, SDAn) 
+VI = 0V;  
+IO = 64mA 
+VI(EN) = 4.5V — 3.5 5.5 Ω 
+VI(EN) = 3V — 4.7 7.0 Ω 
+VI(EN) = 2.3V — 6.3 9.5 Ω 
+VI(EN) = 1.5V — 60 140 Ω 
+VI = 2.4V;  
+IO = 15mA 
+VI(EN) = 4.5V 1 6 15 Ω 
+VI(EN) = 3V 20 60 140 Ω 
+VI = 1.7V;  
+IO = 15mA VI(EN) = 2.3V 20 60 140 Ω 
+Notes: 
+1. All typical values are at TA = 25°C. 
+2. Measured by the voltage  drop between the SCL1 and SCL2  or SDA1 and SDA2 terminals at the indicated current through the switch. ON -state resistance is 
+determined by the lowest voltage of the two terminals. 
+ 
+Note: 
+Stresses greater than those listed under MAXIMUM  
+RATINGS may cause permanent damage to the 
+device. This is a stress rating only and functional  
+operation of the device at these or any other  
+conditions above those i ndicated in the operational 
+sections of this specification is not implied. Exposure 
+to absolute maximum rating conditions for extended 
+periods may affect reliability.  
+
+--- PDF page 4 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  4 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Dynamic Characteristics 
+TA = -40°C to +85°C; unless otherwise specified. Values guaranteed by design. 
+Symbol Parameter Conditions 
+CL = 50pF CL = 30pF CL = 15pF 
+Unit 
+Min Max Min Max Min Max 
+Dynamic Characteristics (Translating Down) 
+VI(EN) = 3.3V; VIH = 3.3V; VIL = 0V; VM = 1.15V 
+tPLH LOW-to-HIGH  
+Propagation Delay 
+From (Input) SCL2 or SDA2 
+to (Output) SCL1 or SDA1 0 0.8 0 0.6 0 0.3 ns 
+tPHL HIGH-to-LOW  
+Propagation Delay 
+From (Input) SCL2 or SDA2 
+to (Output) SCL1 or SDA1 0 1.2 0 1 0 0.5 ns 
+VI(EN) = 2.5V; VIH = 2.5V; VIL = 0V; VM = 0.75V 
+tPLH LOW-to-HIGH 
+Propagation Delay 
+From (Input) SCL2 or SDA2 
+to (Output) SCL1 or SDA1 0 1 0 0.7 0 0.4 ns 
+tPHL HIGH-to-LOW 
+Propagation Delay 
+From (Input) SCL2 or SDA2 
+to (Output) SCL1 or SDA1 0 1.3 0 1 0 0.6 ns 
+   Dynamic Characteristics (Translating up) 
+VI(EN) = 3.3V; VIH = 2.3V; VIL = 0V; VT = 3.3V; VM = 1.15V; RL = 300Ω 
+tPLH LOW-to-HIGH  
+Propagation Delay 
+From (Input) SCL1 orSDA1 
+to (output) SCL2 or SDA2 0 0.9 0 0.6 0 0.4 ns 
+tPHL HIGH-to-LOW  
+Propagation Delay 
+From (Input) SCL1 or SDA1 
+to (Output) SCL2 or SDA2 0 1.4 0 1.1 0 0.7 ns 
+VI(EN) = 2.5V; VIH = 1.5V; VIL = 0V; VT = 2.5V; VM = 0.75V; RL = 300Ω 
+tPLH LOW-to-HIGH 
+Propagation Delay 
+From (Input) SCL1 orSDA1 
+to (Output) SCL2 or SDA2 0 1 0 0.6 0 0.4 ns 
+tPHL HIGH-to-LOW 
+Propagation Delay 
+From (Input) SCL1 or SDA1 
+to (Output) SCL2 or SDA2 0 1.3 0 1.3 0 0.8 ns 
+ 
+ 
+ 
+ 
+ 
+
+--- PDF page 5 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  5 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Figure 1. Load Circuit for Outputs 
+ 
+Functional Description 
+ 
+
+
+--- PDF page 6 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  6 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Application Information 
+ 
+ 
+Figure 2. Typical Open-Drain Application Circuit (Switch Always Enabled) 
+ 
+Figure 3. Typical Open-Drain Application Circuit (Switch Enabled Control) 
+ 
+Open-Drain Application 
+0.1μF  
+or 
+0.01μF 
+
+--- PDF page 7 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  7 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Figure 4. Typical Push-Pull Application Circuit (Switch Enabled Control) 
+ 
+Push-Pull Application 
+ 
+Operating Voltage 
+Refer to Figure 2 
+Symbol Description Min Typ
+(1)
+ Max Unit 
+VDPU Ref2 Side Pullup Voltage on 200kΩ VREF1 + 0.6 2.1 5 V 
+EN Enable Input Voltage VREF1 + 0.6 2.1 5 V 
+VREF1 Reference Voltage 0 1.5 4.4 V 
+IPASS Pass Switch Current 14 — — mA 
+IREF Reference-Transistor Current — — 5 µA 
+TA Operating Free-Air Temperature -40 — 85 °C 
+ 
+The Pass-Through Current: I_pass  
+
+
+--- PDF page 8 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  8 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Figure 5. Typical Open-Drain Application Circuit 
+ 
+ 
+ 
+ 
+The VOL Requirement of VREF2 Side External Devices 
+(Temp = 25º C, Assume the VIL of VREF1 Side Devices is 0.3 × VREF1) 
+               I_pass 
+VREF1 
+≤3mA 10mA 15mA 
+0.9V ≤0.15V ≤0.1V Not Recommended 
+1.2V ≤0.2V ≤0.15V Not Recommended 
+1.5V ≤0.3V ≤0.25V ≤0.2V 
+1.8V ≤0.4V ≤0.35V ≤0.3V 
+ 
+
+--- PDF page 9 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  9 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+Pullup Resistors and Minimum Values 
+ 
+ 
+ 
+ 
+ 
+A Side 
+B Side 
+1.5V 1.8V 2.5V 3.3V 5.0V 
+0.9V RRPU1 = 859Ω 
+RRPU2 = 859Ω 
+RRPU1 = 970Ω 
+RRPU2 = 970Ω 
+RRPU1 = none 
+RRPU2 = 896Ω 
+or both 1.23kΩ 
+RRPU1 = none 
+RRPU2 = 1.19kΩ 
+or both 1.53kΩ 
+RRPU1 = none 
+RRPU2 = 1.82kΩ 
+or both 2.16kΩ 
+1.2V — RRPU1 = 1.07kΩ 
+RRPU2 = 1.07kΩ 
+RRPU1 = none 
+RRPU2 = 886Ω 
+or both 1.33kΩ 
+RRPU1 = none 
+RRPU2 = 1.18kΩ 
+or both 1.63kΩ 
+RRPU1 = none 
+RRPU2 = 1.81kΩ 
+or both 2.26kΩ 
+1.5V — — 
+RRPU1 = none 
+RRPU2 = 875Ω 
+or both 1.43kΩ 
+RRPU1 = none 
+RRPU2 = 1.17kΩ 
+or both 1.73kΩ 
+RRPU1 = none 
+RRPU2 = 1.8kΩ 
+or both 2.36kΩ 
+1.8V — — RRPU1 = 1.53kΩ 
+RRPU2 = 1.53kΩ 
+RRPU1 = none 
+RRPU2 = 1.16kΩ 
+or both 1.82kΩ 
+RRPU1 = none 
+RRPU2 = 1.79kΩ 
+or both 2.46kΩ 
+2.5V — — — RRPU1 = 2.06kΩ 
+RRPU2 = 2.06kΩ 
+RRPU1 = none 
+RRPU2 = 1.77kΩ 
+or both 2.69kΩ 
+3.3V — — — — 
+RRPU1 = none 
+RRPU2 = 1.74kΩ 
+or both 2.96kΩ 
+ 
+ 
+
+--- PDF page 10 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  10 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+Pullup Resistor Minimum Values, 10mA Driver Sink Current for PI6ULS5V9306 
+A Side 
+B Side 
+1.5V 1.8V 2.5V 3.3V 5.0V 
+0.9V RRPU1 = 258Ω 
+RRPU2 = 258Ω 
+RRPU1 = 291Ω 
+RRPU2 = 291Ω 
+RRPU1 = none 
+RRPU2 = 269Ω 
+or both 369Ω 
+RRPU1 = none 
+RRPU2 = 358Ω 
+or both 458Ω 
+RRPU1 = none 
+RRPU2 = 546Ω 
+or both 646Ω 
+1.2V — RRPU1 = 321Ω 
+RRPU2 = 321Ω 
+RRPU1 = none 
+RRPU2 = 266Ω 
+or both 399Ω 
+RRPU1 = none 
+RRPU2 = 355Ω 
+or both 488Ω 
+RRPU1 = none 
+RRPU2 = 543Ω 
+or both 677Ω 
+1.5V — — 
+RRPU1 = none 
+RRPU2 = 263Ω 
+or both 429Ω 
+RRPU1 = none 
+RRPU2 = 352Ω 
+or both 518Ω 
+RRPU1 = none 
+RRPU2 = 540Ω 
+or both 707Ω 
+1.8V — — RRPU1 = 460Ω 
+RRPU2 = 460Ω 
+RRPU1 = none 
+RRPU2 = 348Ω 
+or both 548Ω 
+RRPU1 = none 
+RRPU2 = 537Ω 
+or both 737Ω 
+2.5V — — — RRPU1 = 619Ω 
+RRPU2 = 619Ω 
+RRPU1 = none 
+RRPU2 = 521Ω 
+or both 808Ω 
+3.3V — — — — 
+RRPU1 = none 
+RRPU2 = 522Ω 
+or both 889Ω 
+ 
+Pullup Resistor Minimum Values, 15mA Driver Sink Current for PI6ULS5V9306 
+A Side 
+B Side 
+1.5V 1.8V 2.5V 3.3V 5.0V 
+0.9V RRPU1 = 172Ω 
+RRPU2 = 172Ω 
+RRPU1 = 194Ω 
+RRPU2 = 194Ω 
+RRPU1 = none 
+RRPU2 = 179Ω 
+or both 246Ω 
+RRPU1 = none 
+RRPU2 = 238Ω 
+or both 305Ω 
+RRPU1 = none 
+RRPU2 = 364Ω 
+or both 431Ω 
+1.2V — RRPU1 = 214Ω 
+RRPU2 = 214Ω 
+RRPU1 = none 
+RRPU2 = 177Ω 
+or both 266Ω 
+RRPU1 = none 
+RRPU2 = 236Ω 
+or both 325Ω 
+RRPU1 = none 
+RRPU2 = 362Ω 
+or both 451Ω 
+1.5V — — 
+RRPU1 = none 
+RRPU2 = 175Ω 
+or both 286Ω 
+RRPU1 = none 
+RRPU2 = 234Ω 
+or both 345Ω 
+RRPU1 = none 
+RRPU2 = 360Ω 
+or both 471Ω 
+1.8V — — RRPU1 = 306Ω 
+RRPU2 = 306Ω 
+RRPU1 = none 
+RRPU2 = 232Ω 
+or both 366Ω 
+RRPU1 = none 
+RRPU2 =358Ω 
+or both 492Ω 
+2.5V — — — RRPU1 = 413Ω 
+RRPU2 = 413Ω 
+RRPU1 = none 
+RRPU2 = 354Ω 
+or both 539Ω 
+3.3V — — — — 
+RRPU1 = none 
+RRPU2 = 348Ω 
+or both 593Ω 
+ 
+
+--- PDF page 11 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  11 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+Maximum Frequency Application 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+• 
+• 
+• 
+• 
+ 
+ 
+
+
+--- PDF page 12 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  12 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Part Marking 
+ 
+W Package Cu (NRND)     W Package Au (NRND)    U Package (NRND) 
+ 
+   
+  
+ 
+ZE Package (NRND)    M8-13 Package          V8-7 Package 
+ 
+  
+  
+ 
+SS8-7 Package          HK3-7 Package       TA8-7 Package 
+  
+   
+  
+ 
+
+--- PDF page 13 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  13 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+Packaging Mechanical 
+TDFN-8 (ZE) (Not Recommend for New Design) 
+ 
+ 
+ 
+ 
+ 
+
+--- PDF page 14 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  14 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+Recommended Land Pattern for TDFN2x3-8L 
+Note: 
+All linear dimensions are in millimeters. 
+ 
+
+--- PDF page 15 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  15 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+SOIC-8 (W) (Not Recommend for New Design) 
+ 
+ 
+ 
+ 
+ 
+
+
+--- PDF page 16 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  16 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+MSOP-8 (U) (Not Recommend for New Design) 
+ 
+ 
+ 
+  
+ 
+
+--- PDF page 17 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  17 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+MSOP-8 (M) 
+ 
+
+--- PDF page 18 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  18 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+VSSOP-8 (V) 
+ 
+ 
+
+--- PDF page 19 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  19 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+SSOP-8 (SS) 
+ 
+ 
+
+--- PDF page 20 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  20 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+SOT28-8 (TA) 
+ 
+ 
+ 
+
+--- PDF page 21 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  21 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+X2-DFN-8 (HK) 
+ 
+ 
+
+--- PDF page 22 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  22 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+ 
+Ordering Information 
+ 
+Part Number Package Code Package Description 
+PI6ULS5V9306ZEEX ZE 8-Pin, 2X3 (TDFN) (Not Recommend for New Design) 
+PI6ULS5V9306WEX W 8-Pin, 150 mil Wide (SOIC) (Not Recommend for New Design) 
+PI6ULS5V9306UEX U 8-Pin, Mini Small Outline Package (MSOP) (Not Recommend for New Design) 
+PI6ULS5V9306M8-13 M 8-Pin, MSOP 
+PI6ULS5V9306V8-7 V 8-Pin, VSSOP 
+PI6ULS5V9306SS8-7 SS 8-Pin, SSOP 
+PI6ULS5V9306TA8-7 TA 8-Pin, SOT28 
+PI6ULS5V9306HK3-7 HK 8-Pin, X2-DFN 
+Notes: 
+1. No purposely added lead. Fully EU Directive 2002/95/EC (RoHS), 2011/65/EU (RoHS 2) & 2015/863/EU (RoHS 3) compliant.  
+2. See https://www.diodes.com/quality/lead-free/ for more information about Diodes Incorporated’s definitions of Halogen- and Antimony-free, "Green" and 
+Lead-free.  
+3. Halogen- and Antimony-free "Green” products are defined as those which contain <900ppm bromine, <900ppm chlorine (<1500ppm total Br + Cl) and 
+<1000ppm antimony compounds. 
+4. E = Pb-free and Green 
+5. 7 = Tape/Reel size (7”), X suffix = Tape/Reel 
+
+--- PDF page 23 ---
+ 
+ 
+ 
+ 
+PI6ULS5V9306  www.diodes.com   March 2024 
+Document Number DS41008 Rev 5-2  23 ©  2024 Copyright Diodes Incorporated. All Rights Reserved. 
+PI6ULS5V9306 
+ 
+IMPORTANT NOTICE 
+ 
+1. DIODES INCORPORATED (Diodes) AND ITS SUBSIDIARIES MAKE NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, WITH REGARDS TO 
+ANY INFORMATION CONTAINED IN THIS DOCUMENT, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE OR NON -INFRINGEMENT OF THIRD PARTY INTELLECTUAL PROPERTY RIGHTS (AND THEIR 
+EQUIVALENTS UNDER THE LAWS OF ANY JURISDICTION).   
+ 
+2. The Information contained herein is for informational purpose only and is provided only to illustrate the operation of Diodes’ products described herein and 
+application examples. Diodes does not assume any liability arising out of the application or use of this document or any prod uct described herein. This 
+document is intended for skilled and technically trained engineering customers and users who design with Diodes’ products. Diodes’ products may be used to 
+facilitate safety-related applications; however, in all instances customers and users are responsible for (a) selecting the appropriate Diodes products for their 
+applications, (b) evaluating the suitability of Diodes’ products for their intended applications, (c) ensuring their applications, which incorporate Diodes’ products, 
+comply the applicable legal and regulatory requirements as well as safety and functional -safety related standards, and (d) ensuring they design with 
+appropriate safeguards (including testing, validation, quality control techniques, redundancy, malfunction prevention, and ap propriate treatment for aging 
+degradation) to minimize the risks associated with their applications.    
+ 
+3. Diodes assumes no liability for any application -related information, support, assistance or feedback that may be provided by Diodes from time to  time. 
+Any customer or user of this document or products described herein will assume all risks and liabilities associated with such use, and will hold Diodes and all 
+companies whose products are represented herein or on Diodes’ websites, harmless against all damages and liabilities.   
+ 
+4. Products described herein may be covered by one or more United States, international or foreign patents and pending patent ap plications. Product 
+names and markings noted herein may also be covered by one or more United States, international or foreign trademarks and trademark applications. Diodes 
+does not convey any license under any of its intellectual property rights or the rights of any third parties (including third  parties whose products and services 
+may be described in this document or on Diodes’ website) under this document.   
+ 
+5. Diodes’ products are provided subject to Diodes’ Standard Terms and Conditions of Sale (https://www.diodes.com/about/company/ terms-and-
+conditions/terms-and-conditions-of-sales/) or other applicable terms. This document does not alter or expand the applicable warranties provided by Diodes. 
+Diodes does not warrant or accept any liability whatsoever in respect of any products purchased through unauthorized sales channel.   
+ 
+6. Diodes’ products and technology may not be used for or incorporated into any products or systems whose manufacture, use or sa le is prohibited under 
+any applicable laws and regulations. Should customers or users use Diodes’ products in contravention of any applicable laws o r regulations, or for any 
+unintended or unauthorized application, customers and users will (a) be solely responsible for any damages, losses or penalti es arising in connection 
+therewith or as a result thereof, and (b) indemnify and hold Diodes and its representatives and agents harmless against any a nd all claims, damages, 
+expenses, and attorney fees arising out of, directly or indirectly, any claim relating to any noncompliance with the applicab le laws and regulations, as well as 
+any unintended or unauthorized application. 
+ 
+7. While efforts have been made to ensure the information contained in this document is accurate, complete and current, it may c ontain technical 
+inaccuracies, omissions and typographical errors. Diodes does not warrant that information contained in this document is erro r-free and Diodes is under no 
+obligation to update or otherwise correct this information. Notwithstanding the foregoing, Diodes reserves the right to make modifications, enhancements, 
+improvements, corrections or other changes without further notice to this document and any product described herein. This document is written in English but 
+may be translated into multiple languages for reference. Only the English version of this document is the final and determinative format released by Diodes. 
+ 
+8. Any unauthorized copying, modification, distribution, transmission, display or other use of this document (or any portion her eof) is prohibited. Diodes 
+assumes no responsibility for any losses incurred by the customers or users or any third parties arising from any such unauthorized use. 
+ 
+9. This Notice may be periodically updated with the most recent version available at https://www.diodes.com/about/company/ter ms-and-conditions/important-
+notice 
+ 
+ 
+The Diodes logo is a registered trademark of Diodes Incorporated in the United States and other countries. 
+All other trademarks are the property of their respective owners. 
+©  2024 Diodes Incorporated. All Rights Reserved. 
+ 
+www.diodes.com 
+ 

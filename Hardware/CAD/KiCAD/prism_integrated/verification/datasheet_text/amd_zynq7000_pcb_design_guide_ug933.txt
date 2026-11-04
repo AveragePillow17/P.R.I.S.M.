@@ -1,0 +1,3386 @@
+
+--- PDF page 1 ---
+Zynq-7000 SoC
+PCB Design Guide
+ 
+ 
+UG933 (v1.13.1) March 14, 2019
+
+--- PDF page 2 ---
+Zynq-7000 PCB Design Guide www.xilinx.com 2
+UG933 (v1.13.1) March 14, 2019
+Revision History
+The following table shows the rev ision history fo r this documen t.
+ 
+Date Version Revision
+06/04/2012 1.0 Initial Xilinx release.
+06/06/2012 1.1 Corrected format issue.
+08/29/2012 1.2 Updated Table 3-1  and Table 3-2  for additional devices/packages. Added 680 µF 
+capacitor specification to Table 3-3 .
+10/11/2012 1.2.1 Corrected document number  (changed UG993 to UG933).
+11/05/2012 1.2.2 Corrected sizing problem in  PDF (no content change).
+02/12/2013 1.3 Added Note (2) to Table 3-2 . Added suggested part numbers to Table 3-3 . Modified 
+paragraph under VCCPAUX – PS Auxiliary Logic Supply . Modified paragraph under 
+VCCPLL  – PS PLL Supply . Added Figure 5-3 . Modified second to  last sentence and 
+added last sentence under PS_DDR_VREF0, PS_DDR_VREF1 – PS DDR Reference 
+Voltage . Modified CAUTION! under Configuring the V CCO_MIO0 , VCCO_MIO1  Voltage 
+Mode and Note under DDR Supply Voltages . Changed Cke co nnection from a 
+pull-down resistor to a  pull-up resistor in Figure 5-5  through Figure 5-7 . Updated 
+entire MIO/EMIO IP Layout Guidelines  section. 
+04/01/2013 1.4 Added XC7Z100 devices to Table 3-1  and Table 3-2 . Updated ESR range values in 
+Table 3-3 . Changed “0805 Ceramic Capa citor” section heading to Mid and High 
+Frequency Capacitors  and modified first paragraph.  Removed dimensions, changed 
+“0805” to “0402” in Figure 3-1  and deleted “0402 Ceramic Capacitor” subsection. 
+Deleted last sentence under , Modes and Attributes . Changed “minimum” to 
+“maximum” in third sentence of second paragraph under VCCPLL  – PS PLL Supply . 
+Added second to last sentence under PS_DDR_VREF0, PS_DDR_VREF1 – PS DDR 
+Reference Voltage . Changed “Rup” to “Rterm” in Figure 5-5  and Figure 5-6 . Deleted 
+Drst_b from Figure 5-6  and Figure 5-7 . Changed Rup pull-up resistor to Rdown 
+pull-down resistor in Figure 5-7 . Changed LPDDR2 sett ing in last row of Table 5-6  to 
+N/A. Updated values in first row of Table 5-9 . Changed “Three” different topologies 
+to “two” under DDR Routing Topology . Removed Fly-by topology from Figure 5-8  and 
+Table 5-12 . Deleted “NAND (ONFI),” “NOR/Fl ash/SRAM,” “SPI Master,” “SWDT (System 
+Watch Dog Timer),” and “TTC (Tri ple Time Counter” subsections f rom MIO/EMIO IP 
+Layout Guidelines  and modified remaining subsections. Changed “EN208” to “EN247”  
+and “DS821” to “PG054” under Additional Resources and Legal Notices in Appendix B .
+09/26/2013 1.5 Added XC7Z010, XC7Z015, and XC7Z030 packages/devices to Table 3-1  and Table 3-2 . 
+Changed suggested part number for the 4.7 µF capacitor in Table 3-3 . Added DDR ECC 
+unused pins to Table 5-5 . Modified Figure 5-6  (Cke pins are now a pplied to GND via 
+resistor Rdown instead of VTT vi a Rterm). Expanded first paragr aph under DDR 
+Termination . Clarified DDR Termination  paragraph. Added fly-by routing to DDR 
+Routing Topology  section. Deleted SD/SDIO Periph eral Controller section. Added last 
+sentence under sections IIC and SDIO  and second sentence under QSPI . Added 
+Chapter 6, Migration from XC7Z 030-SBG485/SBV485 to XC7Z015-CLG48 5 and 
+XC7Z012S-CLG485 Devices .
+Send Feedback
+
+--- PDF page 3 ---
+Zynq-7000 PCB Design Guide www.xilinx.com 3
+UG933 (v1.13.1) March 14, 2019
+12/04/2013 1.6 Changed “DDR3” to “DDR3/3L” throughout document. Updated capaci tor quantities 
+and packages in Table 3-1  and Table 3-2 . Updated capacitor specifications in 
+Table 3-3 . Updated descriptions for VCCPINT  – PS Internal Logic Supply  and VCCPAUX – 
+PS Auxiliary Logic Supply . Deleted “Capacitor Consolidat ion Rules” section. Modified 
+next-to-last sentence under PS_DDR_VREF0, PS_DDR_VREF1 – PS DDR Reference 
+Voltage . Added paragraph preceding Table 5-5  and updated Table 5-5 . Updated Addr, 
+Command, Contrl output name in Figure 5-7 . Deleted last s entence under DDR Trace 
+Length .
+08/01/2014 1.7 Removed “and Pin Planning Guide” from title. Added recommendati on to 
+Recommended PCB Capacitors per Device . Changed V CCO per Bank sub-heading from 
+“100 µF” to 47 µF” in Table 3-1 . Removed values for V CCPLL  and replaced with 
+reference (Note 3) in Table 3-2 . Changed “Terminal” type to “Terminal Tantalum” and 
+added “X7U” to 100 µF capacitor in Table 3-3 . Modified first paragraph under Noise 
+Limits  by removing specifications and adding a reference to the data sheet. Updated 
+second paragraph under Unconnected V CCO Pins. Changed Murata part number from 
+“GRM155R60J475ME47D” to “GR M155R60J474KE19” under Unconnected V CCO Pins . 
+Updated first paragraph under PS_DDR_VRN, PS_DDR_VRP – PS DDR Termination 
+Voltage . Updated Unused DDR Memory . Deleted last two sentences under PS_POR_B 
+– Power on Reset  and last sentence under PS_SRST_B – External System Reset . 
+Changed “Boot Mode Pins” section (pins MIO[2] to MIO[8] to Boot Mode Pins . 
+Modified Figure 5-5  (CKE resistor layout). Modified Figure 5-6  (changed clk signal to 
+differential signals CL K_P/CLK_N and added pull-down resistor t o ODT). Added 
+separate column for DDR3L to Table 5-6  and modified values. Clarified DDR Trace 
+Length  and DDR Trace Impedance  sections. Clarified byte swapping under DDR 
+Routing Topology . Added last paragraph under Ethernet GEM . Deleted “Lower 
+Operating Frequencies (without  Feedback Mode)” section from Chapter 6 . 
+08/05/2014 1.7.1 Updated document to late st user guide template.
+11/07/2014 1.8 Added XC7Z035 device to Table 3-1  and Table 3-2 . Added 10 µF capacitor to  Table 3-3 . 
+Updated Table 5-5 .
+05/22/2015 1.9 Added Note under PS_DDR_VREF0, PS_DDR_VREF1 – PS DDR Reference Voltage . 
+Added Caution  following Table 5-3 . Clarified Boot Mode Pins  (changed first instance 
+of MIO[8] to MIO[8:2]. Updated Table 5-8 . Clarified paragraph following Table 5-9 . 
+Deleted last sentence under IIC. Clarified first paragraph under SDIO  and second 
+sentence under UART. Deleted the word “ maximum” preceding “hold time” in the 
+Important  notice under QSPI .
+09/25/2015 1.10 Added packages SBV485, FBV484, FBV676, and FFV676 to device XC7 Z030, packages 
+FBV676, FFV676 and FFV900 to device XC7Z035, packages FBV676, F FV676, RFG676, 
+and FFV900 to device Z-7045, and packages FFV900, RF900, FFV115 6, and RF1156 to 
+device XC7Z100 in Table 3-2 . Added Bulk Capacitor Consolidation Rules in Chapter 3 . 
+Deleted caution preceding Table 5-3 . Updated requirements for PS_POR_B – Power on 
+Reset in Chapter 5 . Updated DDR Routing Topology in Chapter 5 . Added package 
+SBV485 to device Z-7100 in Differences between X C7Z030-SBG485/SBV485, 
+XC7Z015-CLG485, and XC7Z012S-CLG485 Devices in Chapter 6 . Added Appendix A, 
+Processing System Memory Derating Tables .
+03/31/2016 1.11 Added recommendations to IIC and SDIO in Chapter 5 .
+09/27/2016 1.12 Added single core devices XC7Z007S, XC7Z012S, and XC7Z014S to Table 3-1 , 
+Table 3-2 , and throughout text. Added migration information from XC7Z030 -SBG485 
+to XC7012S-CLG485 devices in Chapter 6 , updated Table 6-1 , and added Processor 
+Differences in Chapter 6 .
+Date Version Revision
+Send Feedback
+
+--- PDF page 4 ---
+Zynq-7000 PCB Design Guide www.xilinx.com 4
+UG933 (v1.13.1) March 14, 2019
+07/01/2018 1.13 Updated recommendations under SDIO  and clarified Trace B in Chapter 5 . Changed 
+DDR maximum recommended trace len gths from 5 inches to 8.55 inc hes in Table 5-8  
+and TL0 maximum in a point-to-point configuration from 5.3 inch es to 8.55 inches 
+under DDR Routing Topology .
+03/14/2019 1.13.1 Deleted incorrect internal banner in Chapter 3 .
+Date Version Revision
+Send Feedback
+
+--- PDF page 5 ---
+Zynq-7000 PCB Design Guide 5
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Table of Contents
+Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+Chapter 1: Introduction
+About This Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  7
+Additional Support Resources. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  7
+Chapter 2: PCB Technology Basics
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  8
+PCB Structures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  8
+Transmission Lines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  11
+Return Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  12
+Chapter 3: Power Di stribution System
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  13
+PCB Decoupling Capacitors . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  13
+Basic PDS Principles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  19
+Simulation Methods  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  33
+PDS Measurements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  34
+Troubleshooting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  39
+Chapter 4: SelectIO Signaling
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  41
+Interface Types. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  41
+Single-Ended Signaling. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  42
+Chapter 5: Processing System (PS) Power and Signaling
+Power . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  53
+PS Clock and Reset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  58
+Boot Mode Pins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  58
+Dynamic Memory. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  59
+MIO/EMIO IP Layout Guidelines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  67
+Send Feedback
+
+--- PDF page 6 ---
+Zynq-7000 PCB Design Guide 6
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 6: Migration from XC7Z030- SBG485/SBV485 to XC7Z015-CLG485 and 
+XC7Z012S-CLG485 Devices
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  72
+Differences between XC7Z030-SBG485/SBV485, XC7Z015-CLG485,
+and XC7Z012S-CLG485 Devices . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  72
+Appendix A: Processing Syste m Memory Derating Tables
+Appendix B: Additional Res ources and Legal Notices
+Xilinx Resources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  77
+Solution Centers. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  78
+Documentation Navigator and Design Hubs  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  78
+References  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  78
+Please Read: Important Legal Notices  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  82
+Send Feedback
+
+--- PDF page 7 ---
+Zynq-7000 PCB Design Guide 7
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 1
+Introduction
+About This Guide
+This guide provides information on PCB design for the Zynq®-700 0 SoC, with a focus on 
+strategies for making design dec isions at the PC B and interface  level. 
+This Zynq-7000 SoC PCB Design Guid e, part of an overall set of documentation on the 
+Zynq-7000 SoC, is available on the Xilinx website at www.xilinx.com/zynq.
+Additional Support Resources
+For additional information regar ding PCB materials, traces, and  design techniques for high 
+speed signals, refer to chapters four and five of UG483, 7 Series FPGAs PCB Guide.  A 
+comprehensive list of all additional resources is provided in Appendix B, Additional 
+Resources and Legal Notices .
+Send Feedback
+
+--- PDF page 8 ---
+Zynq-7000 PCB Design Guide 8
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 2
+PCB Technology Basics
+Introduction
+Printed circuit boards (PCBs) ar e electrical systems, with elec trical properties as complicated 
+as the discrete components and devices mounted to them. The PCB  designer has complete 
+control over many aspects of the PCB; however, current technolo gy places constraints and 
+limits on the geometries and resu lting electrical properties. T he following information is 
+provided as a guide to the freed oms, limitations , and technique s for PCB designs using 
+Zynq-7000 SoC devices.
+This chapter contains the following sections:
+• PCB Structures
+• Transmission Lines
+• Return Currents
+PCB Structures
+PCB technology has not changed s ignificantly in the last few de cades. An insulator 
+substrate material (usually FR4, an epoxy/glass composite) with  copper plating on both 
+sides has portions of copper etch ed away to form conductive pat hs. Layers of plated and 
+etched substrates are glued together in a stack with additional  insulator substrates between 
+the etched substrates. Holes are drilled through the stack. Con ductive plating is applied to 
+these holes, selectively forming conductive connections between  the etched copper of 
+different layers.
+While there are advancements in PCB technology, such as materia l properties, the number 
+of stacked layers used, geometries, and drilling techniques (al lowing holes that penetrate 
+only a portion of the stackup), the basic structures of PCBs ha ve not changed. The 
+structures formed through the PCB technology are abstracted to a set of physical/electrical 
+structures: traces, planes (or  planelets), vias, and pads.
+Send Feedback
+
+--- PDF page 9 ---
+Zynq-7000 PCB Design Guide 9
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 2: PCB Technology Basics
+Traces
+A trace is a physical strip of metal (usually copper) making an  electrical connection between 
+two or more points on an X-Y coordinate of a PCB. The trace car ries signals between these 
+points. 
+Planes
+A plane is an uninterrupted area  of metal covering the entire P CB layer. A planelet, a 
+variation of a plane, is an unin terrupted area of metal coverin g only a portion of a PCB layer. 
+Typically, a number of planelets e xist in one PCB layer. Planes  and planelets distribute power 
+to a number of points on a PCB. They are very important in the transmission of signals along 
+traces because they are the return current transmission medium.
+Vias
+A via is a piece of metal making an electrical connection betwe en two or more points in the 
+Z space of a PCB. Vias carry sig nals or power between layers of  a PCB. In current 
+plated-through-hole (PTH) technology, a via is formed by platin g the inner surface of a hole 
+drilled through the PCB. In curre nt microvia technology (also k nown as High Density 
+Interconnect or HDI), a via is formed with a laser by ablating the substrate material and 
+deforming the conductive plating. These microvias cannot penetr ate more than one or two 
+layers, however, they can be stacked or stair-stepped to form v ias traversing the full board 
+thickness.
+Pads and Antipads
+Because PTH vias are conductive over the whole length of the vi a, a method is needed to 
+selectively make electrical conn ections to traces, planes, and planelets of the various layers 
+of a PCB. This is the function o f pads and antipads. Pads are s mall areas of copper in 
+prescribed shapes. Antipads are small areas in prescribed shape s where copper is removed. 
+Pads are used both with vias and  as exposed outer-layer copper for mounting of 
+surface-mount components. Antipads are used mainly with vias. F or traces, pads are used to 
+make the electrical connection between the via and the trace or  plane shape on a given 
+layer. For a via to make a solid connection to a trace on a PCB  layer, a pad must be present 
+for mechanical stability. The si ze of the pad must meet drill t olerance/registration 
+restrictions. Antipads are used in planes. Because plane and pl anelet copper is otherwise 
+uninterrupted, any via traveling through the copper makes an el ectrical connection to it. 
+Where vias are not int ended to make an ele ctrical connection to  the planes or planelets 
+passed through, an antipad remove s copper in the area of the la yer where the via 
+penetrates.
+Send Feedback
+
+--- PDF page 10 ---
+Zynq-7000 PCB Design Guide 10
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 2: PCB Technology Basics
+Lands
+For the purposes of soldering surface mount components, pads on  outer layers are typically 
+referred to as lands or solder la nds. Making electrical connect ions to these lands usually 
+requires vias. Due to manufacturi ng constraints of PTH technolo gy, it is rarely possible to 
+place a via inside the area of the land. Instead, this technolo gy uses a short section of trace 
+connecting to a surface pad. The minimum length of the connecti ng trace is determined by 
+minimum dimension specifications from the PCB manufacturer. Mic rovia technology is not 
+constrained, and vias can be placed directly  in the area of a s older land.
+Dimensions
+The major factors defi ning the dimensions of the PCB are PCB ma nufacturing limits, SoC 
+package geometries, and system c ompliance. Other factors such a s Design For 
+Manufacturing (DFM) and reliabilit y impose further limits, but because these are 
+application specific, they are n ot documented in this user guid e.
+The dimensions of the SoC package, in combination with PCB manu facturing limits, define 
+most of the geometric aspects of the PCB structures described i n this section, both directly 
+and indirectly. This significant ly constrains the PCB designer.  The package ball pitch (1.0 
+mm for FF packages) defines the l and pad layout. The minimum su rface feature sizes of 
+current PCB technology define the via arrangement in the area u nder the device. Minimum 
+via diameters and keep-out areas  around those vias are defined by the PCB manufacturer. 
+These diameters limit the amount of space available in-between vias for routing of signals 
+in and out of the via array under neath the device. These diamet ers define the maximum 
+trace width in these breakout traces. PCB manufacturing limits constrain the minimum trace 
+width and minimum spacing.
+The total number of PCB layers necessary to accommodate an SoC is defined by the number 
+of signal layers and the  number of plane layers.
+• The number of signal layers is defined by the number of I/O si gnal traces routed in and 
+out of an SoC package (usually following the total User I/O cou nt of the package).
+• The number of plane layers is defined by the number of power a nd ground plane layers 
+necessary to bring power to the SoC and to provide references a nd isolation for signal 
+layers.
+Most PCBs for large SoCs r ange from 12 to 22 layers.
+System compliance often defines the total thickness of the boar d. Along with the number of 
+board layers, this defines the maximum layer thickness, and the refore, the spacing in the Z 
+direction of signal and plane layers to other signal and plane layers. Z-direction spacing of 
+signal trace layers to other sig nal trace layers affects crosst alk. Z-direction spacing of signal 
+trace layers to reference plane layers affects signal trace imp edance. Z-direction spacing of 
+plane layers to other plane laye rs affects power system parasit ic inductance.
+Send Feedback
+
+--- PDF page 11 ---
+Zynq-7000 PCB Design Guide 11
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 2: PCB Technology Basics
+Z-direction spacing of  signal trace layers t o reference plane l ayers (defined by total board 
+thickness and number of board layers) is a defining factor in t race impedance.Trace width 
+(defined by SoC package ball pitch and PCB via manufacturing co nstraints) is another factor 
+in trace impedance. A designer often has little control over tr ace impedance in area of the 
+via array beneath the SoC. When traces escape the via array, th eir width can change to the 
+width of the target impedance (usually 50Ω single-ended).
+Decoupling capacitor placement an d discrete termination resisto r placement are other 
+areas of trade-off optimization. DFM constraints often define a  keep-out area around the 
+perimeter of the SoC (device foo tprint) where no discrete compo nents can be placed. The 
+purpose of the keep-out area is to allow room for assembly and rework where necessary. 
+For this reason, the area just outside the keep-out area is one  where components compete 
+for placement. It is up to the P CB designer to determine the hi gh priority components. 
+Decoupling capacitor placement constraints are described in Chapter 3, Power Distribution 
+System . Termination resistor placement constraints must be determined  through signal 
+integrity simulation, usin g IBIS or SPICE models.
+Transmission Lines
+The combination of a s ignal trace and a reference plane forms a  transmission line. All I/O 
+signals in a PCB system travel through transmission lines. For single-ended I/O interfaces, 
+both the signal trace and the reference plane are necessary to transmit a signal from one 
+place to another on the PCB. For differential I/O interfaces, t he transmission line is formed 
+by the combination of two traces and a reference plane.
+While the presence of a reference plane is not strictly necessa ry in the case of differential 
+signals, it is necessary for pra ctical implementation of differ ential traces in PCBs. Good 
+signal integrity in a PCB system  is dependent on having transmi ssion lines with controlled 
+impedance. Impedance is determined by the geometry of the trace s and the signal trace 
+and the reference plane.
+The dielectric constant of the m aterial in the vicinity of the trace and reference plane is a 
+property of the PCB laminate materials, and in the case of surf ace traces, a property of the 
+air or fluid surrounding the board. PCB laminate is typically a  variant of FR4, though it can 
+also be an exotic material.
+While the dielectric constant of the laminate varies from board  to board, it is fairly constant 
+within one board. Therefore, the relative impedance of transmis sion lines in a PCB is defined 
+most strongly by the trace geometries and tolerances. Impedance  variance can occur based 
+on the presence or absence of glass in a local portion of the l aminate weave, but this rarely 
+poses issues except in high-speed (>6 Gb/s) interfaces.
+Send Feedback
+
+--- PDF page 12 ---
+Zynq-7000 PCB Design Guide 12
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 2: PCB Technology Basics
+Return Currents
+An often neglected aspect of tra nsmission lines and their signa l integrity is return current. 
+It is incorrect to assume that a signal trace by itself forms a  transmission line. Currents 
+flowing in a signal trace have a n equal and opposite compliment ary current flowing in the 
+reference plane beneath them. The relationship of the trace vol tage and trace current to 
+reference plane voltage and reference plane current defines the  characteristic impedance of 
+the transmission line formed by the trace and reference plane. While interruption of 
+reference plane continuity beneath a trace is not as dramatic i n effect as severing the signal 
+trace, the performance of the transmission line and any devices  sharing the reference plane 
+is affected.
+It is important to pay attention to reference plane continuity and return current paths. 
+Interruptions of reference plane  continuity, such as holes, slo ts, or isolation splits, cause 
+significant impedance discontinui ties in the signal traces. The y can also be a significant 
+source of crosstalk and contribu tor to Power Distribution Syste m (PDS) noise. The 
+importance of return current p aths cannot be underestimated.
+Send Feedback
+
+--- PDF page 13 ---
+Zynq-7000 PCB Design Guide 13
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3
+Power Distribution System
+Introduction
+This chapter documents the power distribution system (PDS) for Zynq-7000 SoC devices, 
+including decoupling capacitor se lection, placement, and PCB ge ometries. A simple 
+decoupling method is provided for each device. Basic PDS design  principles are covered, as 
+well as simulation and analysis m ethods. This chapter contains the following sections:
+• PCB Decoupling Capacitors
+• Basic PDS Principles
+• Simulation Methods
+• PDS Measurements
+• Troubleshooting
+PCB Decoupling Capacitors
+Recommended PCB Capacitors per Device
+A simple PCB-decoupling networ k for the Zynq-7000 SoC devices i s listed in Table 3-1  and 
+Table 3-2 . The optimized quantities of PC B decoupling capacitors assumes  that the voltage 
+regulators have stable  output voltages and meet the regulator m anufacturer's minimum 
+output capacitance requirement.
+Decoupling methods other than tho se presented in these tables c an be used, but the 
+decoupling network should be designed to meet or exceed the per formance of the simple 
+decoupling networks presented here. The impedance of the altern ate network must be less 
+than or equal to that of the rec ommended network across frequen cies from 100 KHz to 
+100 MHz.
+Because device capacitance requi rements vary with CLB and I/O u tilization, PCB decoupling 
+guidelines are provided on a per-device basis. V CCINT, VCCAUX, VCCAUX_IO , VCCBRAM , and PS 
+supply capacitors are listed as t he quantity per device, while VCCO capacitors are listed as 
+Send Feedback
+
+--- PDF page 14 ---
+Zynq-7000 PCB Design Guide 14
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+the quantity per I/O bank. Devic e performance at full utilizati on is equivalent across all 
+devices when using these  recommended networks.
+Table 3-1  and Table 3-2  do not provide the decoupling networks required for the GTX an d 
+GTP transceiver power supplies. F or this information, refer to UG476, 7 Series FPGAs 
+GTX/GTH Transceivers User Guide and UG482, 7 Series FPGAs GTP Transceivers User Guide .
+RECOMMENDED: Refer to XMP277, 7 Series Schematic Review Recommendations, for a comprehensive 
+checklist for schematic review which complements this document.
+Required PCB Capacitor Quantities
+Table 3-1  lists the PCB decoupling capacitor guidelines per V CC supply rail for Zynq-7000 
+SoC devices.
+Table 3-1: Required PCB Capacitor Qu antities per Device (PL)
+Package Device
+VCCINT VCCBRAM VCCAUX VCCAUX_IO VCCO per Bank (3)(4) Bank 0
+680 
+µF
+330
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+47
+µF
+4.7
+µF
+0.47
+µF
+47
+µF
+4.7
+µF
+0.47
+µF
+47
+µF
+4.7
+µF
+0.47
+µF
+47 µF 
+or 
+100 µF
+4.7
+µF
+0.47
+µF
+47
+µF
+CLG225 Z-7007S 0 0 1 1 2 NA NA NA NA 1 1 1 NA NA NA 1 2 4 1
+CLG400 Z-7007S 0 0 1 1 2 0 1 1 1 1 1 1 NA NA NA 1 2 4 1
+CLG225 Z-7010 0 0 1 1 2 NA NA NA NA 1 1 1 NA NA NA 1 2 4 1
+CLG400 Z-7010 0 0 1 1 2 0 1 1 1 1 1 1 NA NA NA 1 2 4 1
+CLG485 Z-7012S 0 1 0 2 4 1 0 1 1 1 1 2 NA NA NA 1 2 4 1
+CLG400 Z-7014S 0 1 0 2 4 1 0 1 1 1 1 1 NA NA NA 1 2 4 1
+CLG484 Z-7014S 0 1 0 2 4 1 0 1 1 1 1 2 NA NA NA 1 2 4 1
+CLG485 Z-7015 0 1 0 2 4 1 0 1 1 1 1 2 NA NA NA 1 2 4 1
+CLG400 Z-7020 0 1 0 2 4 1 0 1 1 1 1 1 NA NA NA 1 2 4 1
+CLG484 Z-7020 0 1 0 2 4 1 0 1 1 1 1 2 NA NA NA 1 2 4 1
+SBG485/
+SBV485 Z-7030 01010101 2 100 N A N A N A1 0 0 1
+FBG484/
+FBV484/
+RB484
+Z - 7 0 3 001010101 2 100 N A N A N A1 0 0 1
+FBG676/
+FBV676 Z-7030 01010101 2 100 1 0 0 1 0 0 1
+FFG676/
+FFV676/
+RF676
+Z - 7 0 3 001010101 2 100 1 0 0 1 0 0 1
+FBG676/
+FBV676 Z - 7 0 3 520021024 1 001 0 0 1 0 0 1 1
+FFG676/
+FFV676/
+RF676
+Z - 7 0 3 520021024 1 001 0 0 1 0 0 1 1
+Send Feedback
+
+--- PDF page 15 ---
+Zynq-7000 PCB Design Guide 15
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Table 3-2  lists the decoupling requiremen ts for the Processing System (P S).
+FFG900/
+FFV900/
+RF900
+Z - 7 0 3 520011024 1 001 0 0 1 0 0 1 1
+FBG676/
+FBV676 Z-7045 20020102 4 100 1 0 0 1 0 0 1
+FFG676/
+FFV676/
+RF676/
+RFG676
+Z - 7 0 4 520020102 4 100 1 0 0 1 0 0 1
+FFG900/
+FFV900/
+RF900
+Z-7045
+20010102 4 100 1 0 0 1 0 0 1
+FFG900/
+FFV900/
+RF900
+Z-7100
+30020204 8 100 1 0 0 1 0 0 1
+FFG1156/
+FFV1156/
+RF1156
+Z-7100
+30020204 8 100 1 0 0 1 0 0 1
+Notes: 
+1. PCB Capacitor specific ations are listed in Table 3-3 .
+2. Total includes all capacitors for all supplies, except for th e MGT supplies MGTAVCC and MGTAVTT, which are covered in 
+UG476, 7 Series FPGAs GTX/GTH Transceivers User Guide  and UG482, 7 Series FPGAs GTP Transceivers User Guide .
+3. HRIO 47 µF capacitors can be co nsolidated at one 47 µF per four  banks.
+4. HPIO 47 µF capacitors can be consolidated at one 47 µF per four  banks.
+5. Decoupling capacitors cover down to approximately 100 Hz.
+Table 3-1: Required PCB Capacitor Qu antities per Device (PL) (Cont’d)
+Package Device
+VCCINT VCCBRAM VCCAUX VCCAUX_IO VCCO per Bank (3)(4) Bank 0
+680 
+µF
+330
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+47
+µF
+4.7
+µF
+0.47
+µF
+47
+µF
+4.7
+µF
+0.47
+µF
+47
+µF
+4.7
+µF
+0.47
+µF
+47 µF 
+or 
+100 µF
+4.7
+µF
+0.47
+µF
+47
+µF
+Table 3-2: Required PCB Capacitor Qu antities per Device (PS)
+Package Device
+VCCPINT VCCPAUX(1) VCCO_DDR VCCO_MIO0 VCCO_MIO1 VCCPLL(2)(3)
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+C L G 2 2 5 Z - 7 0 0 7 S113 111114111111
+C L G 4 0 0 Z - 7 0 0 7 S113 111114111111
+C L G 2 2 5 Z - 7 0 1 0 113 111114111111
+C L G 4 0 0 Z - 7 0 1 0 113 111114111111
+C L G 4 8 5 Z - 7 0 1 2 S113 111114111111
+C L G 4 0 0 Z - 7 0 1 4 S113 111114111111
+C L G 4 8 4 Z - 7 0 1 4 S113 111114111111
+C L G 4 8 5 Z - 7 0 1 5 113 111114111111
+C L G 4 0 0 Z - 7 0 2 0 113 111114111111
+Send Feedback
+
+--- PDF page 16 ---
+Zynq-7000 PCB Design Guide 16
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Capacitor Specifications
+The electrical characteris tics of the capacitors in Table 3-1  and Table 3-2  are specified in 
+Table 3-3 , and are followed by guidelines o n acceptable substitutions. T he equivalent series 
+resistance (ESR) ranges specifie d for these capacitors can be o ver-ridden. However, this 
+C L G 4 8 4 Z - 7 0 2 0 113 111114111111
+SBG485/
+SBV485 Z-7030 1 001111001 111 11
+FBG484/
+FBV484/
+RB484
+Z - 7 0 3 0 100 111100111111
+FBG676/
+FBV676
+Z-70 3 0 100 111100111111
+FFG676/
+FFV676/
+RF676
+Z - 7 0 3 0 100 111100111111
+FBG676/
+FBV676 Z-7035 1 001111001 111 11
+FFG676/
+FFV676/
+RF676
+Z-7035
+1 001111001 111 11
+FFG900/
+FFV900/
+RF900
+Z-7035
+1 001111001 111 11
+FBG676/
+FBV676
+Z - 7 0 4 5 100 111100111111
+FFG676/
+FFV676/
+RF676/
+RFG676
+Z - 7 0 4 5 100 111100111111
+FFG900/
+FFV900/
+RF900
+Z - 7 0 4 5 100 111100111111
+FFG900/
+FFV900/
+RF900
+Z - 7 1 0 0 100 111100111111
+FFG1156/
+FFV1156/
+RF1156
+Z - 7 1 0 0 100 111100111111
+Notes: 
+1. See VCCPAUX – PS Auxiliary Lo gic Supply, page 53  for layout guidelines.
+2. V CCPLL can be derived from V CCPAUX using a ferrite bead filter (see Figure 5-2, page 54 ).
+3. See VCCPLL – PS PLL Supply, page 54  for layout guidelines.
+Table 3-2: Required PCB Capacitor Qu antities per Device (PS) (Cont’d)
+Package Device
+VCCPINT VCCPAUX(1) VCCO_DDR VCCO_MIO0 VCCO_MIO1 VCCPLL(2)(3)
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+100
+µF
+4.7
+µF
+0.47
+µF
+Send Feedback
+
+--- PDF page 17 ---
+Zynq-7000 PCB Design Guide 17
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+requires analysis of the resulti ng power distribution system im pedance to ensure that no 
+resonant impedance spikes result.
+PCB Bulk Capacitors
+The purpose of the bulk capacitors is to cover the low-frequenc y range between where the 
+voltage regulator stops working and where the on-package cerami c capacitors start 
+working. As specified in Table 3-1  and Table 3-2 , all SoC supplies require bulk capacitors.
+The tantalum and niobium oxi de capacitors specified in Table 3-3  were selected for their 
+values and controlled ESR values. They are also ROHS compliant.  If another manufacturer's 
+tantalum, niobium oxide, or cera mic capacitors are used, ensure  they meet the 
+specifications of Table 3-3  and are properly evaluated via simulation, s-parameter 
+extraction, or bench testing.
+Table 3-3: PCB Capacitor Specifications
+Ideal
+Value
+Value
+Range(1)
+Body
+Size(2) Type ESL
+Maximum ESR Range (3) Voltage
+Rating (4)
+Suggested
+Part Number
+680 µF C > 680 µF 2917/D
+/7343
+2-Terminal 
+Tantalum
+2.1 nH 5 mΩ < ESR < 40 mΩ 2.5V T530X687M006ATE018
+330 µF C > 330 µF 2917/D
+/7343
+2-Terminal 
+Tantalum
+2.0 nH 5 mΩ < ESR < 40 mΩ 2.5V T525D337M006ATE025
+330 µF C > 330 µF 2917/D
+/7343
+2-Terminal 
+Niobium 
+Oxide
+2.0 nH 5 mΩ < ESR < 40 mΩ 2.5V NOSD337M002#0035
+100 µF C > 100 µF 1210 2-Terminal 
+Tantalum, 
+Ceramic 
+X7R, X7U, or 
+X5R
+1 nH 1 mΩ < ESR < 40 mΩ 2.5V GRM32EE70G107ME19
+47 µF C > 47 µF 1210 2-Terminal 
+Ceramic X7R 
+or X5R
+1 nH 1 mΩ < ESR < 40 mΩ 6.3V GRM32ER70J476ME20L
+10 µF C = 10 µF 0603 2-Terminal 
+Ceramic X7R 
+or X5R
+0.25 nH 5 mΩ 4.0V GRM188R60G106ME47
+4.7 µF C > 4.7 µF 0805 2-Terminal 
+Ceramic X7R 
+or X5R
+0.5 nH 1 mΩ < ESR < 20 mΩ 6.3V GRM21BR71A475KA73
+0.47 µF C > 0.47 µF 0603 2-Terminal 
+Ceramic X7R 
+or X5R
+0.5 nH 1 mΩ < ESR < 20 mΩ 6.3V GRM188R70J474KA01
+Notes: 
+1. Values can be larger than specified.
+2. Body size can be smaller than specified.
+3. ESR must be within the specified range.
+4. Voltage rating can be higher than specified.
+Send Feedback
+
+--- PDF page 18 ---
+Zynq-7000 PCB Design Guide 18
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+PCB High-Frequency Capacitors
+Table 3-3  shows the requirements for the 0.47 µF and 4.7 µF capacitors in the 0402 package. 
+Substitutions can be made for some characteristics, but not oth ers. For details, refer to the 
+notes in Table 3-3 .
+Bulk Capacitor Consolidation Rules
+Sometimes a number of I/O banks are powered from the same volta ge (e.g., 1.8V) and the 
+recommended guidelines call for m ultiple bulk capacitors. This is also the case for V CCINT, 
+VCCAUX, VCCAUX_IO , and V CCBRAM  in the larger Zynq-7000 devices. These many smaller 
+capacitors can be consolidated i nto fewer (larger value) capaci tors provided the electrical 
+characteristics of the consolidat ed capacitors (ESR and ESL) ar e equal to the electrical 
+characteristics of the parallel combination of the recommended capacitors.
+For most consolidations of V CCO, VCCINT, VCCAUX, VCCAUX_IO , and V CCBRAM  capacitors, large 
+tantalum capacitors with suffici ently low ESL and ESR are readi ly available.
+PCB Capacitor Placement and Mounting Techniques
+PCB Bulk Capacitors
+Bulk capacitors can be large and sometimes are difficult to pla ce very close to the SoC. 
+Fortunately, this is not a proble m because the low-frequency en ergy covered by bulk 
+capacitors is not sensitive to capacitor location. Bulk capacit ors can be placed almost 
+anywhere on the PCB, but the bes t placement is as close as poss ible to the SoC. Capacitor 
+mounting should follow normal PCB layout practices, tending tow ard short and wide 
+shapes connecting to power planes with multiple vias.
+Mid and High Frequency Capacitors
+The 4.7 µF capacitor covers the middle frequency range, while th e 0.47 µF capacitor covers 
+the high frequency range. Placem ent has some impact on performa nce. The 4.7 µF 
+capacitors should be placed as c lose as possible to the SoC. An y placement within two 
+inches of the device’s outer edge is acceptable. The 0.47 µF cap acitors should be placed as 
+close to the SoC as possible, within 0.5 inches of the outer ed ge.
+The capacitor mounting (solder la nds, traces, and vias) should be optimized for low 
+inductance. Vias should be butted directly against the pads. Vi as can be located at the ends 
+of the pads (see Figure 3-1B), but are more optimally located a t the sides of the pads (see 
+Figure 3-1C). Via placement at the sides of the pads decreases the mounting’s overall 
+parasitic inductance by increasi ng the mutual inductive couplin g of one via to the other. 
+Dual vias can be placed on both sides of the pads (see Figure 3 -1D) for even lower parasitic 
+inductance, but with d iminishing returns.
+Send Feedback
+
+--- PDF page 19 ---
+Zynq-7000 PCB Design Guide 19
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Basic PDS Principles
+The purpose of the PDS and the properties of its components are  discussed in this section. 
+The important aspects of capacitor placement, capacitor mountin g, PCB geometry, and PCB 
+stackup recommendations  are also described.
+Noise Limits
+In the same way that devices in a system have a requirement for  the amount of current 
+consumed by the power system, there is also a requirement for t he cleanliness of the power. 
+This cleanliness requirement spec ifies a maximum amount of nois e present on the power 
+supply, often referred to as ripple voltage. Most digital devic es, including all Zynq-7000 SoC 
+devices, require that V CC supplies not fluctuate more than the specifications documented  in 
+the device data sheet.
+The power consumed by a digital device varies over time and thi s variance occurs on all 
+frequency scales, creating a need for a wide-band PDS to mainta in voltage stability.
+• Low-frequency variance of power  consumption is usually the res ult of devices or large 
+portions of devices being enable d or disabled. This variance oc curs in time frames from 
+milliseconds to days.
+X-Ref Target - Figure 3-1
+Figure 3-1: Example Capacitor Land and Mounting Geometries
+Land Pattern
+End Vias
+Long Traces
+(A)
+UG933_c3_01_102413
+(B)
+Land Pattern
+End Vias
+Not Recommended.
+Connecting Trace is Too Long
+(C)
+Land Pattern
+Side Vias
+(D)
+Land Pattern
+Double Side Vias
+Send Feedback
+
+--- PDF page 20 ---
+Zynq-7000 PCB Design Guide 20
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+• High-frequency variance of powe r consumption is  the result of individual switching 
+events inside a device. This occurs on the scale of the clock f requency and the first few 
+harmonics of the clock frequency up to about 5 GHz.
+Because the voltage level of V CC for a device is fixed, changing power demands are 
+manifested as changing current d emand. The PDS must accommodate  these variances of 
+current draw with as little change as possible in the power-sup ply voltage.
+When the current draw in a devic e changes, the PDS cannot respo nd to that change 
+instantaneously. As a consequenc e, the voltage at the device ch anges for a brief period 
+before the PDS responds. Two main causes for this PDS lag corre spond to the two major 
+PDS components: the voltage regu lator and decoupling capacitors .
+The first major component of the  PDS is the voltage regulator. The voltage regulator 
+observes its output voltage and adjusts the amount of current i t is supplying to keep the 
+output voltage constant. Most common voltage regulators make th is adjustment in 
+milliseconds to microseconds. Vo ltage regulators effectively ma intain the output voltage 
+for events at all frequencies fr om DC to a few hundred kHz, dep ending on the regulator 
+(some are effective at regulatin g in the low MHz). For transien t events that occur at 
+frequencies above this range, th ere is a time la g before the vo ltage regulator responds to 
+the new current demand level.
+For example, if the device’s cu rrent demand increases in a few hundred picoseconds, the 
+voltage at the device sags by so me amount until the voltage reg ulator can adjust to the 
+new, higher level of required current. This lag can last from m icroseconds to milliseconds. A 
+second component is needed to su bstitute for the regulator duri ng this time, preventing 
+the voltage from sagging.
+This second major PDS component is the decoupling capacitor (al so known as a bypass 
+capacitor). The decoupling capaci tor works as the device’s loca l energy storage. The 
+capacitor cannot provide DC power because it stores only a smal l amount of energy 
+(voltage regulator provides DC p ower). This loca l energy storag e should respond very 
+quickly to changing current dema nds. The capacitors effectively  maintain power-supply 
+voltage at frequencies from hund reds of kHz to hundreds of MHz (in the milliseconds to 
+nanoseconds range). Discrete dec oupling capacitors are not usef ul for events occurring 
+above or below this range.
+For example, if current demand in the device increases in a few  picoseconds, the voltage at 
+the device sags by some amount until the capacitors can supply extra charge to the device. 
+If current demand in the device maintains this new level for ma ny milliseconds, the 
+voltage-regulator circuit, opera ting in parallel with the decou pling capacitors, replaces the 
+capacitors by changing its outpu t to supply this new level of c urrent.
+Figure 3-2  shows the major PDS components:  the voltage regulator, the dec oupling 
+capacitors, and the active device being powered (SoC).
+Send Feedback
+
+--- PDF page 21 ---
+Zynq-7000 PCB Design Guide 21
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Figure 3-3  shows a simplified PDS circuit with all reactive components re presented by a 
+frequency-dependent resistor.
+Role of Inductance
+Inductance is the property of th e capacitors and the PCB curren t paths that slows down 
+changes in current flow. Inducta nce is the reason why capacitor s cannot respond 
+instantaneously to transient cu rrents or to changes that occur at frequencies higher than 
+their effective range. 
+Inductance can be thought of as the momentum of charge. Charge moving through a 
+conductor represents some amount  of current. If the level of cu rrent changes, the charge 
+moves at a different rate. Becau se momentum (stored magnetic-fi eld energy) is associated 
+with this charge, some amount of time and energy is required to  slow down or speed up the 
+charge flow. The greater the ind uctance, the greater the resist ance to change, and the 
+longer the time required for the  current level to change. A vol tage develops across the 
+inductance as this change occurs.
+The PDS, made up of a regulator and multiple stages of decoupli ng capacitors, 
+accommodates the device current d emand and responds to current transients as quickly as 
+necessary to maintain the voltage within the specified limits. When these current demands 
+X-Ref Target - Figure 3-2
+Figure 3-2: Simplified PDS Circuit
++
+AP SoC
+LREGULATOR LDECOUPLING
+CDECOUPLING
+Voltage 
+Regulator V
+UG933_c3_02_081312
+X-Ref Target - Figure 3-3
+Figure 3-3: Further Simplified PDS Circuit
+ltransient
+AP SoC
+UG933_c2_03_081312
+ZP(f) VRIPPLE
++
+-
++
+V
+Send Feedback
+
+--- PDF page 22 ---
+Zynq-7000 PCB Design Guide 22
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+are not met, the voltage across the device's power supply chang es. This is observed as 
+noise. Inductance in the current  path of the capacitors should be minimized, because it 
+retards the ability of decouplin g capacitors to quickly respond  to changing current 
+demands.
+Inductances occur between the SoC device and capacitors and bet ween the capacitors and 
+the voltage regulator (see Figure 3-2 ). These inductances occu r as parasitics in the 
+capacitors and in all PCB current  paths. It is important that e ach of these parasitics be 
+minimized.
+Capacitor Parasitic Inductance
+The capacitance value is often considered to be a capacitors’s most important characteristic. 
+In power system applications, th e parasitic inductance (ESL) ha s the same or greater 
+importance. Capacitor package di mensions (body s ize) determine the amount of parasitic 
+inductance. Physically small capa citors usually h ave lower para sitic inductance than 
+physically large capacitors.
+Requirements for choosing decoupling capacitors:
+• For a specific capacitance valu e, choose the smallest package available.
+- or -
+• For a specific packag e size (essentially a  fixed inductance va lue), choose the highest 
+capacitance value avai lable in that package.
+Surface-mount chip capacitors are  the smallest capacitors avail able and are a good choice 
+for discrete decoupling capacitors:
+• For values from 100 µF to very small values such as 0.01 µF, ce ramic X7R or X5R type 
+capacitors are usually used. These capacitors have a low parasi tic inductance and a low 
+ESR, with an acceptable tem perature characteristic.
+• For larger values, such as 47 µF to 1000 µF, tantalum capacitors  are usually used. These 
+capacitors have a low parasitic inductance and a medium ESR, gi ving them a low Q 
+factor and consequently a very w ide range of effective frequenc ies.
+If tantalum capacitors are not available or cannot be used, low -ESR, low-inductance 
+electrolytic capacitors can be used, provided they have compara ble ESR and ESL values. 
+Other new technologies with simi lar characteristics are also av ailable (Os-Con, POSCAP, and 
+Polymer-Electrolytic SMT).
+A real capacitor of any type the n not only has capacitance char acteristics but also 
+inductance and resistance characteristics. Figure 3-4  shows the parasitic model of a real 
+capacitor. A real capa citor should be treated as an RLC circuit  (a circuit consisting of a 
+resistor (R), an inductor (L), a nd a capacitor (C), connected i n series).
+Send Feedback
+
+--- PDF page 23 ---
+Zynq-7000 PCB Design Guide 23
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Figure 3-5  shows a real capacitor’s impeda nce characteristic. Overlaid on  this plot are 
+curves corresponding to the capa citor’s capacitance and parasit ic inductance (ESL). These 
+two curves combine to form the RLC circuit’s total impedance ch aracteristic, softened or 
+sharpened by the capacitor’s ESR.
+As capacitive value is increased , the capacitive curve moves do wn and left. As parasitic 
+inductance is decreased, the ind uctive curve moves down and rig ht. Because parasitic 
+inductance for capacitors in a specific package is fixed, the i nductance curve for capacitors 
+in a specific pack age remains fixed.
+As different capacitor values are selected in the same package,  the capacitive curve moves 
+up and down against the fixed inductance curve, as shown in Figure 3-6 .
+X-Ref Target - Figure 3-4
+Figure 3-4: Parasitics of a Real, Non-Ideal Capacitor
+C
+ESL
+ESR
+UG933_c3_04_032811
+X-Ref Target - Figure 3-5
+Figure 3-5: Contribution of Parasitics to Total Impedance Characteristics
+Frequency
+Impedance Capacitive
+Contribution (C)
+Inductive
+Contribution (ESL)
+Total Impedance Characteristic
+UG933_c3_05_032811
+Send Feedback
+
+--- PDF page 24 ---
+Zynq-7000 PCB Design Guide 24
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+The low-frequency capacitor impe dance can be reduced by increas ing the value of the 
+capacitor; the high-fr equency impedance can be reduced by decre asing the inductance of 
+the capacitor. While it might be possible to specify a higher c apacitance value in the fixed 
+package, it is not possible to lower the inductance of the capa citor (in the fixed package) 
+without putting more capacitors in parallel. Using multiple cap acitors in parallel divides the 
+parasitic inductance, and at the  same time, multiplies the capa citance value. This lowers 
+both the high and low frequenc y impedance at the same time.
+PCB Current Path Inductance
+The parasitic inductance of curr ent paths in the PCB have three  distinct sources:
+• Capacitor mounting
+• PCB power and ground planes
+• SoC mounting
+Capacitor Mounting Inductance
+Capacitor mounting refers to the capacitor's solder lands on th e PCB, the trace (if any) 
+between the land and via, and the via.
+The vias, traces, and capacitor mounting pads of a 2-terminal c apacitor contribute 
+inductance between 300 pH to 4 nH depending on the  specific geome try.
+Because the current path’s induct ance is proportional to the lo op area the current traverses, 
+it is important to minimize this  loop size. The loop consists o f the path through one power 
+plane, up through one via, through the connecting trace to the land, through the capacitor, 
+X-Ref Target - Figure 3-6
+Figure 3-6: Effective Frequency Example
+Inductance (Z)
+Frequency
+UG933_c3_06_060211
+F2
+0805
+0805
+0.47 μF
+4.7 μF Inductive
+Portion
+Z Value at F2 is Equal
+Send Feedback
+
+--- PDF page 25 ---
+Zynq-7000 PCB Design Guide 25
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+through the other land and conne cting trace, down through the o ther via, and into the 
+other plane, as shown in Figure 3-7 .
+A connecting trace length has a large impact on the mounting’s parasitic inductance and if 
+used, should be as short and wid e as possible. When possible, a  connecting trace should 
+not be used and the via should b utt up against the land. Placin g vias to the side of the 
+capacitor lands or doubling the number of vias, further reduces  the mounting’s parasitic 
+inductance.
+Some PCB manufacturing processes allow via-in-pad geometries, a n option for reducing 
+parasitic inductance. Using mult iple vias per land is important  with ultra-low inductance 
+capacitors, such as reverse aspect ratio capacitors that place wide terminals on the sides of 
+the capacitor body instead of the ends.
+PCB layout engineers often try to  squeeze more parts into a sma ll area by sharing vias 
+among multiple capacitors. This technique should  not be used un der any circumstances. 
+PDS improvement is very small wh en a second capacitor is connec ted to an existing 
+capacitor’s vias. For a larger i mprovement, redu ce the total nu mber of capacitors and 
+maintain a one-to-one ratio of lands to vias.
+The capacitor mounting (lands, traces, and vias) typically cont ributes about the same 
+amount or more inductance than t he capacitor's own parasitic se lf-inductance.
+X-Ref Target - Figure 3-7
+Figure 3-7: Example Cutaway View of PCB with Capacitor Mounting
+ Solderable End Terminal
+0402 Capacitor Body Surface Trace
+Capacitor Solder Land
+Via
+PCB
+GND
+VCC
+Power and
+Ground Planes
+Mounted Capacitor Current Loop
+UG933_c3_07_032811
+Send Feedback
+
+--- PDF page 26 ---
+Zynq-7000 PCB Design Guide 26
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Plane Inductance
+Some inductance is associated wit h the PCB power and ground pla nes. The geometry of 
+these planes determines their inductance.
+Current spreads out as it flows from one point to another (due to a property similar to skin 
+effect) in the power and ground planes. Inductance in planes ca n be described as spreading 
+inductance and is specified in units of henries per square. The  square is dimensionless; the 
+shape of a section of a plane, not the size, determines the amo unt of inductance.
+Spreading inductance acts like an y other inductance and resists  changes to the amount of 
+current in a power plane (the co nductor). The inductance retard s the capacitor’s ability to 
+respond to a device’s transient currents and should be reduced as much as possible. 
+Because the designer’s control o ver the X-Y shape of the plane can be limited, the only 
+controllable factor is the spreading inductance value. This is determined by the thickness of 
+the dielectric separating a powe r plane from its associated gro und plane.
+For high-frequency power distrib ution systems, power and ground  planes work in pairs, 
+with their inductances coexistin g dependently with each other. The spacing between the 
+power and ground planes determines the pair’s spreading inducta nce. The closer the 
+spacing (the thinner the dielectric), the lower the spreading i nductance. Approximate values 
+of spreading inductance for diffe rent thicknesses of FR4 dielec tric are shown in Table 3-4 .
+Decreased spreading inductance c orresponds to closer spacing of  VCC and GND planes. 
+When possible, place the V CC planes directly adjacent to the GND planes in the PCB stackup.  
+Facing V CC and GND planes are sometimes re ferred to as sandwiches. While the use of V CC 
+– GND sandwiches was not necessa ry in the past for previous tec hnologies (lead frames, 
+wire bond packages), the speeds involved and the sheer amount o f power required for fast, 
+dense devices often demand it.
+However, because of the presence  of substrate decoupling capaci tors in Zynq-7000 SoC 
+devices, there is a limit to the amount of fast transient curre nt demanded from PCB 
+decoupling capacitors. This means that there is little benefit from dielectric thicknesses 
+below 50µ (2 mil). Dielectric t hickness of 50µ or 75µ between V CC and GND layers is 
+sufficient for Zynq-7000 SoC devices.
+Besides offering a low-inductanc e current path, power-ground sa ndwiches also offer some 
+high-frequency decoupling capacitance. As the plane area increa ses and as the separation 
+Table 3-4: Capacitance and Spreading Inductance Values for Different Thick nesses of FR4 
+Power-Ground Plane Sandwiches
+Dielectric Thickness In ductance Capacitance
+(micron) (mil) (pH/square) (pF/in2) (pF/cm2)
+102 4 130 225 35
+51 2 65 450 70
+25 1 32 900 140
+Send Feedback
+
+--- PDF page 27 ---
+Zynq-7000 PCB Design Guide 27
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+between power and ground planes decreases, the value of this ca pacitance increases. 
+Capacitance per square inch is shown in Table 3-4 . However, the amount of capacitance 
+arising from these PCB power-gro und plane pairs is generally in consequential, given the 
+substrate decoupling capacitors present in Zynq-7000 SoC device s.
+SoC Mounting Inductance
+The PCB solder lands and vias that connect the SoC power pins ( VCC and GND) contribute an 
+amount of parasitic inductance t o the overall power circuit. Fo r existing PCB technology, the 
+solder land geometry and the dogbone geometry are mostly fixed,  and parasitic inductance 
+of these geometries does not var y. Via parasitic inductance is a function of the via length 
+and the proximity of the opposin g current paths to one another.
+The relevant via length is the p ortion of the via that carries transient current between the 
+SoC solder land and the associated V CC or GND plane. Any remaining via (between the 
+power plane and the PCB backside) does not affect the parasitic  inductance of the via (the 
+shorter the via between the sold er lands and the power plane, t he smaller the parasitic 
+inductance). Parasitic via induc tance in the SoC mounting is re duced by keeping the 
+relevant V CC and GND planes as close to the SoC as possible (close to the t op of the PCB 
+stackup).
+Device pinout arrangem ent determines the pr oximity of opposing current paths to one 
+another. Inductance is associated  with any two opposing current s (for example, current 
+flowing in a V CC and GND via pair). A high degree of mutual inductive coupling between the 
+two opposing paths reduces the l oop’s total inductance. Therefo re, when given a choice, 
+VCC and GND vias should be as c lose together as possible.
+The via field under an SoC has many V CC and GND vias, and the total inductance is a 
+function of the proximit y of one via to another:
+• For core V CC supplies (V CCINT and V CCAUX), opposing current is between the V CC and 
+GND pins.
+• For I/O V CC supplies (V CCO), opposing current is between any I/O and its return current 
+path, whether carried by a V CCO or GND pin.
+To reduce parasitic inductance:
+•C o r e  V CC pins such as V CCINT and V CCAUX are placed in a checkerboard arrangement in 
+the pinout.
+•V CCO and GND pins are distributed among the I/O pins.
+Every I/O pin in the Zynq-7000 SoC  device pinout is adjacent to  a return-current pin.
+SoC pinout arrangement determine s the PCB via arrangement. The PCB designer cannot 
+control the proximity of opposing  current paths but has control  over the trade-offs between 
+the capacitor’s mounting inductan ce and SoC’s mounting inductan ce:
+Send Feedback
+
+--- PDF page 28 ---
+Zynq-7000 PCB Design Guide 28
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+• Both mounting inductan ces are reduced by placing power planes close to the PCB 
+stackup’s top half and placing t he capacitors on the top surfac e (reducing the 
+capacitor’s via length).
+• If power planes are placed in t he PCB stackup’s bottom half, t he capacitors must be 
+mounted on the PCB backside. In t his case, SoC mounting vias ar e already long, and 
+making the capacitor vias long ( by coming down from the top sur face) is a bad 
+practice. A better practice is to take advantage of the short d istance between the 
+underside of the PCB and the power plane of interest, mounting capacitors on the 
+underside.
+PCB Stackup and Layer Order
+VCC and ground plane placement in t he PCB stackup (the layer order ) has a significant 
+impact on the parasitic inductan ces of power current paths. Lay er order must be considered 
+early in the design process:
+• High-priority supplies should be placed closer to the SoC (in the PCB stackup’s top half)
+• Low-priority supplies should be placed farther from the SoC (i n the PCB stackup’s 
+bottom half)
+Power supplies with high transient current should have the asso ciated V CC planes close to 
+the top surface (SoC side) of the PCB stackup. This decreases t he vertical distance (V CC and 
+GND via length) that currents tr avel before reaching the associ ated VCC and GND planes. To 
+reduce spreading i nductance, every V CC plane should have an adjacent GND plane in the 
+PCB stackup. The skin effect causes high-frequency currents to couple tightly, and the GND 
+plane adjacent to a specific V CC plane tends to carry the majority of the current 
+complementary to that in the V CC plane. Thus, adjacent V CC and GND planes are treated as 
+a pair.
+Not all VCC and GND plane pairs reside in the PCB stackup’s top half becau se manufacturing 
+constraints typically r equire a symmetrical PCB stackup around the center (with respect to 
+dielectric thicknesses and etched  copper areas). The PCB design er chooses the priority of 
+the VCC and GND plane pairs: high priority pairs carry high transient currents and are placed 
+high in the stackup, while low p riority pairs carry lower trans ient currents (or can tolerate 
+more noise) and are placed in the lower part of the stackup.
+Capacitor Effective Frequency
+Every capacitor has a narrow freq uency band where it is most ef fective as a decoupling 
+capacitor. This band i s centered at the capacitor’s self-resona nt frequency  FRSELF . The 
+effective frequency bands of som e capacitors are wider than oth ers. A capacitor’s ESR 
+determines the capacitor’s qualit y (Q) factor, and the Q factor  can determine the width of 
+the effective frequency band:
+• Tantalum capacitors generally have a very wide effective band.
+Send Feedback
+
+--- PDF page 29 ---
+Zynq-7000 PCB Design Guide 29
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+• Ceramic chip capacitors with a lower ESR, generally have a ver y narrow  effective 
+frequency band.
+An ideal capacitor only has a ca pacitive characteristic, wherea s real non-ideal capacitors 
+also have a parasitic inductance (ESL) and a parasitic resistan ce (ESR). These parasitics work 
+in series to form an RLC circuit ( Figure 3-4 ). The RLC circuit’s res onant frequency is the 
+capacitor’s self-r esonant frequency.
+To determine the RLC circuit ’s resonant frequency, use Equation 3-1 :
+Equation 3-1
+Another method of determining th e self-resonant frequency is to  find the minimum point in 
+the impedance curve of the equivalent RLC circuit. The impedanc e curve can be computed 
+or generated in SPICE using a frequency sweep. See the Simulation Methods  section for 
+other ways to compute an impedance curve.
+It is important to distinguish b etween the capacitor's self-res onant frequency and the 
+mounted capacitor’s effective reso nant frequency when the capac itor is part of the system, 
+FRIS . This corresponds to the resonant  frequency of the capacitor wit h its parasitic 
+inductance, plus the inductance of the vias, planes, and connec ting traces between the 
+capacitor and the SoC.
+The capacitor’s self-resonant frequency, F RSELF , (capacitor data sheet value) is much higher 
+than its effective mounted reson ant frequency in  the system, F RIS . Because the mounted 
+capacitor's performance is most important, the mounted resonant  frequency is used when 
+evaluating a capacitor as part of the greater PDS.
+Mounted parasitic inductance is a combination of the capacitor' s own parasitic inductance 
+and the inductance of: PCB lands, connecting traces, vias, and power planes. Vias traverse a 
+full PCB stackup to the  device when capacitors are mounted on t he PCB backside. For a 
+board with a finished thickness of 1.524 mm (60 mils), these vias  contribute approximately 
+300 pH to 1,500 pH, (the capacitor’s mounting parasitic inductanc e, LMOUNT ) depending on 
+the spacing between vias. Wider-s paced vias and vias in thicker  boards have higher 
+inductance. 
+To determine the capacitor’s tot al parasitic inductance in the system, L IS , the capacitor's 
+parasitic inductance, L SELF, is added to the mounting’ s parasitic inductance, L MOUNT :
+LIS = L SELF  + L MOUNT Equation 3-2
+For example, using X7R Ceramic Chip capacitor in 0402 body size :
+C = 0.01 μF (selected by user)
+LSELF = 0.9 nH (capacitor data sheet parameter)
+FRSELF = 53 MHz (capacitor data sheet parameter)
+F 1
+2π LC
+-------------------=
+Send Feedback
+
+--- PDF page 30 ---
+Zynq-7000 PCB Design Guide 30
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+LMOUNT = 0.8 nH (based on PCB mounting geometry)
+To determine the effective in- system parasitic inductance (L IS), add the via parasitics:
+LIS =L SELF +L MOUNT = 0.9 nH + 0.8 nH
+LIS = 1.7 nH Equation 3-3
+The values from the example are used to determine the mounted c apacitor resonant 
+frequency (F RIS). Using Equation 3-1 :
+Equation 3-4
+Equation 3-5
+FRSELF  is 53 MHz, but F RIS is lower at 38 MHz. The addition  of mounting inductances shifts  
+the effective-frequency band down. 
+A decoupling capacitor is most e ffective at the narrow-frequenc y band around its resonant 
+frequency, and thus, the resonant  frequency must be reviewed wh en choosing a capacitor 
+collection to build up a decouplin g network. This being said, c apacitors can be effective at 
+frequencies considerably higher and lower than their resonant f requency. Recall that 
+capacitors of differing values in the same package share the sa me inductance curve. As 
+shown in Figure 3-6 , for any given freque ncy along the inductive portion of the cu rve, the 
+capacitors are equally effective.
+Capacitor Anti-Resonance
+One problem associated with combinations of capacitors in a PDS  of an SoC is anti-resonant 
+spikes in the PDS aggregate impedance. The cause for these spik es is a bad combination of 
+energy storage elements in the P DS (intrinsic ca pacitances, dis crete capacitors, parasitic 
+inductances, and power  and ground planes).
+Anti-resonance can arise between  any two consecutive stages of a power distribution 
+system, such as between the high-frequency PCB capacitors and t he PCB plane capacitance. 
+The inter-plane capacitance of t he power and ground planes gene rally has  a high-Q factor. 
+If the high-frequency PCB capaci tors also are high-Q, the cross over point between the 
+high-frequency discrete capacito rs and the plane capacitance mi ght exhibit a 
+high-impedance anti-resonance peak. If the SoC has a high trans ient current demand at this 
+frequency (as a stimulus), a large noise voltage can occur.
+To correct this type of problem, the characteristics of the hig h-frequency discrete capacitors 
+or the characteristics of the V CC and ground planes must be changed, or SoC activity shifted 
+to a different frequency a way from the resonance.
+FRIS
+1
+2π LIS C
+-------------------------=
+FRIS
+1
+2π 1.7 9–×10 H() 0.01 6–×10 F()⋅
+-------------------------------------------------------------------------------------38 6×10 Hz==
+Send Feedback
+
+--- PDF page 31 ---
+Zynq-7000 PCB Design Guide 31
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Capacitor Placement Background
+To perform the decoupling functi on, capacitors should be close to the device being 
+decoupled.
+Increased spacing between the So C and decoupling capacitor incr eases the current flow 
+distance in the power and ground  planes, and it often increases  the current path’s 
+inductance between the device and the capacitor.
+The inductance of this current path (the loop followed by curre nt as it travels from the V CC 
+side of the capacitor to the V CC pin[s] of the SoC, and from the GND pin[s] of the SoC to the 
+GND side of the capacitor[s]), is proportional to the loop area . Inductance is decreased by 
+decreasing the loop area.
+Shortening the distance between the device and the decoupling c apacitor reduces the 
+inductance, resulting in a less impeded transient current flow.  Because of typical PCB 
+dimensions, this lateral plane t ravel tends to be less importan t than the phase relationship 
+between the SoC noise source  and the mounted capacitor.
+The phase relationship between t he SoC’s noise source and the m ounted capacitor 
+determines the capacitor’s effect iveness. For a capacitor to be  effective in providing 
+transient current at a certain frequency (for example, the capa citor’s resonant frequency), 
+the phase relationship, based on the distance travelled by the current from the SoC to the 
+capacitor, must be wit hin a fraction of the corresponding perio d.
+The capacitor’s placement determ ines the length of the transmis sion line interconnect (in 
+this case, the power and ground p lane pair) between the capacit or and SoC. The 
+propagation delay of this inte rconnect is the key factor.
+SoC noise falls into certain frequency bands, and different siz es of decoupling capacitors 
+take care of different frequency  bands. Thus, capacitor placeme nt requirements are 
+determined by each capacito r’s effective frequency.
+When the SoC initiates a current demand change, it causes a sma ll local disturbance in the 
+PDS voltage (a point in the powe r and ground planes). Before it  can counteract this, the 
+decoupling capacitor must first sense a voltage difference.
+A finite time delay ( Equation 3-6 ) occurs between the start of the disturbance at the SoC 
+power pins and the point when th e capacitor senses the disturba nce.
+Equation 3-6
+The dielectric is the substrate of the PCB where the power plan es are embedded.
+Time Delay Distance from the AP SoC power pins to the capacitor
+Signal propagation speed through FR4 dielectric-------------------------------------------------------------------------------------------------------------------=
+Send Feedback
+
+--- PDF page 32 ---
+Zynq-7000 PCB Design Guide 32
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Another delay of the same durati on occurs when the compensation  current from the 
+capacitor flows to the SoC. For any transient current demand in  the SoC, a round-trip delay 
+occurs before any relief is seen at the SoC. 
+• Negligible energy is transferred to the SoC with placement dis tances greater than one 
+quarter of a demand frequency’s wavelength.
+• Energy transferred to the SoC i ncreases from 0% at one-quarter  of a wavelength to 
+100% at zero distance.
+• Energy is transferred efficientl y from the capacitor to the So C when capacitor 
+placement is at a fraction of a quarter wavelength of the SoC p ower pins. This fraction 
+should be small because the capa citor is also ef fective at some  frequencies (shorter 
+wavelengths) above its resonant frequency.
+One-tenth of a quarter wavelengt h is a good target for most pra ctical applications and 
+leads to placing a capacitor wit hin one-fortieth of a wavelengt h of the power pins it is 
+decoupling. The wavelength corres ponds to the capacitor's mount ed resonant frequency, 
+FRIS .
+When using large numbers of exte rnal termination resistors or p assive power filtering for 
+transceivers, priority should be given to these over the decoup ling capacitors. Moving away 
+from the device in concentric ri ngs, the termination resistors and transceiver supply 
+filtering should be closest to t he device, followed by the smal lest-value decoupling 
+capacitors, then the larger- value decoupling capacitors.
+VREF Stabilization Capacitors
+In VREF supply stabilization, one capacitor per pin is placed as close  as possible to the V REF 
+pin. The capacitors used are in the 0.01 µF – 0.47 µF range. The V REF capacitor’s primary 
+function is to reduce the V REF node impedance, which in turn  reduces crosstalk coupling. 
+Since no low-frequency energy is needed, larger capacitors are not necessary.
+This only applies when Internal V REF is not used. Internal VREF is a feature in the Zynq-7000 
+SoC device wherein the reference  voltage rail is generated inte rnally, which in turn allows 
+the VREF pins to be used as regular I/O pins. See UG471, 7 Series FPGAs SelectIO User Guide  
+for more details on Internal V REF. 
+Power Supply Consolidation
+Powering 1.8V V CCO and V CCAUX from a common PCB plane is  allowed in Zynq-7000 SoC 
+designs. However, careful consideration must be given to power supply noise—in particular, 
+any noise on the V CCO rail should not violate the recommended operating condition ra nge 
+for the V CCAUX supply. See DS187, Zynq-7000 SoC (Z-7007S, Z-7012S, Z-7014S, Z-7010, 
+Z-7015, and Z-7020): DC and AC Switching Characteristics and DS191, Zynq-7000 SoC 
+(Z-7030, Z-7035, Z-7045, and Z-7100): DC  and AC Switching Characteristics.
+Send Feedback
+
+--- PDF page 33 ---
+Zynq-7000 PCB Design Guide 33
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Unconnected V CCO Pins
+In some cases, one or more I/O banks in an SoC are not used (fo r example, when an SoC has 
+far more I/O pins than the design requires). In these cases, it  might be desirable to leave the 
+bank’s associated V CCO pins unconnected, as it can free  up some PCB layout constraint s 
+(less voiding of power and ground  planes from via antipads, les s obstacles to signals 
+entering and exiting the pinout array, more copper area availab le for other planelets in the 
+otherwise used plane layer).
+Leaving the V CCO pins of unused I/O banks floating reduces the level of ESD pro tection on 
+these pins and the I/O pins in the bank. For maximum ESD protec tion in an unused bank, all 
+VCCO and I/O pins in that bank shoul d be connected together to the same potential, 
+whether that be ground, a valid V CCO voltage, or a floating plane.
+Simulation Methods
+Simulation methods, ranging from  very simple to very complex, e xist to predict the PDS 
+characteristics. An accurate sim ulation result is difficult to achieve without using a fairly 
+sophisticated simulator and taki ng a significant  amount of time .
+Basic lumped RLC simulation is one of the simplest simulation m ethods. Though it does not 
+account for the distributed behavior of a PDS, it is a useful t ool for selecting and verifying 
+that combinations of decoupling capacitor values will not lead to large anti-resonances. 
+Lumped RLC simulation is a good method for establishing equival ence of decoupling 
+networks, such as evaluating an alternative to the capacitors o f Table 3-3 .
+Lumped RLC simulation is performed either in a version of SPICE  or other circuit simulator, 
+or by using a mathematical tool like MathCAD or Microsoft Excel . Istvan Novak publishes a 
+free Excel spreadsheet for lumped RLC simulation (among other u seful tools for PDS 
+simulation) on his website under Tool Download :
+http://www.electrical-integrity.com
+Table 3-5  also lists a few EDA tool vendors for PDS design and simulatio n. These tools span 
+a wide range of sophistication levels.
+Table 3-5: EDA Tools for PDS Design and Simulation
+Tool Vendor Website URL
+ADS Agilent http://www.agilent.com
+SIwave, HFSS Ansys http://www.ansys.com
+Specctraquest Powe r Integrity Cadence http://www.cadence.com
+Speed 2000, PowerSI, PowerDC Cadence http://www.cadence.com
+Hyperlynx PI Mentor http://www.mentor.com
+Send Feedback
+
+--- PDF page 34 ---
+Zynq-7000 PCB Design Guide 34
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+PDS Measurements
+Measurements can be used to determine whether a PDS is adequate . PDS noise 
+measurements are a unique task, and many specialized techniques  have been developed. 
+This section describes the noise  magnitude and noise spectrum m easurements.
+Noise Magnitude Measurement
+Noise measurement must be perfor med with a high-bandwidth oscil loscope (minimum 
+3 GHz oscilloscope and 1.5 GHz pro be or direct coaxial connection ) on a design running 
+realistic test patterns. The measurement is taken at the device ’s power pins or at an unused 
+I/O driven High or Low (referred to as a spyhole measurement ). 
+VCCINT and V CCAUX can only be measured at the PCB backside vias. V CCO can also be 
+measured this way, but more accurate results are obtained by me asuring static (fixed logic 
+level) signals at unused I/O s in the bank of interest.
+When making the noise measurement on the PCB backside, the via parasitics in the path 
+between the measuring point and SoC must be considered. Any vol tage drop occurring in 
+this path is not acco unted for in the oscilloscope measurement.  
+PCB backside via measurements al so have a potential problem: de coupling capacitors are 
+often mounted directly underneat h the device, meaning the capac itor lands connect 
+directly to the V CC and GND vias with surface trace s. These capacitors confuse the  
+measurement by acting like a short circuit for the high-frequen cy AC current. To make sure 
+the measurements are not shorted  by the capacitors, remove the capacitor at the 
+measurement site (keep all other s to reflect the real system be havior).
+When measuring V CCO noise, the measurement can be t aken at an I/O pin configured a s a 
+driver to logic 1 or logic 0. In  most cases, the same I/O stand ard should be used for this 
+“spyhole” as for the other signals in the bank. Measuring a sta tic logic 0 shows the crosstalk 
+(via field, PCB routin g, package routing) induced on the victim . Measuring a static logic 1 
+shows all the same crosstalk comp onents as well as the noise pr esent on the V CCO net for 
+the I/O bank. By subtracting (co herently in time) the noise mea sured on static logic 0 from 
+the noise measured on stat ic logic 1, the noise on V CCO at the die can be viewed. For an 
+accurate result, the static logic 0 and static logic 1 noise mu st be measured at the same I/O 
+location. This means storing the time-domain waveform informati on from both logic states 
+and performing the subtraction o peration on the two waveforms i n a post-process math 
+computation tool such as MATLAB or Excel.
+Oscilloscope Measurement Methods
+There are two basic ways of usin g the oscilloscope to view powe r system noise, each for a 
+different purpose. The first surveys all possible noise events,  while the second is useful for 
+focusing on individual noise sources.
+Send Feedback
+
+--- PDF page 35 ---
+Zynq-7000 PCB Design Guide 35
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+• Place the oscilloscope in infinite persistence mode to acquire  all noise over a long time 
+period (many seconds or minutes) . If the design operates in man y different modes, 
+using different resources in di fferent amounts, these various c onditions and modes 
+should be in operation while the  oscilloscope is acquiring the noise measurement.
+• Place the oscilloscope in averaging mode and trigger on a know n aggressor event. This 
+can show the amount of noise corr elated with the aggressor even t (any events 
+asynchronous to the aggressor ar e removed through averaging).
+Power system noise measurements should be made at a few differe nt SoC locations to 
+ensure that any local nois e phenomena are captured.
+Figure 3-8  shows an averaged noise measurement taken at the V CCO pins of a sample 
+design. In this case, the trigge r was the clock for an I/O bus interface sending a 1-0-1-0 
+pattern at 250 Mb/s.
+Figure 3-9  shows an infinite persistence n oise measurement of the same de sign with a 
+wider variety of I/O activity. B ecause the infinite persistence  measurement catches all noise 
+events over a long period, both correlated and non-correlated w ith the primary aggressor, 
+all power system excursions are shown.
+X-Ref Target - Figure 3-8
+Figure 3-8: Averaged Measurement of V CCO Supply with Multiple I/O Sending Patterns at 250 Mb/s
+UG933_c3_08_032811
+Send Feedback
+
+--- PDF page 36 ---
+Zynq-7000 PCB Design Guide 36
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+The measurement shown in Figure 3-8  and Figure 3-9  represents the peak-to-peak noise. If 
+the peak-to-peak noise is outsid e the specified acceptable volt age range, the decoupling 
+network is inadequate or a problem exists in the PCB layout.
+3.0.1 Noise Spectrum Measurements
+Having the necessary information  to improve the decoupling netw ork requires additional 
+measurements. To determine the f requencies where the noise resi des, noise power 
+spectrum measurement is necessary. A spectrum analyzer or a hig h-bandwidth oscilloscope 
+coupled with FFT math functi onality can accomplish this.
+The FFT math function can be built into the oscilloscope, howev er, many of these functions 
+do not have resolution sufficient to give a clear picture of th e noise spectrum. Alternatively, 
+a long sequence of time-domain d ata can be captured from an osc illoscope and converted 
+to frequency domain using MATLAB or other post-processing softw are supporting FFT. This 
+method has the advantage of showing as much resolution as the u ser is willing to process. 
+If neither math capacity is ava ilable, the noise frequency cont ent can be approximated by 
+visually examining the time-doma in waveform and estimating the individual periodicities 
+present in the noise.
+A spectrum analyzer is a frequen cy-domain instrument, showing t he frequency content of a 
+voltage signal at its inputs. Us ing a spectrum analyzer, the us er sees the exact frequencies 
+where the PDS is inadequate.
+X-Ref Target - Figure 3-9
+Figure 3-9: Infinite Persistence Mea surement of Same Supply
+UG933_c3_09_032811
+Send Feedback
+
+--- PDF page 37 ---
+Zynq-7000 PCB Design Guide 37
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Excessive noise at a certain freq uency indicates a frequency wh ere the PDS impedance is 
+too high for the device’s transi ent current demands. Using this  information, the designer 
+can modify the PDS to accommodate the transient current at the specific frequency. This is 
+accomplished by either adding cap acitors with effective frequen cies close to the noise 
+frequency or otherwise lowering the PDS impedance at the critic al frequency.
+The noise spectrum measurement should be taken in the same mann er as the peak-to-peak 
+noise measurement, directly underneath the device, or at a stat ic I/O driven High or Low. A 
+spectrum analyzer takes its measurements using a 50Ω cable inst ead of an active probe.
+• A good method attaches the measurement cable through a coaxial  connector tapped 
+into the power and ground planes close to the device. This is not available in most 
+cases.
+• Another method attaches the mea surement cable at the lands of a decoupling 
+capacitor in the vicinity of the  device that has  been removed. The cable’s center 
+conductor and shield are soldere d directly to the capacitor lan ds. Alternatively, a probe 
+station with 50Ω RF probes can b e used to touch the decoupling capacitor lands.
+To protect the spectrum analyzer’s sensitive front-end circuitr y, add a DC blocking capacitor 
+or attenuator in line. This isol ates the spectrum analyzer from  the device supply voltage.
+Figure 3-10  is an example of a noise spectrum measurement of the V CCO power-supply 
+noise, with multiple I/O s ending patterns at 100 MHz.
+Send Feedback
+
+--- PDF page 38 ---
+Zynq-7000 PCB Design Guide 38
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Optimum Decoupling Network Design
+If a highly optimized PDS is needed, measurements and simulatio ns of a prototype system 
+can inform the PDS des ign. Using knowledge o f the noise spectru m generated by the 
+prototype system along with knowledge of the system’s power sys tem impedance, the 
+unique transient current of the d esign can be determined and ac commodated.
+To measure the noise spectrum of  the design under operating con ditions, use either a 
+spectrum analyzer or an oscillos cope with FFT. The power system  impedance can be 
+determined either through direct measurement or simulation, or a combination of these 
+two as there are often many variables and unknowns.
+Both the noise spectrum and the impedance are functions of freq uency. By examining the 
+quotient of these per frequency point, transient current as a f unction of frequency is 
+computed ( Equation 3-7 ):
+Equation 3-7
+Using the data sheet’s maximum voltage ripple value, the impeda nce value needed at all 
+frequencies can be determined. T his yields a target impedance a s a function of frequency. A 
+X-Ref Target - Figure 3-10
+Figure 3-10: Screenshot of Spectrum Analyzer Measurement of V CCO
+UG933_c3_10_032811
+If() Vf() From Spectrum Analyzer
+Zf() From Network Analyzer-------------------------------------------------------------------------------------=
+Send Feedback
+
+--- PDF page 39 ---
+Zynq-7000 PCB Design Guide 39
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+specially designed capacitor netw ork can accommodate the specif ic design’s transient 
+current.
+Troubleshooting
+In some cases the proper design work is done up-front, but nois e problems still exist. This 
+next section describes possible issues and suggested resolution  methods.
+Possibility 1: Excessive Noise f rom Other Devi ces on the PCB
+Sometimes ground and/or power pl anes are shared among many devi ces, and noise from 
+an inadequately decoupled device affects the PDS at other devic es. Common causes of this 
+noise are: 
+• RAM interfaces with inherently h igh-transient current demands resulting either from 
+temporary periodic contentio n or high-current drivers
+•L a r g e  A S I C s
+When unacceptable amounts of noise are measured locally at thes e devices, the local PDS 
+and the component decoupling networks should be analyzed.
+Possibility 2: Parasitic Inductanc e of Planes, Vias, or Connect ing Traces
+Sometimes the decoupling network capacitance is adequate, but t here is too much 
+inductance in the path from the capacitors to the SoC.
+Possible causes are:
+• Wrong decoupling capacitor conn ecting-trace geometry or solder -land geometry
+• The path from the capacit ors to the SoC is too long
+- and/or -
+• A current path in the power via s traverses an exceptionally th ick PCB stackup
+For inadequate connecting trace geometry and capacitor land geo metry, review the loop 
+inductance of the current path. If the vias for a decoupling ca pacitor are spaced a few 
+millimeters from the capacitor sol der lands on the board, the c urrent loop area is greater 
+than necessary.
+To reduce the current loop area, vias should be placed directly  against capacitor solder 
+lands. Never  connect vias to the lands with a section of trace.
+Send Feedback
+
+--- PDF page 40 ---
+Zynq-7000 PCB Design Guide 40
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 3: Power Distribution System
+Other improvements of geometry are via-in-pad (via under the so lder land), not shown, and 
+via-beside-pad (vias s traddle the lands inst ead of being placed  at the ends of the lands). 
+Double vias also improve connecting trace geometry and capacito r land geometry.
+Exceptionally thick boards (> 3.2 mm or 127 mils) have vias with higher parasitic 
+inductance.
+To reduce the parasitic inductance, move critical V CC/GND plane sandwiches close to the 
+top surface where the SoC is located, and place the capacitors on the top surface where the 
+SoC is located.
+Possibility 3: I/O Signals in PC B are Stronger Than Necessary
+If noise in the V CCO PDS is still too high after refining the PDS, the I/O interfac e slew rate 
+and/or drive strength can be reduced. This applies to both outp uts from the SoC and inputs 
+to the SoC. In severe cases, exc essive overshoot on inputs to t he SoC can reverse-bias the 
+IOB clamp diodes, injecting current into the V CCO PDS.
+If large amounts of noise are present on V CCO , the drive strength of these interfaces should 
+be decreased, or different termi nation should be used (on input  or output paths).
+Possibility 4: I/O Signal Return  Current Traveling in Sub-Optim al Paths
+I/O signal return curre nts can also cause excessive noise in th e PDS. For every signal 
+transmitted by a device into the PCB (and eventually into anoth er device), there is an equal 
+and opposite current flowing fro m the PCB into the device's pow er/ground system. If a 
+low-impedance return current path is not available, a less opti mal, higher impedance path 
+is used. When I/O signal return currents flow over a less optim al path, voltage changes are 
+induced in the PDS, and the signal can be corrupted by crosstal k. This can be improved by 
+ensuring every signal has a clos ely spaced and fully intact ret urn path.
+Methods to correct a sub-opt imal return current path: 
+• Restrict signals to fewer routing layers with verified continu ous return current paths.
+• Provide low-impedance paths for  AC currents to travel between reference planes 
+(high-frequency decoupling capaci tors at PCB locations where la yer transitions occur).
+Send Feedback
+
+--- PDF page 41 ---
+Zynq-7000 PCB Design Guide 41
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4
+SelectIO Signaling
+Introduction
+The Zynq-7000 SoC SelectIO resources are the general-purpose I/ O and its various settings. 
+With numerous I/O standards and hundreds of variants within the se standards, these 
+SelectIO resources offer a flexib le array of choices for design ing I/O interfaces. 
+This chapter provides some strat egies for choosing I/O standard , topography, and 
+termination, and offers  guidance on simulat ion and measurement for more detailed 
+decision making and verification. In many cases, higher-level a spects of the system (other 
+device choices or standards suppo rt) define the I/O interfaces to be used. In cases where 
+such constraints are not defined, it is up to the system design er to choose I/O interface 
+standards and optimize them acco rding to the purpose of the sys tem.
+This chapter contains the following sections:
+• Interface Types
+• Single-Ended Signaling
+Interface Types
+To better address the specifics of the various interface types,  it is necessary to first break 
+interfaces into categories. Tw o relevant divisions are made:
+• Single-Ended interfaces vers us Differential interfaces
+• Single Data Rate (SDR) interfac es versus Double Data Rate (DDR ) interfaces
+Single-Ended versus Differential Interfaces
+Traditional digital logic uses s ingle-ended signaling – a conve ntion that transmits a signal 
+and assumes a GND common to the d river and receiver. In single- ended interfaces, a 
+signal’s assertion (whether it is High or Low) is based on its voltage level relative to a fixed 
+voltage threshold that is referenced to GND. When the voltage o f the signal is higher than 
+the VIH threshold, the state is considered High. When the voltage of t he signal is lower than 
+Send Feedback
+
+--- PDF page 42 ---
+Zynq-7000 PCB Design Guide 42
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+the V IL threshold, the state is conside red Low. TTL is one common exam ple of a 
+single-ended I /O standard.
+To reach higher interface speeds and increase noise margin, som e single-ended I/O 
+standards rely on a precise dedi cated local reference voltage o ther than GND. HSTL and 
+SSTL are examples of I/O st andards that rely on a V REF to resolve lo gic levels. V REF can be 
+thought of as a fixed comparator input.
+Higher-performance interfaces ty pically make use of differentia l signaling – a convention 
+that transmits two complementary  signals referenced to one anot her. In differential 
+interfaces, a signal’s assertion (whether it is High or Low) is  based on the relative voltage 
+levels of the two complementary signals. When the voltage of th e P signal is higher than the 
+voltage of the N signal, the sta te is considered High. When the  voltage of the N signal is 
+higher than the voltage of the P  signal, the state is considere d Low. Typically the P and N 
+signals have similar swing, and have a common-mode voltage abov e GND (although this is 
+not always the case). LVDS is on e common example of a different ial I/O standard.
+SDR versus DDR Interfaces
+The difference between Single Data Rate (SDR) and Double Data R ate (DDR) interfaces has 
+to do with the relationship of the data signals of a bus to the  clock signal of that bus. In SDR 
+systems, data is only registered  at the input flip-flops of a r eceiving device on either the 
+rising or the falling edge of the clock. One full clock period is equiva lent to one bit time. In 
+DDR systems, data is registered at the input flip-flops of a re ceiving device on both the 
+rising and falling edges of the clock. One full clock period is equivalen t to two bit times. The 
+distinction of SDR and DDR has n othing to do with whether the I /O standard carrying the 
+signals is single-ended or diffe rential. A single-ended interfa ce can be SDR or DDR, and a 
+differential interface can also be SDR or DDR.
+Single-Ended Signaling
+A variety of single-ended I/O st andards are available in the Zy nq-7000 SoC I/O. For a 
+complete list of supported I/O s tandards and detailed informati on about each one, refer to 
+the “SelectIO Resources” chapter of UG471, 7 Series FPGAs SelectIO Resources User Guide . 
+Tables at the end of this chapte r summarize for each supported I/O standard which ones 
+support DRIVE and SLEW attributes, bidirectional buffers, and t he DCI options. It also 
+describes which I/O standards are supported in the high-perform ance (HP) and high-range 
+(HR) I/O banks.
+Modes and Attributes
+Some I/O standards can be used o nly in unidirectional mode, whi le some can be used in 
+bidirectional mode or unidirectional mode.
+Send Feedback
+
+--- PDF page 43 ---
+Zynq-7000 PCB Design Guide 43
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+Some I/O standards have attribut es to control drive strength an d slew rate, as well as the 
+presence of weak pull-up or pull- down and weak-keeper circuits (not intended for use as 
+parallel termination). Drive strength and slew rate can be used  to tune an interface for 
+adequate speed while not overdri ving the signals. Weak pull-ups , weak pull-downs, and 
+weak keepers can be used to ensure a known or steady level on a  floating or 3-stated signal. 
+The “SelectIO Resources” chapter of UG471, 7 Series FPGAs SelectIO Resources User Guide 
+describes which standards suppor t these attributes. Refer to th is user guide for more 
+information.
+LVCMOS, when set to 6 mA DRIVE and FAST slew, has an approximate  output impedance 
+close to 50 Ω , allowing it to be used as a crude approximation of a controll ed-impedance 
+driver. The impedance match of the weak driver to the transmiss ion line is only approximate 
+and varies with voltage and temperature. 
+Input Thresholds
+The input circuitry of the singl e-ended standards fall into two  categories: those with fixed 
+input thresholds and those with input thresholds set by the V REF voltage. The use of V REF 
+has three advantages: 
+• It allows for tighter control of input threshold levels
+• It removes dependence on die GN D for the threshold reference
+• It allows for input thresholds to be closer together, which re duces the need for a large 
+voltage swing of the signal at the input receiver
+Two 1.8V I/O standards that illust rate this are LV CMOS18 and SS TL18 Class 1. The 
+thresholds for 1.8V LVCMOS are set at 0.63V and 1.17V (necessit ating that the signal at the 
+receiver swing a full 540 mV at mi nimum to make a logic transiti on). The thresholds for 
+SSTL18 Class 1 are set at V REF – 0.125V and V REF + 0.125V, or for a nominal V REF of 0.9V, set 
+at 0.775V and 1.025V (necessitati ng that the signal at the rece iver only swing 250 mV at 
+minimum to make a logic transiti on). This smaller required swin g allows for higher 
+frequency of operation in the overall link. A smaller swing at the driver means reduced DC 
+power is required with less tran sient current. A historical dra wback to the use of V REFwas 
+that the semi-dedicated V REF pins of the bank could not be  used as I/Os whenever an I/O 
+standard was used in a b ank that required the V REF supply. However, with the 7 series 
+devices, the reference voltage can either be provided using the  semi-dedicated V REF pins, or 
+optionally generated internally using the Internal V REF feature. See UG471, 7 Series FPGAs 
+SelectIO User Guide  for more details on Internal V REF. For more information on V REF 
+decoupling and decoupling of all other supplies, see Chapter 3, Power Distribution System .
+Topographies and Termination
+Topography generally refers to the arrangement of drivers, rece ivers, interconnect and 
+terminations in an interface. The  techniques used in unidirecti onal topographies are 
+different from those used in bidi rectional topographies, so the se are treated separately.
+Send Feedback
+
+--- PDF page 44 ---
+Zynq-7000 PCB Design Guide 44
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+The SelectIO standards can be us ed in countless to pographies de pending on the 
+requirements of the system. SelectIO drivers and receivers adhe ring to a standard (SSTL, 
+LVCMOS, etc.) either can be used according to the letter of the  standard (published by a 
+standards body such as EIA/TIA or JEDEC) or they can be mixed a nd matched with drivers or 
+receivers from another standard or hybrid I/O. An I/O standard specification might define 
+something as limited as the V IL and VIH of the receiver, or it might define every aspect of the 
+interface, including driver impedance and slew rate, PCB trace length and topography, value 
+and position of passive termination, the maximum input capacita nce of a receiving device, 
+and even the maximum number of receivers.
+It is up to the designer to appl y the standard in question to t he system in which it is 
+working. There are many decisions to make with respect to topog raphies and termination, 
+which determine the signal integ rity of the interface. It is of  utmost importance that the 
+signal integrity of each interfa ce be verified through both sim ulation and measurement.
+Termination generally refers to impedance-matching or impedance -compensating devices 
+that are used to maintain signal integrity in an interface. Whi le many types of elements can 
+be used as terminators  (such as, resistors, capacitors , diodes), this discussion is l imited to 
+resistive termination. In genera l, capacitor and diode terminat ion techniques are more 
+complicated.
+Unidirectional Topographies and Termination
+The two basic subsets of unidire ctional topographies are point- to-point and multi-drop. A 
+point-to-point topography has on e driver and one receiver, whil e a multi-drop topography 
+has one driver and many receiver s. Whether or not a topography is point-to-point or 
+multi-drop defines important asp ects of the interface that dete rmine which termination 
+strategies are appropriate and which are not.
+Unidirectional Point-to-Point Topographies
+The simplest unidirectional topo graphy is point-to-point. That is, there is one driver and 
+one receiver. Termination, if pre sent, can consist of parallel termination at the receiver 
+(Figure 4-1 ), series termination at the driver ( Figure 4-2 ), or a controlled-impedance driver 
+(Figure 4-3  and Figure 4-4 ). Always use IBIS sim ulation to determine the optimal resistor  
+values, V TT voltage level, and VRN/VRP reference resistors for these termi nations. 
+X-Ref Target - Figure 4-1
+Figure 4-1: Parallel-Terminated Unidirection al, Point-to-Point Topography
+Z0 = 50Ω
+UG933_c4_01_031711
+RP = Z0 = 50Ω
+VTT
+RO = 25Ω
+Send Feedback
+
+--- PDF page 45 ---
+Zynq-7000 PCB Design Guide 45
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+In general, parallel resistive termination (R P) has a value equal to  the characteristic 
+impedance (Z 0) of the transmission line it is terminating. Series resistive terminations (R S) 
+have a value equal to the characteristic impedance of the trans mission line (Z 0) minus the 
+output impedance of the driver (R O) to which they are connect ed. Controlled-impedance 
+drivers are tuned such that th e driver output impedance (R O) is equal to the characteristic 
+impedance (Z 0) of the transmission l ine it is terminating. 
+Assuming transmissi on lines with 50 Ω  characteristic impedance and a driver output 
+impedance (R O) of 25Ω , a 25Ω  series termination ( Figure 4-2 ) or a 50Ω  parallel termination 
+(Figure 4-1 ) is appropriate. Controlled-imp edance drivers, whether impleme nted with DCI 
+or with weak LVCMOS drivers, sho uld be sized to have an output impedance (R O) of 50 Ω . 
+This corresponds to VRN and VRP resistors equal to 50 Ω for DCI. Weak LVCMOS drivers of 
+6 mA to 8 mA drive strength have a n output impedance approximatel y equal to 
+50Ω (Figure 4-3 ).
+Typically, parallel terminations  have best performance when V TT (the voltage source 
+connected to the parallel termination resistor) is equal to hal f of the signaling voltage. For 
+2.5V signals (V CCO = 2.5V), V TT is ideally 1.25V. In cases where this voltage is not available , 
+it is possible to use a Thevenin  parallel termination. Thevenin  parallel termination consists 
+of a voltage divider with a pa rallel equivalent resistance (R PEQ) equal to the characteristic 
+impedance of the transmission line (50 Ω  in most cases). The div ided voltage point is 
+designed to be at V TT. Figure 4-5  illustrates a Thevenin parall el termination powered from 
+2.5V V CCO, made up of two 100 Ω  resistors, resulting in a V TT of 1.25V and a parallel 
+equivalent resistance (R PEQ) of 50 Ω .
+X-Ref Target - Figure 4-2
+Figure 4-2: Series-Terminated Unidirection al, Point-to-Point Topography
+X-Ref Target - Figure 4-3
+Figure 4-3: DCI-Controlled Impedance Driver Unidirectional, Point-to-Point 
+Topography
+X-Ref Target - Figure 4-4
+Figure 4-4: “Weak Driver” Unidirectional, Point-to-Point Topography
+UG933_c4_02_031711
+RS = Z0 – R0 = 25Ω
+Z0 = 50Ω
+RO = 25Ω
+UG933_c4_03_031711
+LVDCI
+Z0 = 50Ω
+RO = RVRN = RVRP > Z0 = 50Ω
+UG933_c4_04_031711
+LVCMOS (DRIVE = 6, SLEW = FAST)
+Z0 = 50Ω
+RO ≈ Z0 ~ 50Ω
+Send Feedback
+
+--- PDF page 46 ---
+Zynq-7000 PCB Design Guide 46
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+Parallel termination can be less desirable than series terminat ion or controlled-impedance 
+drivers because it dissipates mo re power. This trade-off must b e weighed against other 
+trade-offs to determine the optim um termination topography for an interface.
+Table 4-1  lists example I/O interface typ es that can be used with the un idirectional 
+point-to-point topography.
+LVTTL and LVCMOS do not specify any canonical termination metho d. Series termination at 
+the driver or parallel termination at the r eceiver are both app ropriate considerations.
+LVDCI implicitly uses controlled -impedance driver termination. No form of termination is 
+needed at the receiver.
+Every I/O standard can have diff erent requirements for terminat ion techniques. In some 
+cases the specification for the I/O standard can rigidly define  the termination topology. 
+Other standards might not have a ny hard requirements, but rathe r might simply provide 
+examples of termination topologie s. An example of a standard wi th specific termination 
+requirements is HSTL. HSTL Class I is a unidirectional I/O stan dard that recommends a 
+parallel termination at the receiver. In the case of HSTL Class  I, the termination voltage V TT 
+is defined as half of the supply voltage V CC. The designer can ultimately elect either not to 
+use termination at all or to use a different termination, such as series termination at the 
+driver. There are a number of reasons why this selection might be advantageous in a given 
+system. It is up to the designer to verify through simulation a nd measurement that the 
+signal integrity at the receiver is adequate.
+X-Ref Target - Figure 4-5
+Figure 4-5: Thevenin Parallel Termination
+Table 4-1: Example I/O Interface Type for Unidirectional Point-to-Point To pographies
+LVTTL
+LVCMOS
+LVDCI
+SSTL Class I
+HSTL Class I
+UG933_c4_05_031711
+RPT = 2 x Z0 = 100Ω
+RPT = 2 x Z0 = 100Ω
+VCCO = 2.5V
+Parallel Equivalent Resistance
+VTTEQ = 1.25V
+RPEQ = ( 1
+100Ω
+1
+100Ω+ )–1 = 50Ω
+Z0 = 50Ω
+RO = 25Ω
+Send Feedback
+
+--- PDF page 47 ---
+Zynq-7000 PCB Design Guide 47
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+The SSTL standards tend to not have rigid requirements for term ination topology. Rather, the JEDEC 
+specifications provide example t ermination techniques that tend  to be the commonly used 
+topographies. The “SelectI O Resources” chapter of UG471, 7 Series FPGAs SelectIO Resources User 
+Guide  provides example term ination techniques for each of the I/O st andards, including the SSTL 
+standards, for the purpose of providing a good starting point f or consideration. Similar to HSTL, it is 
+ultimately up to the designer to  verify through simulation and measurement that the signal integrity 
+at the receiver is adequate.
+Unidirectional Multi-Drop Topographies
+In more complex topographies, a single driver can drive multipl e receivers. The receivers 
+represent loads that must be fed  by individual transmission lin e stubs. From a signal 
+integrity standpoint, the best t opography to use  in this case i s a single long transmission 
+line with the driver at one end and parallel termination at the  other, with receivers 
+connected to the main trace by short stubs in between. This typ e of topography is often 
+referred to as a flyby multi-drop  topography.
+There are two critical aspects of this topography. The first is  the presence of a single parallel 
+termination at the far end of the  transmission line. Series ter mination at the driver or a 
+controlled impedance driver must never  be used. Parallel termination is the only applicable 
+termination type for this topogra phy. The second critical aspec t is the length of the 
+connecting stubs at each receiver . These must remain short: no more than a fraction of a 
+signal rise time in length. With  a typical signal rise time of 600 ps, a stub no longer than 
+700 ps/4 = 150 ps, or 0.9 inches (2 2.86 mm) should be used. As the  stubs become longer, 
+they present a larger impedance discontinuity to the signal tra velling down the 
+transmission line, and can support significant reflections. The se impedance discontinuities 
+corrupt the signal. With increasi ng numbers of loads and increa sing length of stubs, the 
+signal is corrupted to the point  where it is no longer usable.
+Star topographies are not recomm ended. The const raints involved  in designing a star 
+topography with good signal inte grity are beyond the scope of t his document. 
+As stated in Unidirectional Point-to-Point Topographies , ideal parallel resistive termination 
+has a value equal to the charact eristic impedance of the transm ission line it is terminating. 
+The best performance is achieved when V TT is equal to half of the  signaling voltage, and 
+when this voltage is not availabl e, a Thevenin parallel termina tion is recommended, as 
+defined in the previous section.
+Figure 4-6  illustrates a Thevenin paralle l termination powered from V CCO, made up of two 
+100Ω  resistors, resulting in a V TT of VCCO/2 and a parallel equivalent resistance of 50 Ω . This 
+figure shows a topography with one driver (an LVCMOS driver) an d four receivers. The 
+driver is on the left side, the receivers are spaced at interim  points across the 50 Ω  
+transmission line, and the Theve nin parallel term ination of two  100Ω resistors is on the 
+right side. 
+Send Feedback
+
+--- PDF page 48 ---
+Zynq-7000 PCB Design Guide 48
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+The main transmission line shoul d be kept as short as possible.  Lengths up to 20 inches or 
+more are practical for most I/O standards as long as precise tr ace impedance is maintained 
+and crosstalk sources are avoide d. The lengths of interim segme nts of the main 
+transmission line need not be eq ual. Their relative lengths can  be arbitrary. Receivers at 
+different points along the main transmission line receive the s ignal with varying amounts of 
+delay, but all signal rise times are similar.
+Stubs stretching from the main transmission line to the individual receivers must be kept as 
+short as possible . The longer these stubs become, the more corrupted the receive d 
+waveforms are. Simulation and mea surement are required to asses s signal integrity at the 
+individual receivers.
+Table 4-2  lists example I/O interface typ es that can be used with the un idirectional 
+multi-drop topography.
+LVTTL and LVCMOS do not specify any canonical termination metho d. Parallel termination 
+at the end of the long t-line is  an appropriate termination met hod.
+Bidirectional Topography and Termination
+The two basic subsets of bidirec tional topographies are point-t o-point and multi-point. A 
+point-to-point topography has tw o transceivers (driver and rece iver sharing one device 
+pin), while a multi-point topogra phy can have many transceivers . Whether or not a 
+X-Ref Target - Figure 4-6
+Figure 4-6: Basic Multi-Drop Topography
+Output
+Main Transmission Line
+Input 4
+2 x Z0 = 100Ω
+2 x Z0 = 100Ω
+VCCO
+Input 2
+length < 8mm 
+Z0 = 50ΩZ0 = 50ΩZ0 = 50ΩZ0 = 50Ω
+Input 3
+length < 8mm 
+Z0 = 50Ω
+Z0 = 50Ω
+Z0 = 50Ω
+Z0 = 50Ω
+Input 1
+length < 8mm 
+UG933_c4_06_031711
+Table 4-2: Example I/O Interface Types for Unidirectional Multi-Drop I/O T opographies
+LVTTL
+LVCMOS
+HSTL
+SSTL
+Send Feedback
+
+--- PDF page 49 ---
+Zynq-7000 PCB Design Guide 49
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+topography is point-to-point or multi-point defines important a spects of the interface that 
+determine which termination strat egies are appropriate and whic h are not.
+Bidirectional Point-to-Point Topographies
+The simplest bidirectional topog raphy is point t o point. That i s, there are two transceivers 
+connected by a transmission line. Because bidirectional interfa ces need to operate equally 
+well in both directions, symmetry of the topography is desirabl e. While asymmetrical 
+topographies can be designed wit h reasonably good signal integr ity, the easiest way to 
+ensure good signal inte grity is to keep the  topography symmetri cal. Thus any termination 
+used on one side of the link shou ld also be used on the other s ide of the link. Series 
+termination ( Figure 4-8 ) is rarely appropriate for bidi rectional interfaces as incomin g 
+signals are attenuated by the series resistor of the receiving transceiver. Parallel termination 
+(Figure 4-7 ) almost always achieves better signal levels at both receivers . 
+Controlled-impedance drivers, wh ether crudely co ntrolled in the  form of a weak LVCMOS 
+driver or adaptively controlled in the form LVDCI or HSLVDCI, a lso can have good results as 
+shown in Figure 4-9 , Figure 4-10 , and Figure 4-11  (implemented with a low-drive strength 
+LVCMOS driver). Always use IBIS simulation to determine the opt imal termination resistor 
+value, V TT voltage level and VRN/VRP reference resistor values for these terminations.
+X-Ref Target - Figure 4-7
+Figure 4-7: Parallel Terminated Bidirectional Point-to-Point Topography
+X-Ref Target - Figure 4-8
+Figure 4-8: Series Terminated Bidirectional Point-to-Point Topography: Not 
+Recommended
+UG933_c4_07_031711
+VTTVTT
+Z0 = 50Ω
+RP = Z0 = 50ΩRP = Z0 = 50Ω
+RO = 25Ω
+RO = 25Ω
+UG933_c4_08_031711
+RS = Z0 – R0 = 25ΩRS = Z0 – R0 = 25Ω
+Z0 = 50Ω
+RO = 25Ω
+RO = 25Ω
+Send Feedback
+
+--- PDF page 50 ---
+Zynq-7000 PCB Design Guide 50
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+In general, parallel resistive termination (R P) has a value equal to  the characteristic 
+impedance Z 0 of the transmission line it is terminating. Some interfaces, s uch as DDR2 
+memory interfaces, use 75 Ω  termination resistors instead of 50 Ω  in an effort to open the 
+data eye. In this case, the trade-off is eye height against a s mall amount of signal reflection 
+from the impedance discontinuity . Controlled-impedance drivers are typically tuned such 
+that the driver output impedance (R O) is equal to the characteristic impedance (Z 0) of the 
+transmission line it is terminating.
+Assuming transmissi on lines with 50 Ω  characteristic impedance and a driver output 
+impedance of 25 Ω , 50Ω  parallel terminations are appropriate ( Figure 4-7 ). 
+Controlled-impedance drivers, wh ether implemented with DCI or w ith weak LVCMOS 
+drivers, should be sized to have an output impedance (R O) of 50 Ω . An example of the use 
+of a controlled-impedance driver  would be the LVDCI_15 I/O stan dard. By using 50 Ω  
+X-Ref Target - Figure 4-9
+Figure 4-9: DCI Controlled Impedance Bidirec tional Point-to-Point Topograph y
+X-Ref Target - Figure 4-10
+Figure 4-10: HSLVDCI Controlled Impedance Driv er Bidirectional Point-to-Poin t 
+Topography
+X-Ref Target - Figure 4-11
+Figure 4-11: “Weak Driver” Bidirectional Point-to-Point Topography
+UG933_c4_09_032411
+LVDCI_15
+LVDCI_15
+Z0 = 50Ω
+RO = RVRN = RVRP ≈ Z0 = 50Ω
+RO = RVRN = RVRP ≈ Z0 = 50Ω
+UG933_c4_10_032411
+LVDCI_DIV2_15
+LVDCI_DIV2_15
+VREF
+VREF
+Z0 = 50Ω
+RO = 0.5 x RVRN = 0.5 x RVRP ≈ Z0 = 50Ω
+RO = 0.5 x RVRN = 0.5 x RVRP ≈ Z0 = 50Ω
+UG933_c4_11_031711
+LVCMOS (DRIVE = 6, SLEW = FAST)
+Z0 = 50Ω
+RO ≈ Z0 = 50Ω
+LVCMOS_6F
+RO ≈ Z0 = 50Ω
+Send Feedback
+
+--- PDF page 51 ---
+Zynq-7000 PCB Design Guide 51
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+external precision resistors pla ced on the VRN and VRP pins for  that bank, the resulting 
+controlled output impedance for that bank would be 50 Ω . If 100 Ω resistors were already 
+required on the VRN and VRP pins (for the purpose of creating a  Thevenin-equivalent split 
+termination circuit equal to 50 Ω ), and a 50 Ω  controlled impedance dr iver was required in 
+the same bank, this could be accomplished by using the “DIV2” v ersions of the drivers, such 
+as LVDCI_DIV2_15 ( Figure 4-9  and Figure 4-10 ). Weak LVCMOS drivers of 6 mA to 8 mA 
+drive strength have an output im pedance approximately equal to 50Ω (Figure 4-11 ).
+Parallel terminations have the best performance when V TT (the voltage source connected to 
+the parallel termination resisto r) is equal to half of the sign aling voltage, since this is 
+typically the center voltage of the data eye. For 2.5V signals (VCCO = 2.5V), V TT is ideally 
+1.25V. In cases where this voltage is not available, it is advi sable to use a Thevenin parallel 
+termination. Thevenin parallel te rmination consists of a voltag e divider with a parallel 
+resistance equal to the characte ristic impedance of the transmi ssion line (50 Ω  in most 
+cases). The divided voltage point is designed to be at V TT. Figure 4-12  illustrates a Thevenin 
+parallel termination powered from 2.5V V CCO, made up of two 100 Ω  resistors, resulting in a 
+VTT of 1.25V and a parallel equivalent resistance (R PEQ) of 50 Ω .
+Parallel termination can be less desirable than series terminat ion or controlled-impedance 
+drivers because it dissipates mo re power. This trade-off must b e weighed against other 
+trade-offs to determine the optim um termination topography for an interface.
+Table 4-3  lists example I/O interface typ es that can be used with the bi directional 
+point-to-point topography.
+X-Ref Target - Figure 4-12
+Figure 4-12: Thevenin Parallel Termination (Bidirectional Point-to-Point Top ography)
+UG933_c4_12_031711
+RPT = 2 x Z0 = 100Ω RPT = 2 x Z0 = 100Ω
+RPT = 2 x Z0 = 100ΩRPT = 2 x Z0 = 100Ω
+VCCO = 2.5V
+VTTEQ = 1.25V
+VCCO = 2.5V
+Z0 = 50Ω
+RO = 25Ω
+RO = 25Ω
+Table 4-3: Example I/O Interface Types for Bidirectional Point-to-Point I/ O Topographies
+LVTTL
+LVCMOS
+LVDCI
+HSLVDCI
+SSTL15
+Send Feedback
+
+--- PDF page 52 ---
+Zynq-7000 PCB Design Guide 52
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 4: SelectIO Signaling
+LVTTL and LVCMOS do not specify any canonical termination metho d. Series termination is 
+not recommended for bidirectional  interfaces. Parallel terminat ion and weak drivers, 
+however, are both appropriate.
+LVDCI and HSLVDCI both implicitly  use controlled-impedance driv er termination. 
+HSTL Class II specifies parallel termination at both transceive rs. The termination voltage V TT 
+is defined as half of the supply voltage V CCO. The designer can elect either not to use 
+termination at all or to use a different termination. It is up to the designer to verify through 
+simulation and measurement that the signal integrity at the rec eiver is adequate.
+The JEDEC specifications for SSTL provide examples of both seri es termination and parallel 
+termination. The termination voltage V TT is defined as half of the supply voltage V CCO. 
+While the specification document provides examples depicting se ries termination at the 
+drivers, it is important to note  that the purpose of this is to  attempt to match the 
+impedance of the driver with that of the transmission line. Bec ause the Zynq-7000 SoC SSTL 
+drivers target to have output impedances close to 40–50 Ω , better signal integrity can be 
+achieved without any external so urce-series termination. When p ossible, it is a better 
+starting point to consider the use of the 3-state DCI I/O stand ards (“T_DCI”), which provide 
+internal parallel termination res istors that are only present w hen the output buffer is in 
+3-state. It is up to the designer to carefully choose the I/O s tandard(s) at the 7 series device, 
+drive strengths, and on-die termination (ODT) options at the ot her device(s) in the interface 
+(usually DRAM ICs) and termination topography though careful si mulation and 
+measurement. See UG471, 7 Series FPGAs SelectIO User Guide  for more details on the 
+available I/O standards and options.
+Bidirectional Multi- Point Topographies
+In more complex topographies, any transceiver in a multi-point bus can transmit to all other 
+transceivers. Usually these topographies can only run at very s low clock rates because they 
+only support very slow signal rise times (10 ns to 50 ns). While useful in some situations, the 
+drawbacks usually outweigh the benefits. The constraints involv ed in designing these 
+topographies with good signal in tegrity are beyond the scope of  this document.
+SSTL15 DCI
+SSTL18 CLASS II 
+SSTL18 CLASS II DCI
+HSTL CLASS II
+HSTL CLASS II DCI
+Table 4-3: Example I/O Interface Types for Bidirectional Point-to-Point I/ O Topographies
+Send Feedback
+
+--- PDF page 53 ---
+Zynq-7000 PCB Design Guide 53
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5
+Processing System (PS) Power and 
+Signaling
+Power
+Zynq-7000 SoC devices are divide d into several power domains. Figure 5-1  shows an 
+overview of those domains. 
+Main Power Supplies
+VCCPINT  – PS Internal Logic Supply
+VCCPINT  is a 1.0V nominal supply that powers all of the PS internal lo gic circuits. This supply 
+can be combined with V CCINT if the system does not requir e the PL supply to be powered 
+down independent of the PS.
+VCCPAUX – PS Auxiliary Logic Supply
+VCCPAUX is a 1.8V nominal supply that p owers all of the  PS auxiliary c ircuits. One of the 
+0.47 µF capacitors must have less than a 200 mil (5.1 mm) total PC B trace length from the 
+X-Ref Target - Figure 5-1
+Figure 5-1: Power Domains
+UG933_c5_01_051212
+VCCPAUX
+VCCPLL
+VCCPINT
+Processing System (PS)
+VCCO_MIO0 VCCO_DDR VCCO_MIO1
+VCCAUX
+VCCINT
+Programmable Logic (PL)
+VCCO0 VCCO1 VCCOn
+Send Feedback
+
+--- PDF page 54 ---
+Zynq-7000 PCB Design Guide 54
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+capacitor to the adjacent V CCPAUX and GND BGA vias. This supply can be combined with 
+VCCAUX if the system does not require the PL supply to be powered dow n independent of 
+the PS. 
+VCCPLL – PS PLL Supply
+VCCPLL is a 1.8V nominal supply that pro vides power to the three PS P LLs and additional 
+analog circuits. It can be powered separately or derived from t he VCCPAUX supply. If powered 
+by VCCPAUX, VCCPLL must be filtered through a 120Ω @ 100 MHz, size 0603 ferrite be ad and 
+a 10 µF or larger, size 0603 deco upling capacitor. In both cases  a 0.47 µF to 4.7 µF 0402 
+capacitor must be placed near the V CCPLL BGA via. 
+The PCB construction of the V CCPLL power supply must be carefully managed. The 
+recommended connection between th e 10 µF 0603 capa citor and the VCCPLL BGA ball is a 
+planelet with a minimum width of 80 mil (2 mm) and a length of le ss than 3,000 mil 
+(76 mm). If a planelet cannot be used then a trace with a maximu m impedance of 40Ω and 
+a length of less than 2,000 mil (50.8mm) must be used. The 0.47 µ F to 4.7 µF 0402 or 0201 
+capacitor must have a less than a  200 mil (5.1 mm) total PCB trac e length from the capacitor 
+to the adjacent V CCPLL and GND BGA vias.
+Figure 5-2  shows an example of the filtering and local capacitor circuit used when V CCPLL is 
+derived from V CCPAUX. Figure 5-3  shows an example of the layout of the same filtering 
+circuit for the CLG484 package.
+The recommended components are:
+• Ferrite bead – Murata BLM18SG121TN1
+• 10 µF capacitor – Mu rata GRM188R60G106ME47
+• 0.47µF-4.7µF capacitor – Murata GRM155R60J474KE19
+X-Ref Target - Figure 5-2
+Figure 5-2: Connecting V CCPLL
+FERRITE-120
+VCCPLL
+10 µF
+UG933_c5_02_020813
+GND
+VCCPAUX
+0.47-4.7 µF
+GND
+Send Feedback
+
+--- PDF page 55 ---
+Zynq-7000 PCB Design Guide 55
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+PS DDR Power Supplies
+VCCO_DDR  – PS DDR I/O Supply
+VCCO_DDR  is a 1.2V–1.8V nominal supply tha t supplies the DDR I/O bank i nput and output 
+drivers. This supply sources the DDR output drivers, input rece ivers and termination 
+circuitry. Its requirements are defined by the type of interfac e (DDR2, DDR3/3L or LPDDR2), 
+memory speed, and the data bus width. Table 5-1  shows the supply voltages for the 
+different memory types.
+PS_DDR_VREF0, PS_DDR_VREF1 – PS DDR Reference Voltage
+PS_DDR_VREF0 and PS_DDR_VREF1 pro vide a voltage reference for t he PS_DDR_DQ and 
+PS_DDR_DQS input receivers. They  need to be tied to a terminati on voltage (V tt) equal to 
+VCCO_DDR /2. For example, for DDR3, V CCO_DDR  is set to 1.5V, then V REF shall be set to 0.75V. 
+A resistor divider can be used to generate PS_DDR_VREF0 and PS_ DDR_VREF1. A 0.01 µF – 
+0.47 µF capacitor shall be added for decoupling. The PS DDR refe rence voltage can also be 
+generated internally. For LPDDR 2, PS_DDR_VREF0/1 shall be set t o VDDq/2 in accordance 
+with the HSUL_12 I/O standa rd. See section 2.5.7 ( MIO Pin Electrical Parameters ) in UG585, 
+Zynq-7000 SoC Technical Reference Manual .
+Note: PS_DDR_VREF0/1 should be left floating when DDR is not used or if the internal V REF is in use.
+X-Ref Target - Figure 5-3
+Figure 5-3: Filtering Circuit Layout
+UG933_c5_10_020713
+Table 5-1: PS DDR Interface I/O Supply
+DDR interface DDR2 DDR3/3L LPDDR2
+Voltage 1.8V 1.5V/1.35V 1.2V
+Send Feedback
+
+--- PDF page 56 ---
+Zynq-7000 PCB Design Guide 56
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+PS_DDR_VRN, PS_DDR_VRP – P S DDR Termination Voltage
+PS_DDR_VRN and PS_DDR_VRP provide a reference for digitally con trolled impedance (DCI) 
+calibration. For memory types that require termination (DDR2, D DR3) VRP must be pulled 
+Low to GND and VRN needs to be pulled High to V CCO_DDR . For DDR2/3, the resistor value 
+on VRP and VRN should be twice t he memory's trace and terminati on impedance. For 
+example, for a DDR3 memory with a 40Ω termination and board imp edance, an 80Ω resistor 
+must be used to pull-up/down VRP and VRN. For LPDDR2, the DCI t unes the output 
+impedance of the driver and therefore the resistor value on VRP  and VRN should be equal 
+to the transmission line impe dance, typically set to 40Ω.
+Table 5-2  shows the required values for t he DCI VRN/VRP pull-down/pull-u p resistors.
+Unused DDR Memory
+When no PS DDR memory is used, V CCO_DDR  should be tied to V CCPAUX. PS_DDR_VREF0/1 
+and PS_DDR_VRN/P should be left floating.
+PS MIO Power Supplies
+VCCO_MIO0  – PS MIO Bank 0 I/O Supply
+VCCO_MIO0  is a 1.8–3.3 volt supply. It po wers I/O Bank 500 which contain s PS_MIO[15:0], 
+PS_CLK, and PS_POR_B I/Os. 
+VCCO_MIO1  – PS MIO Bank 1 I/O Supply
+VCCO_MIO1  is a 1.8-3.3 volt supply. It po wers I/O Bank 501 which contain s PS_MIO[53:16], 
+PS_VREF_MIO, and PS_SRST_B I/Os. 
+Configuring the V CCO_MIO0 , VCCO_MIO1  Voltage Mode
+The PS I/O banks can operate in two different voltage modes, lo w (1.8V) mode and high 
+(2.5V – 3.3V) mode. Before powering on, the banks must be confi gured for the correct mode 
+otherwise, damage might occur. The I/O bank voltage is set by p ulling pins MIO[7] and 
+MIO[8] either High or Low. Table 5-3  shows the voltage mode co nfiguration (VMODE) for 
+MIO Bank 0 and Bank 1. 
+Table 5-2: DCI VRP and VRN Values
+LPDDR2 DDR2 DDR3/3L
+VRP/VRN
+40Ω 100Ω 80Ω
+(type I DCI trace 
+impedance 40 Ω)
+(type III DCI trace 
+impedance 50Ω)
+(type III DCI trace 
+impedance 40Ω)
+Send Feedback
+
+--- PDF page 57 ---
+Zynq-7000 PCB Design Guide 57
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+MIO[7] and MIO[8] are dual use p ins that are shared with the hi gh-speed 
+QSPI/NAND/SRAM interface signals.  Special care needs to be take n to avoid signal integrity 
+issues. 
+CAUTION! If the MIO bank voltage is incorrectly set, the I/O behaves unpredictably and damage might 
+occur. For example, avoid setting the MIO voltage to 3.3V while using HSTL18. Any pull-up resistors 
+should only connect to V CCO_MIO0 . An exception to this requirem ent are temporary Boundary Scan 
+EXTEST operations which require 1.8V MIO banks to  use a 2.5/3.3V VMODE se tting for correct EXTEST 
+operation.
+PS_MIO_VREF – RGMII Reference Voltage
+PS_MIO_VREF provides a reference voltage for the RGMII input re ceivers. If RGMII is being 
+used, this pin should be tied to a voltage equal to one half V CCO_MIO1 . For example, when 
+using a HSTL18 RGMII interface, V CCO_MIO1  is set to 1.8V then PS_MIO_VREF shall be set to 
+be 0.9V. A resistor divider can be used to generate PS_MIO_REF.  A 0.01 µF capacitor shall be 
+added for decoupling. If RGMII is  not being used, PS_MIO_VREF i s safe to float.
+Power Sequencing
+Refer to DS187, Zynq-7000 SoC (Z-7007S, Z-7012S, Z- 7014S, Z-7010, Z-7015, and Z-7020): 
+DC and AC Switching Characteristics  and DS191, Zynq-7000 SoC (Z-7030, Z-7035, Z-7045, 
+and Z-7100): DC and AC Sw itching Characteristics  for power supply sequencing 
+recommendations. 
+Power Supply Ramp Requirements
+Refer to DS187, Zynq-7000 SoC (Z-7007S, Z-7012S, Z- 7014S, Z-7010, Z-7015, and Z-7020): 
+DC and AC Switching Characteristics  and DS191, Zynq-7000 SoC (Z-7030, Z-7035, Z-7045, 
+and Z-7100): DC and AC Switching Characteristics  for power supply ramp recommendations 
+and requirements. Recommendation s reflect specific test conditi ons that provide the best 
+characteristics such as lowest p ower, but do not need to be fol lowed. Requirements are 
+conditions that must be followed  to meet the functional or reli ability characteristics of the 
+device.
+PCB Decoupling Capacitors
+Decoupling guidelines for the  PS supplies can be found in Table 3-2, page 15 .
+Table 5-3: Voltage Mode Configuration
+I/O Bank I/O Supply Name Programming Pin 1.8V Mode 2.5V, 3.3V Modes
+MIO Bank 0 V CCO_MIO0 MIO[7] 20 KΩ resistor to 
+VCCO_MIO0
+20 KΩ resistor to 
+ground
+MIO Bank 1 V CCO_MIO1 MIO[8] 20 KΩ resistor to 
+VCCO_MIO0
+20 KΩ resistor to 
+ground
+Send Feedback
+
+--- PDF page 58 ---
+Zynq-7000 PCB Design Guide 58
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+PS Clock and Reset
+PS_CLK – Processor Clock
+PS_CLK shall be connect ed to a clock genera tor providing a 30-6 0 MHz clock. The clock 
+must be a single-ended LVCMOS signal, using the same voltage le vel as the V CCO_MIO0  I/O 
+voltage for bank MIO0. Refer to DS187, Zynq-7000 SoC (Z-7007S, Z-7012S, Z-7014S, Z-7010, 
+Z-7015, and Z-7020): DC and AC  Switching Characteristics  and DS191, Zynq-7000 SoC 
+(Z-7030, Z-7035, Z-7045, and Z-7100): DC  and AC Switching Characteristics  for further 
+PS_CLK requirements.
+PS_POR_B – Power on Reset
+IMPORTANT: The PS_POR_B input is required to be asserted to GND during the power-on sequence 
+until V CCPINT , VCCPAUX  and VCCO_MIO0  have reached minimum operating levels. Before V CCPINT  reaches 
+0.80V at least one of the four following conditions is  required during the power-off stage: the PS_POR_B 
+input is asserted to GND, the reference clock to the PS_CLK input is disabled, V CCPAUX  is lower than 
+0.70V, or V CCO_MIO0  is lower than 0.90V. The condition must be held until V CCPINT  reaches 0.40V to 
+ensure PS eFUSE integrity.
+PS_SRST_B – External System Reset
+The PS system reset (PS_SRST_B) is an active-Low signal that is  mostly used for debugging proposes. 
+PS_SRST_B must be High to begin the boot process. If PS_SRST_B is not used it can be pulled High to 
+VCCO_MIO1 .
+Boot Mode Pins
+MIO[8:2] is used to configure the boot mode, PLL bypass, and MI O voltage. All designs must 
+include a 20 KΩ  pull-up or pull-down resistor on  these pins to set the required  setting.
+MIO[8] is a dual use pin that is shared with the high-speed QSP I/NAND/SRAM interface 
+signals. Special care needs to b e taken to avoid signal integri ty issues. To avoid signal 
+integrity issues, limit the stub length to the pull-up or pull- down resistor to < 10 mm.
+When system design requires the modes to be changeable, it is r ecommended to not use a 
+resistor tree to set the mode bu t instead connect one pull-up/d own resistor to the mode 
+pin and place a jumper on the ot her side of the resistor to sel ect between pull-up or 
+pull-down. See Figure 5-4  for an example.
+Note: PROGRAM_B, INIT_B, and DONE shou ld not be left floating. Refer to UG470, 7 Series FPGAs 
+Configuration User Guide  for more information on h ow to treat these pins.
+Note: The PL system JTAG interface, PL_JTAG, should have its signals TDI, TMS, and TCK pulled-up.
+Send Feedback
+
+--- PDF page 59 ---
+Zynq-7000 PCB Design Guide 59
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+Dynamic Memory
+Zynq-7000 SoC devices support DDR 2, DDR3/3L, and LPDDR2 (mobile  DDR) dynamic 
+memory. The memory is connected to dedicated pin s in I/O Bank 5 02. This bank has 
+dedicated I/O, termination, an d reference volt age supplies. 
+DDR runs at very high speeds and special care need to be taken in board layout to ensure 
+signal integrity. The following sections show the recommendatio ns for DDR memory 
+designs for Zynq-7000 SoC devices.
+DDR Interface Signal Pins
+Table 5-4  lists all dynamic memory int erface signals in Bank 502.
+X-Ref Target - Figure 5-4
+Figure 5-4: Setting Mode Pins
+UG585_c30_03_020713
+GND
+VCCO_MIO0
+1
+2
+3
+MIO
+20 KΩ
+Table 5-4: DDR Interface Signal Pins
+Pin Name Direction Description
+DDR_CK_P O Differential clock output positive
+DDR_CK_N O Differential clock output negative
+DDR_CKE O Clock enable
+DDR_CS_B O Clock select
+DDR_RAS_B O RAS ro w address select
+DDR_CAS_B O CAS column address select
+DDR_WE_B O Write enable
+DDR_BA[2:0] O Bank address
+DDR_A[14:0] O Address
+DDR_ODT O Output dynamic termination
+DDR_DRST_B O Reset
+Send Feedback
+
+--- PDF page 60 ---
+Zynq-7000 PCB Design Guide 60
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+Unused DDR pins should be connected as shown in Table 5-5 . 
+Note: For PS_DDR_DQxx, ensur e that byte lines are kept together. PS_D DR_ADDR0 should always be 
+used. If bits must be omitted fo r chip select or other function ality, omit upper bit (PS_ADDR14) 
+instead.
+For designs utilizing single-end ed DQS, connect the DQS signal to DQS_P. DQS_N can either 
+be connected to the DQS_B I/O of the SDRAM, or via resistor div ider to VCCO/2.
+DDR_DQ[31:0] I/O Data
+DDR_DM[3:0] O Data mask
+DDR_DQS_P[3:0] I/O Differential data strobe positive
+DDR_DQS_N[3:0] I/O Differential data strobe negative
+DDR_VRP I/O Used to calib rate input termination
+DDR_VRN I/O Used to calib rate input termination
+DDR_VREF[1:0] I/O Reference voltage
+Table 5-5: DDR Unused Pins
+Unconnected Pins Comments
+DDR Unused Pins, x16 non-ECC
+O Unconnected
+DQ/DQS IO Unconnected, internal pull-up by software
+IO Unconnected, internal pull-up by software
+DDR Unused Pins, x16 ECC
+O
+Unconnected
+DQ/DQS IO Connect to SDRAM
+Other IO Unconnected, internal pull-up by software
+Table 5-4: DDR Interface Signal Pins (Cont’d)
+Pin Name Direction Description
+Send Feedback
+
+--- PDF page 61 ---
+Zynq-7000 PCB Design Guide 61
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+Dynamic Memory Implementation
+Figure 5-5 , Figure 5-6  and Figure 5-7  show examples of implem enting DDR memory on 
+typical boards.
+X-Ref Target - Figure 5-5
+Figure 5-5: DDR3/3L Board Implementation
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+Addr, Command,
+Contrl
+(Addr, we_b,
+ras_b, cas_b,
+odt, cs_b)
+Addr, Command, Contrl
+(Addr, we_b,
+ras_b, cas_b,
+odt, cs_b)
+clkCLK_P
+CLK_N
+CKE
+DRST_B
+Cke
+rset_b
+clk clk clk
+Addr, Command,
+Contrl
+(Addr, we_b,
+ras_b, cas_b,
+odt, cs_b)
+Addr, Command,
+Contrl
+(Addr, we_b,
+ras_b, cas_b,
+odt, cs_b)
+Addr, Command,
+Contrl
+(Addr, we_b,
+ras_b, cas_b,
+odt, cs_b)
+VREF VDDQ
+VREF VDDQ VREF VDDQ VREF VDDQ
+VREF VDDQ VREF VDDQ VREF VDDQ VTT
+Rterm
+Rclk
+Rzq
+UG585_c30_04_022814
+ZQ
+ZQ
+ZQ
+ZQ
+Rzq
+Data Group
+(dq, dqs, dm)
+Data Group
+(dq, dqs, dm)
+Data Group
+(dq, dqs, dm)
+VRN
+VRP
+VREF
+VTT
+VREF
+VTTVDDQ
+VDDQ
+Data Group
+(dq, dqs, dm)
+Data Group 0
+(dq, dqs, dm)
+Data Group 1
+(dq, dqs, dm)
+Data Group 2
+(dq, dqs, dm)
+Data Group 3
+(dq, dqs, dm)
+Rzq
+Rvrnp
+Rzq
+Rdown
+Cke
+rset_b
+Cke
+rset_b
+Cke
+rset_b
+Rvrnp
+Rterm
+VTTZYNQ DDR3 DDR3
+DDR
+Termination
+Regulator
+DDR3 DDR3
+Send Feedback
+
+--- PDF page 62 ---
+Zynq-7000 PCB Design Guide 62
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+X-Ref Target - Figure 5-6
+Figure 5-6: DDR2 Board Implementation
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF
+VTT
+VREF
+VTTVDDQ
+VDDQ
+VDDQ
+DDR
+Termination
+Regulator
+VTT
+Rterm
+Rdown
+VREF VDDQ
+VREF VDDQ
+Addr, Command, Contrl
+(Addr, we_b, ras_b,
+cas_b, cs_b)
+Addr, Command, Contrl (Addr,
+we_b, ras_b, cas_b, odt, cs_b)
+Addr, Command, Contrl (Addr,
+we_b, ras_b, cas_b, odt, cs_b)
+cke
+cke cke
+cke
+Addr, Command, Contrl (Addr,
+we_b, ras_b, cas_b, odt, cs_b)
+Addr, Command, Contrl (Addr,
+we_b, ras_b, cas_b, odt, cs_b)
+CLK_P
+CLK_N
+Cke
+VRN
+VRP
+Data Group 0
+(dq, dqs, dm)
+Data Group 1
+(dq, dqs, dm)
+Data Group 2
+(dq, dqs, dm)
+Data Group
+(dq, dqs, dm)
+Data Group
+(dq, dqs, dm)
+Data Group
+(dq, dqs, dm)
+Data Group
+(dq, dqs, dm)
+UG933_c5_05_020614
+Data Group 3
+(dq, dqs, dm)
+Rvrnp
+Rvrnp
+ZYNQ
+DDR2 DDR2
+DDR2 DDR2
+Rclk
+  CLK
+_P_N
+  CLK
+_P_N
+Rdown
+ODT   CLK
+_P_N
+  CLK
+_P_N
+Send Feedback
+
+--- PDF page 63 ---
+Zynq-7000 PCB Design Guide 63
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+DDR Supply Voltages
+Table 5-6  lists the different supply, ref erence and termination voltages  required for 
+LPDDR2/DDR2/DDR3 memory. These vo ltages are also required to po wer the DDR I/O bank, 
+reference, and termination voltages.
+Note: VREF should track the midpoint of th e VDD supplied to the DRAM and ground via 
+low-impedance paths. This can be  done with a resistive divider or by a regulator that tracks this 
+midpoint. If resistive dividers are used, a separate divider an d high-frequency decoupling capacitor 
+is recommended for each IC. If a  regulator is used, a low imped ance plane or planelet is 
+recommended for distribution.
+X-Ref Target - Figure 5-7
+Figure 5-7: LPDDR2 Board Implementation
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VREF VDDQ
+VDDQ
+Rdown
+VREF VDDQ
+VREF VDDQ
+Addr, Command, Contrl
+(Addr, cs_b)
+Addr, Command, Contrl
+(CA, cs_b)
+clkcke
+clkcke
+Addr, Command, Contrl
+(CA, cs_b)
+clk
+Cke
+VRN
+VRP
+Data Group 0
+(dq, dqs, dm)
+Data Group 1
+(dq, dqs, dm)
+Data Group 2
+(dq, dqs, dm)
+Data Group 0
+(dq, dqs, dm)
+Data Group 1
+(dq, dqs, dm)
+Data Group 0
+(dq, dqs, dm)
+Data Group 1
+(dq, dqs, dm)
+UG933_c5_06_102413
+Data Group 3
+(dq, dqs, dm)
+Rvrnp
+Rvrnp
+zq
+Rzq
+zq
+Rzq
+ZYNQ
+LPDDR2
+LPDDR2
+Table 5-6: DDR Voltage
+Voltage LPDDR2 DDR2 DDR3 DDR3L Comments
+VCCO_DDR
+VDDQ
+1.2V 1.8V 1.5V 1.35V LPDDR2 devices also require V DD1 (1.8V) and 
+VDD2 (1.2V)
+Send Feedback
+
+--- PDF page 64 ---
+Zynq-7000 PCB Design Guide 64
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+DDR Termination
+For better signal integrity, DDR 2 and DDR3 clock, address, comm and and control signals 
+need to be terminated. For DDR2,  ODT and CKE are not terminated  and should be pulled 
+down during memory initializatio n with a 4.7 kΩ resistor to GND.  For DDR3, the DRST_B 
+signal is not terminated and sho uld be pulled down during memor y initialization with a 
+4.7 kΩ resistor to GND.
+LPDDR2 does not require termination.
+Table 5-7  shows the DDR termination requirements.
+Note: DDR3 memory also supports terminated DQS signals through the TD QS_P and TDQS_N pins. 
+This feature is not supported on Zynq-7000 SoC devices and thos e pins should be left floating.
+DDR Trace Length
+All DDR memory devices should be placed as closely to the Zynq- 7000 SoC device as 
+possible. Table 5-8  shows the maximum recommended t race lengths for DDR signals. 
+In addition, DDR signals also re quire matched trace delays, whi ch include package delays. 
+Table 5-9  shows the recommended delay mat ching for DDR. Differential tra ces should be 
+delay matched such that the sign al crossing point occurs in the  linear region of the rising 
+and falling edges.
+VTT VDDQ /2 V DDQ /2 V DDQ /2 V DDQ /2
+Use a DDR termination regulator or a 
+resistor voltage div ider to generate V TT and 
+VREF
+PS_DDR_V REF0
+PD_DDR_V REF1
+VREF
+VDDQ /2 V DDQ /2 V DDQ /2 V DDQ /2
+Table 5-6: DDR Voltage (Cont’d)
+Voltage LPDDR2 DDR2 DDR3 DDR3L Comments
+Table 5-7: DDR Termination
+Termination LPDDR2 DDR2 DDR3/3L Comments
+Rterm N/A 50Ω 40Ω
+Rclk N/A 100Ω 80Ω
+Rdown 4.7  K Ω 4 . 7 K Ω 4 . 7 K Ω There is no DDR_DRST_B in LPDDR2/DDR2 device 
+side
+Table 5-8: DDR Max Trace Length
+Signal Group LPDDR2 DDR2 DDR3/3L
+Data Group 1.5” 8.55” 8.55”
+Address, Command, Control 1.5” 8.55” 8.55”
+Send Feedback
+
+--- PDF page 65 ---
+Zynq-7000 PCB Design Guide 65
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+The skew limits can be increased  if the memory interface is not  operated at the maximum 
+frequency, and/or if a faster memory device is utilized. See Appendix A, Processing System 
+Memory Derating Tables  for derating tables for DDR3, DDR3L, and LPDDR2.
+Route the CK traces to be equal to or longer than the DQS trace s per byte lane. This is 
+necessary because:
+• The write leveling is capable of adjusting the clock to write DQS alignment over a wide 
+range, assuming the clock trace length is longer than the DQS t races.
+• The read leveling is capable of adjusting the read data eye to  read DQS over a wide 
+range. The adjustment is per byt e, so board skew between bits ( DQ,DM) should be 
+minimized, as indicated in Table 5-9 .
+• There is no automatic training for aligning command/address to  clock, but a fixed 
+offset is programmable and can b e used if necessary. Skew betwe en CK and 
+address/control should be mi nimized, as indicated in Table 5-9 .
+DDR Trace Impedance 
+All DDR signals except DDR_DRST_ B require controlled impedance.  DDR_CKE also requires 
+controlled impedance in DDR3/3L. Table 5-10  shows the required trace impedance for DDR 
+signals.
+DDR3 and LPDDR2 memory also requ ire an additional resistor conn ected to the ZQ pin to 
+calibrate the device's output impedance. Table 5-11  shows the required RZQ values.
+Ω 
+Table 5-9: DDR Delay Match
+Signal Group LPDDR2 DDR2 DDR3/3L
+DQ/DM to DQS_P/N in data group ±10 ps ±20 ps ±10 ps
+Address/Control to CK_P/N ±10 ps ±25 ps ±10 ps
+Table 5-10: DDR Trace Impedance
+Signal Group LPDDR2 DD R2 DDR3/3L Comments
+Single-ended 40Ω 50Ω 40Ω ±10% tolerance
+Differential 80 Ω 100Ω 80Ω ±10% tolerance
+Table 5-11: DDR ZQ
+ZQ LPDDR2 DDR2 DDR3/3L
+Rzq 240Ω N/A 240Ω
+Send Feedback
+
+--- PDF page 66 ---
+Zynq-7000 PCB Design Guide 66
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+DDR Routing Topology
+Based on the chosen memory type,  the number of memory devices a nd layout 
+requirements, different routing topologies can be used for DDR memory. Figure 5-8  shows 
+three different topologies.
+In the fly-by topology, TL0 shou ld be 0.0-5.3 inches, with TL1 0.35-0.75 inches, and TL2 
+0.0-1.0 inches. The total le ngth should 0.0-8.55 inches.
+In a point-to-point configuratio n the total length should be 0. 0-8.55 inches. Rterm should 
+be placed close to the load.
+In a balanced T-branch configuration, TL0 should be 0.0-3.0 inc hes, with trace lengths TL1, 
+TL2, and Tsub kept as short as possible; Rterm should be close to the intersection of TL0 and 
+the TL1 split. All TL1 branches must be the same electrical len gth and routed on the same 
+layer. Pay attention to crosstalk-induced noise due to serpenti ne routing. This also applies 
+to all TL2 branches.
+RECOMMENDED: Fly-by and point-to-point routing is re commended for optimal memory performance.
+X-Ref Target - Figure 5-8
+Figure 5-8: DDR Routing Topologies
+ZYNQ DDR
+VTT VTT
+Tsub
+Tsub
+TL2
+TL0
+TL1
+Rterm Rterm
+Balanced T -branchPoint-to-point
+UG585_c30_07_082515
+DDR
+DDR
+DDR
+DDR
+DDR DDR DDR DDR
+VTT
+Rterm
+TL0 TL1 TL1 TL1 TL2
+Fly-by
+TL1
+TL2
+Send Feedback
+
+--- PDF page 67 ---
+Zynq-7000 PCB Design Guide 67
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+Table 5-12  shows the recommended routing t opologies. Byte and bit swappin g is allowed 
+to facilitate PCB routing, excep t for LPDDR2, which specificall y forbids swapping. When 
+swapping bits, keep all bits  within the same byte group.
+MIO/EMIO IP Layout Guidelines
+This section lists MIO/EMIO inte rface-specific layout guideline s.
+CAN (Controller Area Network)
+A level shifter must b e implemented if using a CAN PHY that ope rates at 5.0V. 
+Ethernet GEM
+Depending which RGMII specificat ion the external PHY supports, the TX/RX clocks might 
+need to be delayed on the PCB re lative to their respective data  and control lines:
+• PHYs that support RGMII v1.3
+° Requires clock to be delayed using longer PCB routes by 1.5 ns –  2.0 ns with respect 
+to average delay of DATA[3:0] and CTL
+° Delay skew for DATA[3:0] and CTL  should be less than 100 ps incl uding package 
+time
+• PHYs that support RGMII v2.0 without internal delays
+° Requires clock to be delayed using longer PCB routes by 1.5 ns –  2.0 ns with respect 
+to average delay of DATA[3:0] and CTL
+° Delay skew for DATA[3:0] and CTL  should be less than 100 ps incl uding package 
+time
+Table 5-12: DDR Routing Topology
+Signal Group LPDDR2 DDR2 DDR3/3L Number of DDR 
+Devices
+Data Point-to-point Point-to-point Point-to-point
+Clock
+Point-to-point Point-to-point Point-to-point 1
+T-branch T-branch Fly-by 2
+N/A T-branch Fly-by 4
+Address, 
+Command, 
+Control
+Point-to-point Point-to-point Point-to-point 1
+T-branch T-branch Fly-by/T-branch 2
+N/A T-branch Fly-by/T-branch 4
+Send Feedback
+
+--- PDF page 68 ---
+Zynq-7000 PCB Design Guide 68
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+• PHYs that support RGMII v2.0 wi th internal delays (RGMII-ID)
+° Delay skew for DATA[3:0] and CTL  to clock delay should be less than ±50 ps 
+including package time
+IIC
+A 4.7 kΩ pull-up resisto r shall be placed at the far end of the SCL and SDA lines, furthest 
+from the Zynq-7000 SoC device. A level-shifter/repeater might b e required depending on 
+the particular multiplexers used.
+RECOMMENDED: The I2C controller in Zynq-7000 SoC’s PS7 does  not implement the circuitry to filter 
+out glitches as required by the I2C controller specificat ion v2.1.   External glitch filters on the SDA and 
+SCL lines are recommended to avoid an incorrect START or STOP condition or a false trigger.
+SDIO
+A 40Ω–60Ω series resistor should be placed on the CLK line, as close to the MIO signal pin 
+as possible.
+RECOMMENDED: When using the MIO interface, the SDIx_C LK signal acts as a clock feedback 
+internally. Place a 0 Ω resistor on the SDx_CLK line, as close to the MIO signal pin as possible. The 0 Ω 
+resistor can be changed to a different value later as  simulation/characterization warrants. It is highly 
+recommended to perform a signal integrity analysis on the SDIx_CLK line at the near (close to the 
+Zynq-7000 SoC device) and far ends.
+A level-shifter might be require d depending on the particular v oltages used on the 
+Zynq-7000 SoC device and SD chip. PCB and package delay skew fo r SD_DAT[0:3] and 
+SD_CMD relative to SD_CLK must be between 50–200 ps. If a level translator is used for this 
+interface, additional delay is required for the SD_DATA[0:3] an d SD_CMD to match skew to 
+the SD_CLK net. Asynchronous signals SD_CDn and SD_WPn have no timing relationship to 
+SD_CLK. The CDn and WPn lines should both be pulled up with the ir own 50 kΩ resistors to 
+the MIO I/O voltage.
+RECOMMENDED: When using the EMIO interface, place a 0 Ω resistor on the EMIOSDIOxCLKFB line, as 
+close to the EMIOSDIOxCLK signal pin as possible. The 0 Ω resistor can be changed to a different value 
+later as simulation/characterization warrants. 
+Temperature Sensing Diodes
+Note:  If unused, the DXP and DXN pins for the temperature sensing in terface should be tied 
+to ground.
+Send Feedback
+
+--- PDF page 69 ---
+Zynq-7000 PCB Design Guide 69
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+Trace Port Interface Unit (TPIU)
+When operating the TPIU in MIO m ode, the trace clock output sho uld be delayed by 
+approximately one half clock per iod. This can be done on the PC B, or by the debugging 
+device (ARM_DSTREAM, Lau terbach, Agilent, etc).
+Trace B
+Tx Path: The clock to data skew should be targeted to 2.6 ns to center-a lign the clock to the 
+data for all voltages. The clock and data are output data-align ed, so the expectation is that 
+the board clock path will have 2. 6 ns of additional delay with respect to the data:
+clock path delay - data path delay = 2.6 ns
+This shift must be provided eith er on the board or by the trace  debugger tools. ARM 
+DSTREAM, Lauterbach & Agilent Trace debugger tools support indi vidually adjustable trace 
+clk/data signals.
+USB ULPI
+PCB and package delay should be kept to 2.0 ns or shorter to mee t the 60 MHz operating 
+target. PCB and package delay sk ew for DATA[7:0], DIR, NXT, and  STP should be less than 
+±100 ps. 
+RECOMMENDED: It is recommended that the clock trace shou ld always be shorter than the data and 
+control signals to improve hold time.
+QSPI
+The clock, data, and SS lines are  recommended to have matched l engths to facilitate 
+meeting setup and hold times. PC B and package delay skew for QS PI_IO[0:3] and QSPI_SS 
+lines relative to QSPI_SCLK shoul d be less than ±50 ps. Keeping the clock and data lines 
+equal provides greater immunity t o undesirable setup and hold t ime effects. It is highly 
+recommended to perform a signal i ntegrity analysis on the clock  line at the near (close to 
+Zynq-7000 SoC device) and far ends.
+The overall trace delays of the clock and data lines affect the  maximum frequency at which 
+the QSPI interface can run. 
+IMPORTANT: An important rule that must be followed is th at the clock-to-out time of the flash device 
+(tckoflash) plus twice the maximum PCB trace length delay (Tpd) must be greater than the hold time 
+requirement of the Zynq-7000 SoC device. In other words:
+TQSPICKD <  Tckomin flash  + 2 * Tpd (requirement)
+Send Feedback
+
+--- PDF page 70 ---
+Zynq-7000 PCB Design Guide 70
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+For example, with a Zy nq-7000 SoC hold time requirement of 1.3 n s, and a flash 
+clock-to-out of 1.0 ns, the propagation delay of the clock and d ata lines must be at least 
+0.15 ns. With a higher hold time requirement, the PCB trace dela ys will need to increase. 
+The following table shows minimum  trace delays depending on var ious timing scenarios:
+Maximum Operating Frequenc y (Feedback Mode Enabled)
+Note:  To operate QSPI at the highest possible frequency, feedback mo de must be enabled. 
+To enable this mode, MIO pin 8 m ust be programmed as the feedba ck output clock and 
+must only be connected to a pull-up/pull-down resistor on the P CB for boot strapping (see 
+Boot Mode Pins, page 58 ).
+As long as the clock and data li nes are matched and at least th eir minimum length per the 
+rule above, the maximum frequenc y for the QSPI interface is the  lesser  of:
+Equation 5-1
+Equation 5-2
+Equation 5-3
+For Fmax1, TQSPICKOMAX and TQSPIDCK are the respective clock-to -out and setup times of 
+the Zynq-7000 SoC device. For Fm ax2, Tckoflash and Tsuflash are  the respective 
+clock-to-out and setup times of the flash device, and Tpd is th e maximum PCB propagation 
+delay which includes Zynq device package propagation delay alon g with the flash package 
+propagation delay. (Zynq device propagation delays are availabl e in the Vivado tools. See 
+flash vendor documentation for f lash propagation delays). For F max3, Tholdflash is the 
+input hold time of the flash device, and TQSPICKOMIN is the min imum clock-to-out time of 
+the Zynq-7000 device.
+TQSPICKD 
+(ns)
+Tckominflash 
+(ns)
+Minimum Tpd
+ (ns)
+1.3 0.0 0.65
+1.3 1.0 0.15
+3.0 0 1.50
+3.0 1.0 1.0
+Fmax 1 1
+2 TQSPICKOMAX Tsu flash+()×-----------------------------------------------------------------------=
+Fmax 2 1
+Tcko flash TQSPIDCK 2 Tpd×()++----------------------------------------------------------------------------=
+Fmax 3 1
+2 Thold flash TQSPICKOMIN–()×---------------------------------------------------------------------------=
+Send Feedback
+
+--- PDF page 71 ---
+Zynq-7000 PCB Design Guide 71
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 5: Processing System (PS) Power and Signaling
+Using data from DS191 and a popular flash vendor’s data sheet, the effect of trace delay on 
+the maximum frequency can be illustrated:
+As can be seen from the table, Fmax3 is not dependent on trace delay as long as the clock 
+and data delays are equal. Fmax3  is only of concern with an unu sually high hold time 
+requirement for the flash device. It is recommended to avoid fl ash devices with hold times 
+greater than 4.0 ns.
+TQSPICKO 
+min (ns)
+TQSPICKO 
+max (ns)
+TQSPIDCK 
+(ns)
+Tckoflash  
+(ns)
+Tsuflash 
+(ns)
+Tholdflash 
+(ns) Tpd (ns) Fmax1 
+(MHz)
+Fmax2 
+(MHz)
+Fmax3 
+(Mhz)
+Fmax 
+(MHz)
+0.0 3.4 2.0 7.0 2.0 3.0 0.175 100 107 166 100
+0.0 3.4 2.0 7.0 2.0 3.0 0.35 100 103 166 100
+0.0 3.4 2.0 7.0 2.0 3.0 0.525 100 99 166 99
+0.0 3.4 2.0 7.0 2.0 3.0 0.70 100 96 166 96
+0.0 3.4 2.0 7.0 2.0 3.0 0.875 100 93 166 93
+0.0 3.4 2.0 7.0 2.0 3.0 1.75 100 80 166 80
+Send Feedback
+
+--- PDF page 72 ---
+Zynq-7000 PCB Design Guide 72
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 6
+Migration from XC7Z030-SBG485/SBV485 
+to XC7Z015-CLG485 and 
+XC7Z012S-CLG485 Devices
+Introduction
+Package migration across a devic e family is a common feature am ong Xilinx devices. The 
+pinout remains consistent, with the biggest difference being mo re available I/Os in bigger 
+packages. However, a unique case arises when migrating from an XC7Z030-SBG485 (or 
+SBV485) device to an XC7Z015-CLG4 85 device, as there are more s ignificant differences 
+between the devices other than p inout. The designer wishing to migrate between these two 
+devices needs to be aware of these differences.
+Differences between XC7Z030-SBG485/SBV485, 
+XC7Z015-CLG485, and XC7Z012S-CLG485 Devices
+When migrating from an XC7Z030- SBG485/SBV485 device to an XC7Z0 15-CLG485 or 
+XC7Z012S-CLG485 device, some key differences should be noted in  regards to functionality, 
+performance, packaging, transcei vers, PCB layout, and software (see Table 6-1 ).
+Table 6-1: Key Differences Between XC7Z030-SBG485/SBV485, XC7Z012S-CLG485,  and 
+XC7Z015-CLG485 Devices
+XC7Z030-SBG485/SBV485 XC7Z015-CLG485 XC7Z012S-CLG485
+Die/Fabric Kintex-7 Artix-7 Artix-7
+Package Type Bare/Flip Chip Wirebond Wirebond
+Processor Speed 1 GHz, Dual Core 866 MHz, Dual Core 766 MHz, Single C ore
+Power Supply Tolerance 3% 5% 5%
+Bank 34, pins H8/R8 VRP/VRN (for DCI) No DCI No DCI
+Bank 35, pins H5/H6 VRP/VRN (for DCI) No DCI No DCI
+Bank 34 HP I/Os HR I/Os HR I/Os
+Bank 35 HP I/Os HR I/Os HR I/Os
+Send Feedback
+
+--- PDF page 73 ---
+Zynq-7000 PCB Design Guide 73
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 6: Migration from XC7Z030-SBG485 /SBV485 to XC7Z015-CLG485 and 
+Functional and Performance Differences
+The main functional and performa nce-related difference between the three devices is the 
+programmable logic upon which e ach is based. The XC7Z030-SBG485 /SBV485 device 
+utilizes Kintex®-7 logic, the XC 7Z015-CLG485 and XC7Z012S-CLG48 5 devices utilize 
+Artix®-7 logic. Kintex-7 device performance characteristics are  higher than Artix-7 device 
+performance characteristics, as Artix-7 devices are generally g eared for lower-cost 
+applications. There will be timin g differences as a result, so careful timing analysis will need 
+to be performed. For a general overview of Zynq-7000 devices as  they pertain to Kintex-7 
+and Artix-7 device architectures, refer to the Zynq-7000 SoC Overview (DS190). For more 
+specific information regarding Kintex-7 and Artix-7 device arch itectures, refer to the 
+Kintex-7 FPGAs Data Sheet  (DS182), and the Artix-7 FPGAs Data Sheet (DS181).
+Package Differences
+The second-most important difference is in regards to packaging . The different package 
+types (bare/flip chip versus wirebond) results in flight time d ifferences between same I/Os. 
+For designs targeting maximum pe rformance, PCB and system simul ations are crucial to 
+determine if system-wide timing can be met. 
+There are also a number of pinout differences between the two p ackages, as identified in 
+Table 6-1 . Full package details, including links to the respective packa ge files, can be found 
+in the Zynq-7000 SoC Packaging and Pi nout Product Specification  (UG865).
+Processor Differences
+Although both the XC7Z015-CLG485 and XC7Z012S-CLG485 devices ar e based on the Artix 
+logic and have the same packagin g technology, the XC7Z012S-CLG4 85 device only has a 
+single core A9 processor and does not support the faster -3 spe ed grade. Both the XC7Z015 
+and XC7Z035 devices have dual core A9 processors. There are als o performance differences 
+between these three devices, as identified in Table 6-1 . 
+Transceiver Differences
+The XC7Z030-SBG485/SBV485 device utilizes the higher-performanc e GTX transceivers. The 
+XC7Z015-CLG485 and XC7Z012S-CLG48 5 devices utilize high perform ance GTP 
+Bank 112 (MGT) GTX GTP GTP
+Bank 112, pin V7 MGTAVTTRCAL Not connected Not connected
+Bank 112, pin W3 MGTVCCAUX No t Connected Not Connected
+Xilinx Design Software Vivado and ISE Vivado Only Vivado Only
+Table 6-1: Key Differences Between XC7Z030-SBG485/SBV485, XC7Z012S-CLG485,  and 
+XC7Z015-CLG485 Devices (Cont’d)
+XC7Z030-SBG485/SBV485 XC7Z015-CLG485 XC7Z012S-CLG485
+Send Feedback
+
+--- PDF page 74 ---
+Zynq-7000 PCB Design Guide 74
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Chapter 6: Migration from XC7Z030-SBG485 /SBV485 to XC7Z015-CLG485 and 
+transceivers. GTX and GTP transceivers share many of the same f eatures, but some notable 
+differences are in regards to pow er supply tolerances, as well as different transceiver 
+software wizards. For more information about GTX and GTP transc eivers, please refer to the 
+7 Series FPGAs GTX/GTH Transceivers User Guide  (UG476), as well as the 7 Series FPGAs GTP 
+Transceivers User Guide  (UG482).
+PCB Layout Considerations
+The key items to note from a PCB layout perspective are that ba nks 34 and 35 are high 
+performance I/O banks in the XC7Z030-SBG485/SBV485 device, so c are must be made not 
+to exceed valid voltage levels on those banks. In addition, ban k 112 contains two pins that 
+are not connected on the XC7Z015-CLG485 and XC7Z012S-CLG485 dev ices, but that are 
+connected on the XC7Z030-SBG485/SBV485 device.
+Software Considerations
+The Zynq-7000 XC7Z015-CLG485 and XC7Z012S-CLG485 devices are no t supported in the 
+ISE Design Suite and you shoul d not use the Zynq-7000 XC7Z030 d evice in the SBG485 
+package in an attempt to migrate  to a Zynq-7000 XC7Z015-CLG485 or XC7Z012S-CLG485 
+device in the ISE Design Suite. You must use the Vivado Design Suite to migrate from the 
+Zynq-7000 XC7Z030 device in the SBG485/SBV485 packages to the Z ynq-7000 
+XC7Z015-CLG485 or XC7Z012S-CLG485 device.
+Send Feedback
+
+--- PDF page 75 ---
+Zynq-7000 PCB Design Guide 75
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix A
+Processing System Memory Derating 
+Tables
+The skew numbers presented in Table 5-9, page 65  were calculated to operate the memory 
+interfaces at their maximum data  rates. Some of those skew limi ts can be rela xed if the 
+respective memory interface is not intended to be operated at t he maximum data rate. The 
+tables in this appendix represent the extent to which the respe ctive skew numbers can be 
+relaxed based on the speed ratin g of the SoC, the memory compon ent rating, and the 
+actual speed at which the system is operating.
+For example, for DDR3 DQ/DM to DQ S (Table 1) using an SoC rated  at 1,333 Mb/s and a 
+memory component rated  at 1,600 Mb/s while operating at 1,333 Mb/ s, the skew can be 
+relaxed from 10 ps to 38 ps.
+Table A-1: DDR3 DQ/DM  to DQS Skew Limit
+SoC Rating Memory Component Rating
+Rated Actual 2,133 1,866 1,600 1,333 1,066 800
+1,333
+1,333 69 56 38 10 N/A N/A
+1,066 150 150 131 104 69 N/A
+800 150 150 150 150 150 150
+1,066
+1,066 104 91 73 45 10 N/A
+800 150 150 150 150 150 150
+800 800 166 153 135 107 72 10
+Table A-2: DDR3 Address to Clock Skew Limit
+SoC Rating Memory Component Rating
+Rated Actual 2,133 1,866 1,600 1,333 1,066 800
+1,333
+1,333 60 50 30 10 N/A N/A
+1,066 150 150 150 150 125 N/A
+800 150 150 150 150 150 150
+1,066
+1,066 133 123 103 83 10 N/A
+800 150 150 150 150 150 150
+800 800 150 150 150 150 85 10
+Send Feedback
+
+--- PDF page 76 ---
+Zynq-7000 PCB Design Guide 76
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix A: Processing System Memory Derating Tables
+Table A-3: DDR3L DQ/DM to DQS Skew Limit
+SoC Rating Memory Component Rating
+Rated Actual 2,133 1,866 1,600 1,333 1,066 800
+1,333
+1,333 69 56 15 10 N/A N/A
+1,066 150 150 109 104 69 N/A
+800 150 150 150 150 150 150
+1,066
+1,066 104 91 50 45 10 N/A
+800 150 150 150 150 150 150
+800 800 150 150 113 107 72 10
+Table A-4: DDR3L Address to Clock Skew Limit
+SoC Rating Memory Component Rating
+Rated Actual 2,133 1,866 1,600 1,333 1,066 800
+1,333
+1,333 60 50 30 10 N/A N/A
+1,066 150 150 150 150 125 N/A
+800 150 150 150 150 150 150
+1,066
+1,066 133 123 103 83 10 N/A
+800 150 150 150 150 150 150
+800 800 150 150 150 150 85 10
+Table A-5: LPDDR2 DQ/DM to DQS Skew Limit
+SoC Rating Memory Component Rating
+Rated Actual 800 667 533 400
+800
+800 10 N/A N/A N/A
+667 135 67 N/A N/A
+533 150 150 150 N/A
+400 150 150 150 150
+Table A-6: LPDDR2 Address to Clock Skew Limit
+SoC Rating Memory Component Rating
+Rated Actual 800 667 533 400
+800
+800 10 N/A N/A N/A
+667 150 150 N/A N/A
+533 150 150 150 N/A
+400 150 150 150 150
+Send Feedback
+
+--- PDF page 77 ---
+Zynq-7000 PCB Design Guide 77
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix B
+Additional Resources and Legal Notices
+Xilinx Resources
+Product Support and Documentation
+• For support resources such as A nswers, Documentation, Download s, and Forums, see 
+Xilinx Support .
+• For continual updates, add the Answer Record to your myAlerts .
+Device User Guides
+Zynq-7000 SoC Product Page
+http://www.xilinx.com/products/silicon-devices/soc/zynq-7000/in dex.htm
+Xilinx Design Tools: Release Notes, Installation, and Licensing
+http://www.xilinx.com/support/index.html/content/xilinx/en/supp ortNav/design_tools.html
+Xilinx Forums and Wiki Links
+° http://forums.xilinx.com
+° http://wiki.xilinx.com
+° http://wiki.xilinx.com/zynq-linux
+° http://wiki.xili nx.com/zynq-uboot
+Xilinx git Websites
+https://github.com/xilinx
+Send Feedback
+
+--- PDF page 78 ---
+Zynq-7000 PCB Design Guide 78
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix B: Additional Resources and Legal Notices
+Solution Centers
+See the Xilinx Solution Centers  for support on devices, softw are tools, and intellectual 
+property at all stages of the design cycle. Topics include desi gn assistance, advisories, and 
+troubleshooting tips. 
+Documentation Navigator and Design Hubs
+Xilinx® Documentation Navigator  provides access to Xilinx docum ents, videos, and support 
+resources, which you can filter a nd search to fin d information.  To open the Xilinx 
+Documentation Navigator (DocNav):
+• From the Vivado® IDE, select Help > Documentation and Tutorials .
+• On Windows, select Start > All Programs > Xilinx Design Tools > DocNav .
+• At the Linux command prompt, enter docnav .
+Xilinx Design Hubs provide links to documentation organized by design tasks and other 
+topics, which you can use to learn key concepts and address fre quently asked questions. To 
+access the Design Hubs:
+• In the Xilinx Documentati on Navigator, click the Design Hubs View  tab.
+• On the Xilinx we bsite, see the Design Hubs  page.
+Note: For more information on Docu mentation Navigator, see the Documentation Navigator  page 
+on the Xilinx website.
+References 
+Zynq-7000 SoC Documents
+Refer to the following Zynq-7000 S oC documents for further refe rence:
+° DS190, Zynq-7000 SoC Product Overview
+° DS187, Zynq-7000 SoC (Z-7007S, Z-7012S, Z-7014S, Z-7010, Z-7015, and Z-7020): 
+AC and DC Switching Char acteristics Data Sheet
+° DS191, Zynq-7000 SoC (Z-7030, Z-7035, Z-7045,  and Z-7100): AC and DC Switching 
+Characteristics Data Sheet
+° UG865, Zynq-7000 SoC Packaging and Pinout Specifications
+Send Feedback
+
+--- PDF page 79 ---
+Zynq-7000 PCB Design Guide 79
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix B: Additional Resources and Legal Notices
+° UG821, Zynq-7000 SoC Software Developers Guide
+° UG585, Zynq-7000 SoC Technical Reference Manual
+These user guides and additional relevant information can be fo und on the Xilinx 
+Zynq-7000 SoC product page:
+http://www.xilinx.com/support/index.html/content/xilinx/en/supp ortNav/silicon_devices/soc/z
+ynq-7000.html
+PL Documents – Device and Boards
+To learn more about the PL resou rces, refer to the following 7 Series FPGA User Guides:
+° UG471, Xilinx 7 Series FPGAs Select IO Resources User Guide
+° UG472, Xilinx 7 Series FPGAs Clocking Resources User Guide
+° UG473, Xilinx 7 Series FPGAs Memo ry Resources User Guide
+° UG474, Xilinx 7 Series FPGAs Configur able Logic Block User Guide
+° UG476, Xilinx 7 Series FPGAs GTX/GTH Transceivers User Guide
+° UG482, Xilinx 7 Series FPGAs GTP Transceivers User Guide
+° UG479, Xilinx 7 Series FPGAs DSP48E1 Slice User Guide
+° UG480, Xilinx 7 Series FPGAs and Zynq- 7000 SoC XADC Dual 12-Bit 1 MSPS 
+Analog-to-Digital Converter User Guide
+° UG483, Xilinx 7 Series FPGAs PCB Guide
+These user guides and additional relevant information can be fo und on the Xilinx 7 Series 
+product page:
+http://www.xilinx.com/support/index.html/content/xilinx/en/supp ortNav/silicon_devices/fpga/nu
+m-7-series.html
+Advanced eXtensible Interface (AXI) Documents
+Refer to UG761, AXI Reference Guide  for further reference on the AXI protocol.
+Software Documents
+UG821, Zynq-7000 SoC Software Developers Guid e
+UG873, Zynq-7000 SoC: Concepts, To ols, and Techniques (CTT)
+The source drivers for stand alone and FSBL are provided as par t of the Xilinx IDE Design 
+Suite Embedded Edition.  The Linux drivers are provided via the Xilinx Open Source Wiki at:
+http://wiki.xilinx.com
+Send Feedback
+
+--- PDF page 80 ---
+Zynq-7000 PCB Design Guide 80
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix B: Additional Resources and Legal Notices
+Xilinx Alliance Program partners provide system software soluti ons for IP, middleware, 
+operation systems, etc. For the latest information refer to the  Zynq-7000 landing page at:
+http://www.xilinx.com/products /silicon-devices/soc/zynq-7000
+git Information
+° http://git-scm.com
+° http://git-scm.com/documentation
+° http://git-scm.com/download
+Design Tool Documents
+Xilinx Vivado Design Suite
+http://www.xilinx.com/support/i ndex.html/content/xilinx/en/supp ortNav/design_tools.html
+Xilinx ISE Design Suite 
+http://www.xilinx.com/support/i ndex.html/content/xilinx/en/supp ortNav/design_tools/hardwa
+re-development/ise_design_suite.html
+Xilinx Embedded Development Kit (EDK) 
+http://www.xilinx.com/tools/platform.htm
+ChipScope Pro Documentation
+http://www.xilinx.com/tools/cspro.htm
+Third-Party IP and Standards Documents
+To learn about functional details related to vendor IP cores co ntained in Zynq-7000 devices 
+or related international interface standards, refer the followi ng documents:
+Note: ARM documents can be found at: http://infocenter.arm.com/help/index.jsp
+° ARM AMBA Level 2 Cache Controller (L2C-310) TRM  (also called PL310)
+° ARM AMBA Specificatio n Revision 2.0, 1999  (IHI 0011A)
+° ARM Architecture Reference Manual  (Need to register with ARM)
+° ARM Cortex-A Series Programmer's Guide
+° ARM Cortex-A9 Technical Reference Manual, Revision r3p0
+Send Feedback
+
+--- PDF page 81 ---
+Zynq-7000 PCB Design Guide 81
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix B: Additional Resources and Legal Notices
+° ARM Cortex-A9 MPCore Technical Reference Manual, Revision r3p0  (DDI0407F) – 
+includes descriptions for accele rator coherency port (ACP), CPU  private timers and 
+watchdog timers (AWDT), event bus, general interrupt controller  (GIC), and snoop 
+control unit (SCU)
+° ARM Cortex-A9 NEON Media Processing Engine Technical Reference Manual, Revision 
+r3p0
+° ARM Cortex-A9 Floating-Point Unit Tech nical Reference Manual, Revision r3p0
+° ARM CoreSight v1.0 Arch itecture Specification – includes descriptions for ATB Bus, 
+and Authentication
+° ARM CoreSight Program Flow Trace Architecture Specification
+° ARM Debug Interface v5.1 Ar chitecture Specification
+° ARM Debug Interface v5.1 Archit ecture Specification Supplement
+° ARM CoreSight Components TRM  – includes descriptions for embedded cross trigger 
+(ECT), embedded trace buffer (ET B), instrumentation trace macro cell (ITM), debug 
+access port (DAP), and trace port interface unit (TPIU)
+° ARM CoreSight PTM-A9 TRM
+° ARM CoreSight Trace Memory Controller Technical Reference Manual  
+° ARM Generic Interrupt Controller v1.0 Architecture Specification  (IHI 0048B)
+° ARM Generic Interrupt Controller PL390 Technical Reference Manual  (DDI0416B)
+° ARM PrimeCell DMA Controller (PL 330) Technical Reference Manual
+° ARM Application Note 239: Example programs for CoreLink DMA Controller DMA-330
+° ARM PrimeCell Static Memory Controller (P L350 series) Technical Reference Manual, 
+Revision r2p1, 12 October 2007  (ARM DDI 0380G)
+• BOSCH, CAN Specification Versio n 2.0 PART A and PART B, 1991
+• Cadence, Watchdog Timer (SWDT) Specification
+• IEEE 802.3-2008 - IEEE Standard fo r Information technology-Spe cific requirements - Part 
+3: Carrier Sense Multiple Access with Co llision Detection (CSMA/ CD) Access Method and 
+Physical Layer Specifications, 2008
+• Universal Serial Bus (USB) Sp ecification, Revision 2.0
+• UTMI+ Low Pin Interface (ULPI) Specification, Revision 1.1
+• Enhanced Host Controller Interface (EHCI)  Specification for USB, Revision 1.0
+• SD Association, Part A2 SD  Host Controller St andard Specification Ver2.00 Final 070130
+• SD Association, Part E1 SDIO Specification Ver2.00 Final 070130
+• SD Group, Part 1 Physical Laye r Specification Ver2.00 Final 060509
+Send Feedback
+
+--- PDF page 82 ---
+Zynq-7000 PCB Design Guide 82
+UG933 (v1.13.1) March 14, 2019 www.xilinx.com
+Appendix B: Additional Resources and Legal Notices
+Please Read: Important Legal Notices
+Notice of Disclaimer
+The information disclosed to you hereunder (the “Materials”) is  provided solely for the selection and use of Xilinx products. To the 
+maximum extent permitted by appl icable law: (1) Materials are m ade available “AS IS” and with a ll faults, Xilinx hereby DISCLA IMS 
+ALL WARRANTIES AND CONDITIONS, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT LIMITED TO WARRANTIES OF 
+MERCHANTABILITY, NON-INFRINGEMENT, OR FITNESS FOR ANY PARTICULA R PURPOSE; and (2) Xilinx shall not be liable (whether 
+in contract or tort, including negligence, or under any other t heory of liability) for any loss or damage of any kind or natur e related 
+to, arising under, or in connection with, the Materials (includ ing your use of the Materials), including for any direct, indir ect, special, 
+incidental, or consequential los s or damage (inc luding loss of data, profits, goodwill, or any type of loss or damage suffered  as a 
+result of any action brought by a third party) even if such dam age or loss was reasonably foreseeable or Xilinx had been advis ed 
+of the possibility of the same. Xilinx assumes no obligation to  correct any errors contained in the Materials or to notify you  of 
+updates to the Materials or to p roduct specifications. You may not reproduce, modify, distribute, or publicly display the Mate rials 
+without prior written consent. Certain products are subject to the terms and conditions of Xilinx’s limited warranty, please r efer to 
+Xilinx’s Terms of Sale wh ich can be viewed at http://www.xilinx.com/legal.htm#tos ; IP cores may be subject to warranty and support 
+terms contained in a license issued to you by Xilinx. Xilinx pr oducts are not designed or intended to be fail-safe or for use in any 
+application requiring fail-safe performance; you assume sole ri sk and liability for use of Xilinx products in such critical ap plications, 
+please refer to Xilinx’s Terms of Sale which can be viewed at http://www.xilinx.com/legal.htm#tos .
+Automotive Applications Disclaimer
+AUTOMOTIVE PRODUCTS (IDENTIFIED AS "XA" IN THE PART NUMBER) ARE  NOT WARRANTED FOR USE IN THE DEPLOYMENT OF 
+AIRBAGS OR FOR USE IN APPLICATIONS THAT AFFECT CONTROL OF A VEH ICLE ("SAFETY APPLICATION") UNLESS THERE IS A 
+SAFETY CONCEPT OR REDUNDANCY FEATURE CONSISTENT WITH THE ISO 26 262 AUTOMOTIVE SAFETY STANDARD ("SAFETY 
+DESIGN").  CUSTOMER SHALL, PRIOR TO USING OR DISTRIBUTING ANY S YSTEMS THAT INCORPORATE PRODUCTS, THOROUGHLY 
+TEST SUCH SYSTEMS FOR SAFETY PURPOSES.  USE OF PRODUCTS IN A SA FETY APPLICATION WITHOUT A SAFETY DESIGN IS FULLY 
+AT THE RISK OF CUSTOMER, SUBJECT ONLY TO APPLICABLE LAWS AND RE GULATIONS GOVERNING LIMITATIONS ON PRODUCT 
+LIABILITY.
+© Copyright 2012–2019 Xilinx, In c. Xilinx, the Xilinx logo, Art ix, ISE, Kintex, Spartan, Virtex , Vivado, Zynq, and other desig nated 
+brands included herein are trad emarks of Xilinx in the United S tates and other countries. All ot her trademarks are the propert y of 
+their respective owners.
+Send Feedback

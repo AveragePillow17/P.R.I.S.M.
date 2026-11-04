@@ -1,0 +1,129 @@
+{
+  "status": "PROPOSED IN-MEMORY PLACEMENT; NOT ROUTED OR PROMOTED",
+  "source_sha256": "3f6d84838bbc239fd59cc0bdf284074ce96cc16e300ee7c8787fbda4b20ea4af",
+  "coordinate_system": "absolute KiCad millimetres; angles pcbnew degrees",
+  "moves": [
+    {
+      "reference": "IC102",
+      "x": 250,
+      "y": 91,
+      "angle_deg": 0
+    },
+    {
+      "reference": "L105",
+      "x": 247.4,
+      "y": 99,
+      "angle_deg": -90
+    },
+    {
+      "reference": "L106",
+      "x": 252.6,
+      "y": 99,
+      "angle_deg": -90
+    },
+    {
+      "reference": "L107",
+      "x": 247.4,
+      "y": 83,
+      "angle_deg": 90
+    },
+    {
+      "reference": "L108",
+      "x": 252.6,
+      "y": 83,
+      "angle_deg": 90
+    },
+    {
+      "reference": "C114",
+      "x": 247.4,
+      "y": 95.1,
+      "angle_deg": 180
+    },
+    {
+      "reference": "C115",
+      "x": 252.6,
+      "y": 95.1,
+      "angle_deg": 0
+    },
+    {
+      "reference": "C116",
+      "x": 247.4,
+      "y": 86.9,
+      "angle_deg": 180
+    },
+    {
+      "reference": "C117",
+      "x": 252.6,
+      "y": 86.9,
+      "angle_deg": 0
+    },
+    {
+      "reference": "C141",
+      "x": 253.6,
+      "y": 91.0,
+      "angle_deg": 0
+    },
+    {
+      "reference": "C142",
+      "x": 253.6,
+      "y": 92.7,
+      "angle_deg": 0
+    },
+    {
+      "reference": "C118",
+      "x": 246,
+      "y": 104.1,
+      "angle_deg": -90
+    },
+    {
+      "reference": "C120",
+      "x": 248.8,
+      "y": 104.6,
+      "angle_deg": -90
+    },
+    {
+      "reference": "C119",
+      "x": 251.2,
+      "y": 104.1,
+      "angle_deg": -90
+    },
+    {
+      "reference": "C143",
+      "x": 254,
+      "y": 104.6,
+      "angle_deg": -90
+    },
+    {
+      "reference": "C144",
+      "x": 246,
+      "y": 77.9,
+      "angle_deg": 90
+    },
+    {
+      "reference": "C145",
+      "x": 248.8,
+      "y": 77.4,
+      "angle_deg": 90
+    },
+    {
+      "reference": "C146",
+      "x": 251.2,
+      "y": 77.9,
+      "angle_deg": 90
+    },
+    {
+      "reference": "C147",
+      "x": 254,
+      "y": 77.4,
+      "angle_deg": 90
+    }
+  ],
+  "courtyard_or_fallback_bbox_overlaps": [],
+  "checks": "All moved parts checked against every footprint courtyard bbox; IC102 has no courtyard, so its complete non-reference bounding box was used. Existing copper not moved or checked. Reconnect or regenerate affected own ground/supply escapes, then full DRC required.",
+  "notes": [
+    "IC102 moved into clear space formerly occupied by its own remote inductors and capacitors.",
+    "Switch-pad-to-inductor input distance about5.68mm; substantial reduction versus23\u201328mm but not a final switching-loop qualification.",
+    "Input caps placed on same side between PMIC and inductors; no bottom-side parts added.",
+    "No battery protection changes."
+  ]
+}

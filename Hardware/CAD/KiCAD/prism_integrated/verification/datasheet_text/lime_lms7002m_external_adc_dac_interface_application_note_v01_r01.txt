@@ -1,0 +1,697 @@
+
+--- PDF page 1 ---
+ 
+ 
+ 
+Lime Microsystems Limited 
+ 
+Surrey Tech Centre 
+Occam Road 
+The Surrey Research Park 
+Guildford, Surrey GU2 7YG 
+United Kingdom 
+ 
+Tel:  +44 (0) 1483 685 063 
+Fax:  +44 (0) 1428 656 662 
+e-mail:  enquiries@limemicro.com 
+ 
+ 
+ 
+ 
+ 
+Using LMS7002M with external DAC/ADC interface 
+ 
+- Application note - 
+(Version 01, Revision 01) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+Document version: 01 
+Document revision: 01 
+Last modified:  14/11/2015 12:58:00 
+
+
+--- PDF page 2 ---
+
+
+--- PDF page 3 ---
+1 
+Contents 
+ 
+1. External interface to Transmitter baseband ..................................................................... 3 
+1.1 Description ................................................................................................................................................3 
+1.2 Connection to current amplifier input ........................................................................................................3 
+1.3 Connection to high or low band TX filter input ........................................................................................6 
+1.4 Example for external DAC interface .........................................................................................................8 
+2. External interface to Receiver baseband ........................................................................... 9 
+2.1 Description ................................................................................................................................................9 
+2.2 Example for external ADC interface ....................................................................................................... 10 
+ 
+
+--- PDF page 4 ---
+2 
+Revision History 
+ 
+Version 1r00 
+Released: 03 Nov, 2015 
+Initial version.  
+ 
+Version 1r01 
+Released: 05 Nov, 2015 
+Added Chapter 3. 
+ 
+
+--- PDF page 5 ---
+ 
+ 
+3 
+1  
+External interface to Transmitter baseband 
+1.1 Description 
+LMS7002M chip provides a possibility to use external digital -to-analog (DAC) converters or 
+signal sources for the transmitter (TX) chain. When external DACs or signal sources are used, 
+internal DACs must be powered down . It should be noted, that  without internal DACs  
+LMS7002M transceiver signal processor (TSP) functions are also unavailable for the TX chain. 
+ 
+The external signal source should be connected to the appropriate external TX input pins, which are given in  
+are given in  
+Table 1. 
+ 
+Table 1: TX chain external input pins 
+Pin No Pin ID Pin Name Pin description 
+25 P2 tbbqn_pad_1 TX change input pad to externally drive the TX BB Channel 1 
+26 R5 tbbin_pad_1 TX change input pad to externally drive the TX BB Channel 1 
+27 R3 tbbqp_pad_1 TX change input pad to externally drive the TX BB Channel 1 
+28 T6 tbbin_pad_2 TX change input pad to externally drive the TX BB Channel 2 
+29 T4 tbbip_pad_1 TX change input pad to externally drive the TX BB Channel 1 
+31 U3 tbbqp_pad_2 TX change input pad to externally drive the TX BB Channel 2 
+32 U1 tbbqn_pad_2 TX change input pad to externally drive the TX BB Channel 2 
+33 V2 tbbip_pad_2 TX change input pad to externally drive the TX BB Channel 2 
+ 
+There are three ways to connect external signal sources to the transmitter chain by using the 
+TSTIN_TBB (0x010A[15:14]) control register: 
+1. Connect to the high band filter input; 
+2. Connect to the low band filter input; 
+3. Connect to the current amplifier stage. 
+ 
+It is recommended (in most cases) to connect the external signal source to the current amplifier 
+stage to retain the TX baseband chain gain control option. 
+ 
+A detailed bock diagram of the TX baseband chain and its inputs can be found in the LMS7002M 
+Programming and Calibration guide, Appendix 2.4. 
+1.2 Connection to current amplifier input 
+A simplified current amplifier input stage of the LMS7002M transceiver is shown in Figure 1. 
+When the signal source is external, the use of current buffer input is recommended in most 
+cases, since it retains the ability to control the TX baseband gain by using the internal current 
+
+--- PDF page 6 ---
+4 
+amplifier gain control.  Typical current amplifier input parameters and recommended bias 
+settings are shown in Table 2. 
+ 
+SW
+Atbb(i,q)(p,n)_pad_(1,2) input
+IBIAS
+ 
+Figure 1. Simplified current amplifier input stage of the LMS7002M 
+ 
+Table 2: Typical current amplifier input parameters and recommended bias settings 
+Parameter Recommended, expected values 
+ICT_IAMP_FRP_TBB (0x0108[9:5]) 1 
+ICT_IAMP_GG_FRP_TBB (0x0108[4:0]) 6 
+Input resistance RSW Typical 50Ω 
+Node (A) U(A)bias voltage @ recommended bias settings 0.23V 
+IBIAS 130uA 
+Peak-to-peak input current swing at node (A) 1.25mA 
+ 
+Interface between an external DAC and LMS7002M TX current buffer stage is shown in Figure 
+2.  
+ 
+tbbip_pad_(1, 2) (T4, V2)
+tbbin_pad_(1, 2) (R5, T6)
+tbbqp_pad_(1, 2) (R3, U3)
+tbbqn_pad_(1, 2) (P2, U1)
+out_ip
+out_in
+out_qp
+out_qn
+Rin
+Rin
+Rin
+Rin
+R1
+R1
+R2
+R1
+R1
+R2
+LMS7002M
+External 
+DAC 
+ 
+Figure 2. Interface between an external DAC and LMS7002M TX current buffer   
+The resistor values depend on the DAC output current and LMS7002M current buffer bias 
+settings (controls ICT_IAMP_FRP_TBB (0x0108[9:5]) and  ICT_IAMP_GG_FRP_TBB 
+(0x0108[4:0])). The following equations can be used to calculate t he resistor values shown in 
+Figure 2 for a number of possible situations: 
+ 
+SW
+in
+biasApkpk
+in RI
+UUR 
+)(
+,       (1) 
+ 
+Here: 
+
+--- PDF page 7 ---
+ 
+ 
+5 
+Upkpk – single ended peak -to-peak voltage swing that w ill appear at the DAC output, 
+with common mode voltage being U(A)bias+Upkpk / 2. This value should not violate the DAC 
+output requirements. Default – 0.25V; 
+U(A)bias – voltage at the (A) node (see Figure 1), that is set by the bias se ttings of the 
+current amplifier. Default – 0.23V;  
+Iin – differential input current. Default – should always be set to 1.25mA;  
+RSW – internal switch  and wiring  resistance. Default – typical value 50Ω, but may 
+slightly vary due to PVT variations. 
+ 
+inpkpk
+biasApkpk
+II
+UUR 
+
+)(
+1
+2
+,       (2) 
+Here: 
+Ipkpk – DAC differential output current. Default – set by DAC specification; 
+ 
+biasA
+pkpk
+U
+URR
+)(
+12 
+,       (3) 
+ 
+General notes: 
+1. Upkpk should not be lowered too much, since Rin value will become small and will be 
+dominated by the less PVT stable internal switch resistance RSW; 
+2. If Rin is calculated as negative; increase the Upkpk value (better scenario) or decrease 
+U(A)bias (worse scenario). Rin should be at least 3 times larger than RSW; 
+3. U(A)bias value is affected by the bias controls ICT_IAMP_FRP_TBB (0x0108[9:5]) and 
+ICT_IAMP_GG_FRP_TBB (0x0108[4:0]). Figure 3 shows typical U(A)bias value at 
+various bias control codes.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ICT_IAMP_FRP_TBB value: 
+---------- 1 
+---------- 6 
+---------- 12 
+---------- 18 
+---------- 24 
+---------- 31 
+ 
+ 
+Figure 3. U(A)bias vs bias control value 
+  
+
+
+--- PDF page 8 ---
+6 
+1.3 Connection to high or low band TX filter input 
+It is possible to route the external input signal of the LMS7002M to either low or high band TX 
+filter inputs. In this mode, the current amplifier is powered down and the appropriate filter (and 
+its external input switch) is turned on. This mode, however, is mainly reserved for  testing 
+purposes and should not be used if an interface with the current amplifier input is possible.  
+ 
+The TX filter stages of the LMS7002M act like transimpedance amplifiers. A simplified 
+diagram for the TX filter inputs is shown in Figure 4. The bandwidth control is done by 
+changing the feedback resistor values. When the bandwidth of the filter gain is changed, the 
+gain of the filter stage also changes. Typical input parameters are shown in Table 3. 
+ 
++
+-
+- +
+Rfb
+C
+Rfb
+C
+tbb(i,q)n_pad_(1,2) input
+tbb(i,q)p_pad_(1,2) input
+SW
+SW
+ 
+Figure 4. Simplified TX filter input diagram for the LMS7002M 
+Table 3: Typical TX filter input/output parameters and recommended bias settings  
+Parameter Recommended, expected values 
+Output common mode (Vcmo) voltage 0.7V 
+Differential peak-to-peak output voltage swing Max: 1.4V 
+Input common mode (Vcmi)range  Min: 0.5V; Max: 0.9V 
+Input resistance RSW Typical 50Ω 
+High band stage Rfb range Min: 450Ω, Max: 2.5kΩ 
+Low band stage Rfb range Min: 4kΩ, Max: 25kΩ 
+ 
+ 
+Since the feedback resistance of the TX filter can be high, low current input is needed to prevent 
+saturation of the filter stage. Hence, a voltage input is more conventional when interfacing with 
+the TX filters via external inputs. Furthermore, this minimizes the effects of the input switch 
+resistance. An interface between an external source and LMS700 2M TX filter stage is shown 
+in Figure 5. 
+ 
+tbbip_pad_(1, 2) (T4, V2)
+tbbin_pad_(1, 2) (R5, T6)
+tbbqp_pad_(1, 2) (R3, U3)
+tbbqn_pad_(1, 2) (P2, U1)
+Rin
+Rin
+Rin
+Rin
+LMS7002M
++
+-+
+-
+ 
+Figure 5. Interface between an external DAC and LMS7002M TX current buffer   
+
+--- PDF page 9 ---
+ 
+ 
+7 
+Typical Rfb resistance values vs bandwidth control codes for the high and low band filter stages 
+are given in Figure 6. 
+ 
+ 
+ 
+Figure 6. Typical high band (top) and low band (bottom) TX filter Rfb resistance vs bandwidth control codes   
+ 
+The gain of the filter can easily be calculated as: 
+
+
+
+
+
+
+
+swin
+fb
+dBgain
+RR
+RA log20][
+,       (4)  
+0
+500
+1000
+1500
+2000
+2500
+3000
+0 50 100 150 200 250
+Feedback resistance. Ohm
+Control RCAL_LPFH_TBB (0x0109[15:8]) value 
+0
+5000
+10000
+15000
+20000
+25000
+30000
+0 50 100 150 200 250
+Feedback resistance. Ohm
+Control RCAL_LPFLAD_TBB (0x0109[7:0]) value 
+
+--- PDF page 10 ---
+8 
+1.4 Example for external DAC interface 
+ 
+A typical interface for an external DAC is shown in Figure 7. External DAC is connected to the 
+current amplifier stage ( TSTIN_TBB (0x010A[15:14]) set to 3) while its bia s settings are at 
+default and internal DACs powered down. 
+ 
+The DAC used in this example is Texas Instrument 14 bit DAC5672A. 
+ 
+nctrl<0> pctrl<0> pctrl<n>nctrl<n>
+AVDD
+IOUT(A, B)1 IOUT(A, B)2
+tbbip_pad_(1, 2) (T4, V2)
+tbbin_pad_(1, 2) (R5, T6)
+tbbqp_pad_(1, 2) (R3, U3)
+tbbqn_pad_(1, 2) (P2, U1)
+IOUTA1 (46)
+IOUTA2 (45)
+IOUTB1 (39)
+IOUTB2 (40)
+DAC5672A
+14bit
+Rin
+Rin
+Rin
+Rin
+R1
+R1
+R2
+R1
+R1
+R2
+LMS7002M
+ 
+Figure 7. Interface for external DAC to the LMS7002M 
+DAC5672A output current can be set via external component values. The interface resistor 
+values for different current settings of the DAC5672A are given in Table 4.  
+ 
+Table 4: Resistor values for Figure 7 
+DAC5672A common mode current, mA DAC5672A output differential current, 
+mA Upkpk value, V Rin, Ohm R1, Ohm R2, Ohm 
+1 2 
+0.25 
+150 953 1020 
+4 8 150 105 115 
+10 20 150 39 43 
+ 
+ 
+ 
+ 
+
+--- PDF page 11 ---
+ 
+ 
+9 
+2  
+External interface to Receiver baseband 
+2.1 Description 
+LMS7002M chip provides a possibility to use external analog-to-digital (ADC) converters for 
+the receiver (RX) chain. It should be noted, that without internal ADCs LMS7002M transceiver 
+signal processor (TSP) functions are also unavailable for the RX chain. 
+ 
+The external ADC should be connected to the appropriate external RX output pins, which are 
+given in Table 5. 
+ 
+Table 5: TX chain external input pins 
+Pin No Pin ID Pin Name Pin description 
+40 Y6 rbbip_pad_1  RX BB output – To use external filtering Channel 1 
+42 AA5 rbbqn_pad_1  RX BB output – To use external filtering Channel 1 
+43 AB2 rbbin_pad_1 RX BB output – To use external filtering Channel 1 
+44 AB4 rbbqp_pad_1 RX BB output – To use external filtering Channel 1 
+45 AC3 rbbin_pad_2  RX BB output – To use external filtering Channel 2 
+46 AB6 rbbqn_pad_2  RX BB output – To use external filtering Channel 2 
+47 AD2 rbbip_pad_2  RX BB output – To use external filtering Channel 2 
+48 AC5 rbbqp_pad_2  RX BB output – To use external filtering Channel 2 
+ 
+It is recommended (in most cases) to connect the external ADC via a separate amplifier to match 
+the ADC input range specification.  
+ 
+A detailed bock diagram of the R X baseband chain and its output can be found in the 
+LMS7002M Programming and Calibration guide, Appendix 2.4. 
+  
+
+--- PDF page 12 ---
+10 
+2.2 Example for external ADC interface 
+A typical interface for an external ADC is shown in Figure 8. RX baseband signal is routed to 
+the LMS7002M RX chain external outputs by setting the control OSW_PGA_RBB 
+(0x0119[15]) to “1”.  Typical output parameters and recommended bias settings are sh own in 
+Table 6. 
+ 
+ 
+rbbip_pad_(1, 2) (Y6, AD2)
+rbbin_pad_(1, 2) (AB2, AC3)
+rbbqp_pad_(1, 2) (AB4, AC5)
+rbbqn_pad_(1, 2) (AA5, AB6)
++
+-
+- +
++
+-
+- +
+-IN1 (1)
++IN1 (24)
+-IN2 (7)
++IN2 (6)
++OUT1 (18)
+-OUT1 (19)
++OUT2 (12)
+-OUT2 (13)
++FB1 (2)
+-FB1 (23)
++FB2 (8)
+-FB2 (5)
+VOCM1 (17)
+VOCM2 (11)
+R1
+R1
+R2
+R2
+R2
+R2
+R1
+R1
+R3
+R3
+R3
+R3
+C1
+C1
+ADA4930-2LMS7002M
+ADS4246
+14bit
+INP_A (29)
+INM_A (30)
+INP_B (19)
+INM_B (20)
+VCM (23)
+  
+Figure 8. Interface for external ADC to the LMS7002M 
+Table 6: Typical RX output parameters and recommended bias settings 
+Parameter Recommended, expected values 
+ICT_PGA_OUT_RBB (0x0119[14:10]) 24 
+ICT_PGA_OUT_RBB (0x0119[9:5]) 24 
+Output common mode (Vcmo) voltage 0.55V 
+Differential peak-to-peak output voltage swing Max: 1.6V 
+Single ended output current  Max: 1.5mA 
+Differential output resistance Typical 20Ω 
+ 
+ADC used in this example is Texas Instrument 14 bit ADS4246. The RX external outputs 
+provide 0.55V output common mode voltage, which do not meet the ADS4246 specification, 
+with an input common mode voltage in the range of 0.9V -1V. A dual differential amplifier 
+ADA4930-2 is used to change the output common mode range and meet the ADC requirements. 
+The LMS7002M output signal is also ampli fied to maximize the differential voltage swing 
+(LMS7002M differential output swing is 1.6V max). Gain control in this mode can be achieved 
+by changing the LMS7002M programmable gain amplifier gain control settings (G_PGA_RBB 
+(0x0119[4:0])). Additional filtering elements can be added/changed to fit a specific 
+requirement. ADC internal resistance and capacitance must be taken into account for filter chain 
+designs. 
+ 
+The ADC interface example values for given in Table 7. Resistors R3 and C1 create a low-pass 
+filter with a bandwidth of 300MHz.  
+ 
+Table 7: Resistor values for Figure 8 
+R1, Ohm R2, Ohm R3, Ohm C1, pF 
+300 560 27 6.8 
+ 
+ 
+ 
+
+--- PDF page 13 ---
+ 
+ 
+11 
+3  
+External interface from Receiver baseband to 
+Transmitter baseband 
+3.1 Description 
+LMS7002M chip provides a possibility to use an external analog IF chain loopback  from RX 
+baseband output to TX baseband input. It can be used as a replacement for the internal d igital 
+loopback in applications where the digital TSP functionalities are not needed (i.e. for repeaters) 
+or low system power consumption is a priority. 
+ 
+When using the external analog IF chain loopback, t he external RX baseband (BB) outputs 
+should be connected to the external TX BB inputs in a way shown in Table 8. Matching of the 
+differential (P/N) and quadrature (I/Q) lines on the PCB should be a priority to minimize the 
+unwanted gain/phase errors across each channel.  
+ 
+Table 8: RX BB output and TX BB input pins and their pairing  
+Channel 
+RX outputs TX input 
+Description Pin 
+No 
+Pin 
+ID Pin Name Pin 
+No 
+Pin 
+ID Pin Name 
+1 
+40 Y6 rbbip_pad_1 29 T4 tbbip_pad_1 RX BB output – To – TX BB input, Channel 1, IP 
+43 AB2 rbbin_pad_1 26 R5 tbbin_pad_1 RX BB output – To – TX BB input, Channel 1, IN 
+44 AB4 rbbqp_pad_1 27 R3 tbbqp_pad_1 RX BB output – To – TX BB input, Channel 1, QP 
+42 AA5 rbbqn_pad_1 25 P2 tbbqn_pad_1 RX BB output – To – TX BB input, Channel 1, QN 
+2 
+47 AD2 rbbip_pad_2 33 V2 tbbip_pad_2 RX BB output – To – TX BB input, Channel 2, IP 
+45 AC3 rbbin_pad_2 28 T6 tbbin_pad_2 RX BB output – To – TX BB input, Channel 2, IN 
+48 AC5 rbbqp_pad_2 31 U3 tbbqp_pad_2 RX BB output – To – TX BB input, Channel 2, QP 
+46 AB6 rbbqn_pad_2 32 U1 tbbqn_pad_2 RX BB output – To – TX BB input, Channel 2, QN 
+ 
+ 
+  
+
+--- PDF page 14 ---
+12 
+3.2 Connecting RX output to TX filter inputs  
+To connect the RX baseband analog output to TX baseband filter input via external analog 
+loopback, the following criteria must be met: 
+1. RX PGA output should be routed to external output pins – OSW_PGA_RBB 
+(0x0119[15]) set to 1; 
+2. TX external input switches must be enabled for either low or high band filters –  
+TSTIN_TBB (0x010A[15:14]) set to 1 and 2 for high band or low band filter stages; 
+3. TX current amplifier must be powered down – PD_LPFIAMP_TBB (0x0105[3]) set to 
+1. 
+ 
+ 
+tbbip_pad_(1, 2) (T4, V2)
+tbbin_pad_(1, 2) (R5, T6)
+tbbqp_pad_(1, 2) (R3, U3)
+tbbqn_pad_(1, 2) (P2, U1)
+Rin
+Rin
+LMS7002M
++
+-
+- +
+Rfb
+C
+Rfb
+C
+SW
+SW
+RSW
++
+-
+- +
+Rfb
+C
+Rfb
+C
+SW
+SW
+Rin
+Rin
+rbbip_pad_(1, 2) (Y6, AD2)
+rbbin_pad_(1, 2) (AB2, AC3)
+rbbqp_pad_(1, 2) (AB4, AC5)
+rbbqn_pad_(1, 2) (AA5, AB6)
+LMS7002M
+ 
+Figure 9. Interface for external loopback from RX BB output to LMS7002M TX filter inputs 
+ 
+Figure 9 shows a typical connection between the RX output and TX input. Resistor Rin value is 
+chosen from the graph shown in Figure 6 and the desired gain. Recommended Rin value for a 
+voltage gain factor of 0dB: 
+ 
+swfbin RRR 
+,       (5) 
+Here: 
+RSW – internal switch and wiring resistance. Default – typical value 50Ω, but may 
+slightly vary due to PVT variations. 
+ 
+Example: if TX high band filter is set to 40MHz bandwidth, the Rin value would be 1.62kΩ. If 
+the TX high band filter bandwidth would be extend to its maximum limits, Rin value would drop 
+to 499Ω   
+
+--- PDF page 15 ---
+ 
+ 
+13 
+3.3 Connecting RX output to TX current amplifier inputs  
+To connect the RX baseband analog output to TX current amplifier input via external analog 
+loopback, the following criteria must be met: 
+1. RX PGA output should be routed to external output pins – OSW_PGA_RBB 
+(0x0119[15]) set to 1; 
+2. TX external input switches must be enabled to the current amplifier input –  
+TSTIN_TBB (0x010A[15:14]) set to 3; 
+3. TX DAC must be powered down – PD_TX_AFE1: (0x0082[2]) or/and PD_TX_AFE2: 
+(0x0082[1]) set to 1. 
+ 
+ 
+tbbip_pad_(1, 2) (T4, V2)
+tbbin_pad_(1, 2) (R5, T6)
+tbbqp_pad_(1, 2) (R3, U3)
+tbbqn_pad_(1, 2) (P2, U1)
+Rin
+Rin
+LMS7002M
+Rin
+Rin
+rbbip_pad_(1, 2) (Y6, AD2)
+rbbin_pad_(1, 2) (AB2, AC3)
+rbbqp_pad_(1, 2) (AB4, AC5)
+rbbqn_pad_(1, 2) (AA5, AB6)
+LMS7002M
+IBIAS
+A
+SW
+ 
+Figure 10. Interface for external loopback from RX BB output to LMS7002M TX current amplifier inputs 
+ 
+Figure 10 shows a typical connection between the RX output and TX input. Resistor Rin value 
+is can be obtained from the following equation: 
+ 
+SW
+biasARXcmo
+in RT_RBBICT_PGA_OUe
+UUR 
+   15.3 5
+)(
+,      (6) 
+ 
+Here: 
+URXcmo – RX chain output common mode voltage. Typical value – 0.55V; 
+U(A)bias – voltage at the (A) node (see Figure 1), that is set by the bias settings of the 
+current amplifier. Default – 0.23V;  
+ICT_PGA_OUT_RBB – RX output amplifier output stage bias setting. Recommended 
+value - 24;  
+RSW – internal switch and wiring resistance. Default – typical value 50Ω, but may 
+slightly vary due to PVT variations. 
+ 
+It is recommended, that RX output swing should not be lower than U(A)bias (the current amplifier 
+should be sinking current).  
+ 
+Typical Rin value with recommended bias control values are given in Table 9. 
+ 
+ 
+ 
+
+--- PDF page 16 ---
+14 
+Table 9: Typical resistor Rin values for  
+Parameter Recommended values 
+ICT_IAMP_FRP_TBB (0x0108[9:5]) 1 
+ICT_IAMP_GG_FRP_TBB (0x0108[4:0]) 6 
+ICT_PGA_OUT_RBB control value 24 
+Rin  390Ω 
+ 
+ 

@@ -1,0 +1,84 @@
+{
+  "candidate_status": "INCOMPLETE ENGINEERING REVIEW; NOT FOR FABRICATION",
+  "component_count": 420,
+  "schematic_pages": 34,
+  "footprints": 420,
+  "tracks": 1152,
+  "vias": 925,
+  "copper_zones": 7,
+  "mounting_keepout_rule_areas": 6,
+  "checks": [
+    {
+      "check": "Every specified schematic pin is on its intended net",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "One PCB footprint per BOM component",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "PCB pad nets match exported schematic",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "Only one USB-C port remains",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "Obsolete USB3320 removed",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "Raw cell negative has no signal-bus/MCU bypass",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "Reviewed critical pin connections",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "USB-C USB 2.0 orientations are joined",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "All hierarchy sheets exist",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "Every supplied local footprint loads through KiCad",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "Project root UUID matches schematic",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "check": "All 90 manufacturer UNUSED LMS pads remain unconnected",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "erc": {
+    "total": 0,
+    "by_type": {}
+  },
+  "drc": {
+    "total": 0,
+    "by_type": {},
+    "unconnected_items": 499,
+    "schematic_parity": 0,
+    "unconnected_total_uncapped": 604,
+    "report_may_be_truncated": true
+  }
+}

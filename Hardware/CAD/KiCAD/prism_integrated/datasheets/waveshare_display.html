@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>3.5inch Capacitive Touch LCD - Waveshare Wiki</title>
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":!1,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"82c13540116296568add5f85","wgCSPNonce":!1,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":!1,"wgNamespaceNumber":0,"wgPageName":"3.5inch_Capacitive_Touch_LCD","wgTitle":"3.5inch Capacitive Touch LCD","wgCurRevisionId":104836,"wgRevisionId":104836,"wgArticleId":21525,"wgIsArticle":!0,"wgIsRedirect":!1,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["SPI interface","I2C interface"],"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"3.5inch_Capacitive_Touch_LCD","wgRelevantArticleId":21525,"wgIsProbablyEditable":!1,"wgRelevantPageIsProbablyEditable":!1,"wgRestrictionEdit":[],"wgRestrictionMove":[]
+};RLSTATE={"ext.gadget.tabber":"ready","site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"loading","jquery.makeCollapsible.styles":"ready","mediawiki.toc.styles":"ready","skins.tweeki.styles":"ready","skins.tweeki.bootstraptheme.styles":"ready","skins.tweeki.externallinks.styles":"ready","skins.tweeki.awesome.styles":"ready"};RLPAGEMODULES=["site","mediawiki.page.startup","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","ext.FancyBoxThumbs","ext.HighlightjsIntegration","skins.tweeki.messages","skins.tweeki.scripts"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@1hzgi",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});});</script>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=jquery.makeCollapsible.styles%7Cmediawiki.toc.styles%7Cskins.tweeki.awesome.styles%7Cskins.tweeki.bootstraptheme.styles%7Cskins.tweeki.externallinks.styles%7Cskins.tweeki.styles&amp;only=styles&amp;skin=tweeki"/>
+<script async="" src="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=tweeki"></script>
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=ext.gadget.tabber&amp;only=styles&amp;skin=tweeki"/>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=tweeki"/>
+<meta name="generator" content="MediaWiki 1.35.5"/>
+<meta property="og:image" content="https://www.waveshare.com/w/upload/5/50/3.5inch-Capacitive-Touch-LCD-details-1.jpg"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="shortcut icon" href="/w/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="Waveshare Wiki (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://www.waveshare.com/w/api.php?action=rsd"/>
+<link rel="alternate" type="application/atom+xml" title="Waveshare Wiki Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom"/>
+<!--[if lt IE 9]><script src="/w/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-3_5inch_Capacitive_Touch_LCD rootpage-3_5inch_Capacitive_Touch_LCD skin-tweeki action-view tweeki-animateLayout tweeki-non-advanced tweeki-user-anon"><a href="https://www.waveshare.com/cdn-cgi/content?id=tojG512x5Zmo5ZJLrgvK6lv_4L6NxK0vzKnnA_bfX7w-1793299713.5628626-1.2.1.1-_zqLqxd8bKEvw7kMoM_S3OKJL1yyc_8E8tq0oFi9fjn3Jv7C0FxgrWbUvwGzkm8y" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>			<!-- navbar -->
+			<div id="mw-navigation" class="navbar navbar-default navbar-fixed-top navbar-expand-lg fixed-top navbar-light bg-light" role="navigation">
+				<h2>Navigation menu</h2>
+				<div id="mw-head" class="navbar-inner">
+					<div class="container">
+
+						<div class="navbar-header">
+							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+
+							<a href="/wiki/Main_Page" class="navbar-brand"><img src="https://www.waveshare.com/w/upload/a/a7/Ws-watermark-en.svg" alt="Waveshare Wiki" /></a>
+						</div>
+
+						<div id="navbar" class="navbar-collapse collapse">
+													<ul class="nav navbar-nav">
+							<li class="nav"><a href="#" id="n-raspberry-pi" class="dropdown-toggle" data-toggle="dropdown">Raspberry Pi <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523rpi-boards"><a href="/wiki/Main_Page#RPi-Boards" tabindex="-1">Boards/Kits</a></li><li id="n-main_page.2523rpi-displays"><a href="/wiki/Main_Page#RPi-Displays" tabindex="-1">Displays</a></li><li id="n-main_page.2523rpi-cameras"><a href="/wiki/Main_Page#RPi-Cameras" tabindex="-1">Cameras</a></li><li id="n-main_page.2523rpi-expansions"><a href="/wiki/Main_Page#RPi-Expansions" tabindex="-1">Expansions</a></li><li id="n-main_page.2523rpi-laptops"><a href="/wiki/Main_Page#RPi-Laptops" tabindex="-1">All-in-one</a></li><li id="n-main_page.2523rpi-robots"><a href="/wiki/Main_Page#RPi-Robots" tabindex="-1">Robots</a></li><li id="n-main_page.2523rpi-games"><a href="/wiki/Main_Page#RPi-Games" tabindex="-1">Portable Gaming</a></li><li id="n-main_page.2523rpi-acces"><a href="/wiki/Main_Page#RPi-Acces" tabindex="-1">Accessories</a></li><li id="n-main_page.2523android-linux-boards"><a href="/wiki/Main_Page#Android-Linux-Boards" tabindex="-1">Other Android/Linux Boards</a></li></ul></li><li class="nav"><a href="#" id="n-ai" class="dropdown-toggle" data-toggle="dropdown">AI <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523jetson-ai-boards"><a href="/wiki/Main_Page#Jetson-AI-Boards" tabindex="-1">Boards/Kits</a></li><li id="n-main_page.2523jetson-ai-displays"><a href="/wiki/Main_Page#Jetson-AI-Displays" tabindex="-1">Displays</a></li><li id="n-main_page.2523jetson-ai-cameras"><a href="/wiki/Main_Page#Jetson-AI-Cameras" tabindex="-1">Cameras</a></li><li id="n-main_page.2523jetson-ai-hat"><a href="/wiki/Main_Page#Jetson-AI-HAT" tabindex="-1">Expansions</a></li><li id="n-main_page.2523jetson-ai-robots"><a href="/wiki/Main_Page#Jetson-AI-Robots" tabindex="-1">Robots</a></li></ul></li><li class="nav"><a href="#" id="n-displays" class="dropdown-toggle" data-toggle="dropdown">Displays <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523display-lcd-oleds"><a href="/wiki/Main_Page#Display-LCD-OLEDs" tabindex="-1">LCD/OLED</a></li><li id="n-main_page.2523display-e-paper"><a href="/wiki/Main_Page#Display-e-Paper" tabindex="-1">e-Paper</a></li></ul></li><li class="nav"><a href="#" id="n-iot" class="dropdown-toggle" data-toggle="dropdown">IoT <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523long-range-wireless-comm"><a href="/wiki/Main_Page#Long-range-wireless-comm" tabindex="-1">Long Range Wireless</a></li><li id="n-main_page.2523short-range-wireless-comm"><a href="/wiki/Main_Page#Short-range-wireless-comm" tabindex="-1">Short Range Wireless</a></li><li id="n-main_page.2523wired-communication"><a href="/wiki/Main_Page#Wired-communication" tabindex="-1">Wired Comm / Converter</a></li><li id="n-main_page.2523misc-cameras-av"><a href="/wiki/Main_Page#Misc-cameras-av" tabindex="-1">Cameras / Audio / Video</a></li><li id="n-main_page.2523misc-sensor-modules"><a href="/wiki/Main_Page#Misc-sensor-modules" tabindex="-1">Sensors</a></li><li id="n-main_page.2523misc-servos-motors"><a href="/wiki/Main_Page#Misc-servos-motors" tabindex="-1">Motors / Servos</a></li><li id="n-main_page.2523misc-other-modules"><a href="/wiki/Main_Page#Misc-other-modules" tabindex="-1">others</a></li></ul></li><li class="nav"><a href="#" id="n-robotics" class="dropdown-toggle" data-toggle="dropdown">Robotics <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523robotics-cars"><a href="/wiki/Main_Page#Robotics-cars" tabindex="-1">Mobile Robots</a></li><li id="n-main_page.2523dog-like-robots"><a href="/wiki/Main_Page#Dog-like-Robots" tabindex="-1">Dog-like Robots</a></li><li id="n-main_page.2523robotics-drivers-sensors"><a href="/wiki/Main_Page#Robotics-drivers-sensors" tabindex="-1">Drivers / Sensors</a></li><li id="n-main_page.2523robotics-robot-arms"><a href="/wiki/Main_Page#Robotics-robot-arms" tabindex="-1">Robot Arm / Control</a></li></ul></li><li class="nav"><a href="#" id="n-mcu.252Ffpga" class="dropdown-toggle" data-toggle="dropdown">MCU/FPGA <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523arduino-main-boards"><a href="/wiki/Main_Page#Arduino-main-boards" tabindex="-1">Arduino</a></li><li id="n-main_page.2523micro.253Abit"><a href="/wiki/Main_Page#micro:bit" tabindex="-1">micro:bit</a></li><li id="n-main_page.2523mcu.2farm" class="LPC"><a href="/wiki/Main_Page#MCU.2FARM" tabindex="-1">STM32</a></li><li id="n-main_page.2523fpga"><a href="/wiki/Main_Page#FPGA" tabindex="-1">FPGA</a></li></ul></li><li class="nav"><a href="https://service.waveshare.com" id="n-https.253A.252F.252Fservice.waveshare.com" rel="nofollow" target="_blank">Support</a></li>							</ul>
+						
+													<ul class="nav navbar-nav navbar-right">
+							</ul>
+				<form class="navbar-form navbar-right" action="/w/index.php" id="searchform">
+					<div class="form-group"><input type="search" name="search" placeholder="Product name search" title="Search Waveshare Wiki [f]" accesskey="f" id="searchInput" class="search-query form-control"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="mw-searchButton" class="searchButton btn hidden"/>
+					</div>
+				</form><ul class="nav navbar-nav navbar-right">							</ul>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+			<!-- /navbar -->
+					<div id="mw-page-base"></div>
+			<div id="mw-head-base"></div>
+			<a id="top"></a>
+
+			<!-- content -->
+			<div id="contentwrapper" class="user-loggedout not-editable container with-navbar with-navbar-fixed">
+
+				
+				<div class="row">
+					<div class="col-md-offset-2 col-md-10" role="main">
+								<div class="mw-body" id="content">
+			<div id="mw-js-message" style="display:none;"></div>
+									<h1 id="firstHeading" class="firstHeading page-header" lang="en"><span dir="auto">3.5inch Capacitive Touch LCD</span></h1>
+									<!-- bodyContent -->
+			<div id="bodyContent">
+								<div id="siteSub">From Waveshare Wiki</div>
+								<div id="contentSub"></div>
+												<div id="jump-to-nav" class="mw-jump">
+					Jump to:					<a href="#mw-navigation">navigation</a>, 					<a href="#p-search">search</a>
+				</div>
+				<div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><div class="wiki-pages jet-green-color">
+<table id="infotable" class="a-r at-c roundy bgd-green bl-white" style="margin-left: 5px; margin-bottom: 5px; width: 30%;">
+
+<tbody><tr>
+<td>
+<table class="at-c roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>3.5inch Capacitive Touch LCD</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><a href="https://www.waveshare.com/3.5inch-Capacitive-Touch-LCD.htm" target="_blank" rel="nofollow noreferrer noopener"><img alt="3.5inch-Capacitive-Touch-LCD-details-1.jpg" src="/w/upload/5/50/3.5inch-Capacitive-Touch-LCD-details-1.jpg" decoding="async" loading="lazy" width="960" height="751" /></a><br /><br /><small>320×480, I2C/SPI</small>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name2}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name3}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name4}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name5}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name6}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="roundy" style="display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Primary Attribute
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundytl roundytr bgwhite b-green" style="border-width: 0 0 1px 0;"><b>Category:</b>
+</td></tr>
+<tr style="display:none;">
+<th colspan="3" width="90px" class="at-r bgwhite b-green" style="border-width: 0 0 1px 0;">{{{userDefinedInfo}}}:
+</th>
+<td colspan="3" class="at-l b-green bgwhite" style="border-width: 0 0 1px 0;">{{{userdefinedvalue}}}
+</td></tr>
+<tr style="display:none;">
+<td colspan="6" width="90px" class="at-c roundybl roundybr bgwhite"><b>Brand:</b> Waveshare
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="a-r roundy" style="display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Website
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundytl roundytr bgwhite b-green" style="border-width: 0 0 1px 0;"><b>International:</b> {{{website_en}}}
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundybl roundybr bgwhite"><b>Chinese:</b> {{{website_cn}}}
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="a-r roundy" style="background: transparent; border-collapse:collapse;width:100%;display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Onboard Interfaces
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-l roundy bgwhite b-green" style="border-width: 0 0 1px 0;">
+<table class="roundy bgwhite fulltable" style="text-align:center;">
+
+<tbody><tr>
+<td class="roundy bl-gray bw-1" style="width:25%;;"><small><b><a href="/wiki/Category:SPI_interface" title="Category:SPI interface">SPI</a></b></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;;"><small><b><a href="/wiki/Category:I2C_interface" title="Category:I2C interface">I2C</a></b></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="a-r roundy" style="background: transparent; border-collapse:collapse;width:100%;;display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Related Products
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-l roundy bgwhite b-green" style="border-width: 0 0 1px 0;">
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<div class="toccolours mw-collapsible mw-collapsed">
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Overview"><span class="tocnumber">1</span> <span class="toctext">Overview</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Introduction"><span class="tocnumber">1.1</span> <span class="toctext">Introduction</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Features"><span class="tocnumber">1.2</span> <span class="toctext">Features</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Interfaces"><span class="tocnumber">1.3</span> <span class="toctext">Interfaces</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Dimensions"><span class="tocnumber">1.4</span> <span class="toctext">Dimensions</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Specifications"><span class="tocnumber">1.5</span> <span class="toctext">Specifications</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#Working_with_Raspberry_Pi"><span class="tocnumber">2</span> <span class="toctext">Working with Raspberry Pi</span></a>
+<ul>
+<li class="toclevel-2 tocsection-8"><a href="#Hardware_connection"><span class="tocnumber">2.1</span> <span class="toctext">Hardware connection</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Enable_SPI_and_I2C_Interfaces"><span class="tocnumber">2.2</span> <span class="toctext">Enable SPI and I2C Interfaces</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Python_Environment"><span class="tocnumber">2.3</span> <span class="toctext">Python Environment</span></a>
+<ul>
+<li class="toclevel-3 tocsection-11"><a href="#Install_libraries_files"><span class="tocnumber">2.3.1</span> <span class="toctext">Install libraries files</span></a></li>
+<li class="toclevel-3 tocsection-12"><a href="#Demo_operations"><span class="tocnumber">2.3.2</span> <span class="toctext">Demo operations</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-13"><a href="#C_Environment"><span class="tocnumber">2.4</span> <span class="toctext">C Environment</span></a>
+<ul>
+<li class="toclevel-3 tocsection-14"><a href="#Install_libraries_files_2"><span class="tocnumber">2.4.1</span> <span class="toctext">Install libraries files</span></a></li>
+<li class="toclevel-3 tocsection-15"><a href="#Demo_operations_2"><span class="tocnumber">2.4.2</span> <span class="toctext">Demo operations</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-16"><a href="#Working_with_Raspberry_Pi_Pico"><span class="tocnumber">3</span> <span class="toctext">Working with Raspberry Pi Pico</span></a>
+<ul>
+<li class="toclevel-2 tocsection-17"><a href="#Hardware_connection_2"><span class="tocnumber">3.1</span> <span class="toctext">Hardware connection</span></a></li>
+<li class="toclevel-2 tocsection-18"><a href="#Python_Environment_2"><span class="tocnumber">3.2</span> <span class="toctext">Python Environment</span></a>
+<ul>
+<li class="toclevel-3 tocsection-19"><a href="#Preparation"><span class="tocnumber">3.2.1</span> <span class="toctext">Preparation</span></a></li>
+<li class="toclevel-3 tocsection-20"><a href="#Demo"><span class="tocnumber">3.2.2</span> <span class="toctext">Demo</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-21"><a href="#Working_with_ESP32S3"><span class="tocnumber">4</span> <span class="toctext">Working with ESP32S3</span></a>
+<ul>
+<li class="toclevel-2 tocsection-22"><a href="#Hardware_connection_3"><span class="tocnumber">4.1</span> <span class="toctext">Hardware connection</span></a></li>
+<li class="toclevel-2 tocsection-23"><a href="#Environment_setup"><span class="tocnumber">4.2</span> <span class="toctext">Environment setup</span></a>
+<ul>
+<li class="toclevel-3 tocsection-24"><a href="#Download_and_install_Arduino_IDE"><span class="tocnumber">4.2.1</span> <span class="toctext">Download and install Arduino IDE</span></a></li>
+<li class="toclevel-3 tocsection-25"><a href="#Install_Arduino-ESP32"><span class="tocnumber">4.2.2</span> <span class="toctext">Install Arduino-ESP32</span></a></li>
+<li class="toclevel-3 tocsection-26"><a href="#Install_libraries"><span class="tocnumber">4.2.3</span> <span class="toctext">Install libraries</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2"><a href="#Run_the_First_Arduino_Demo"><span class="tocnumber">4.3</span> <span class="toctext">Run the First Arduino Demo</span></a>
+<ul>
+<li class="toclevel-3"><a href="#New_Project"><span class="tocnumber">4.3.1</span> <span class="toctext">New Project</span></a></li>
+<li class="toclevel-3"><a href="#Compile_and_Flash_Demos"><span class="tocnumber">4.3.2</span> <span class="toctext">Compile and Flash Demos</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-27"><a href="#Demo_2"><span class="tocnumber">4.4</span> <span class="toctext">Demo</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-28"><a href="#Working_with_Arduino_UNO"><span class="tocnumber">5</span> <span class="toctext">Working with Arduino UNO</span></a>
+<ul>
+<li class="toclevel-2 tocsection-29"><a href="#Hardware_connection_4"><span class="tocnumber">5.1</span> <span class="toctext">Hardware connection</span></a></li>
+<li class="toclevel-2 tocsection-30"><a href="#Install_libraries_2"><span class="tocnumber">5.2</span> <span class="toctext">Install libraries</span></a></li>
+<li class="toclevel-2 tocsection-31"><a href="#Demo_3"><span class="tocnumber">5.3</span> <span class="toctext">Demo</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-32"><a href="#Resources"><span class="tocnumber">6</span> <span class="toctext">Resources</span></a>
+<ul>
+<li class="toclevel-2 tocsection-33"><a href="#Documents"><span class="tocnumber">6.1</span> <span class="toctext">Documents</span></a>
+<ul>
+<li class="toclevel-3 tocsection-34"><a href="#Schematic_Diagram"><span class="tocnumber">6.1.1</span> <span class="toctext">Schematic Diagram</span></a></li>
+<li class="toclevel-3 tocsection-35"><a href="#Proiect_Diagram"><span class="tocnumber">6.1.2</span> <span class="toctext">Proiect Diagram</span></a></li>
+<li class="toclevel-3 tocsection-36"><a href="#Datasheets"><span class="tocnumber">6.1.3</span> <span class="toctext">Datasheets</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-37"><a href="#Demos"><span class="tocnumber">6.2</span> <span class="toctext">Demos</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-38"><a href="#FAQ"><span class="tocnumber">7</span> <span class="toctext">FAQ</span></a>
+<ul>
+<li class="toclevel-2 tocsection-39"><a href="#Support"><span class="tocnumber">7.1</span> <span class="toctext">Support</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+<h1><span class="mw-headline" id="Overview">Overview</span></h1>
+<div class="mw-collapsible-content">
+<h2><span class="mw-headline" id="Introduction">Introduction</span></h2>
+<p>The 3.5inch Capacitive Touch LCD features a 320 × 480 resolution capacitive touchscreen, supporting either a 15PIN terminal interface or an 18PIN FPC slot for connection. It also provides example documentation for Raspberry Pi, ESP32, Pico, Arduino, etc.
+</p>
+<h2><span class="mw-headline" id="Features">Features</span></h2>
+<ul><li>320×480 resolution, 262K RGB colors, clear and colorful displaying effect</li>
+<li>High touch screen transmittance, fast response and long lifetime</li>
+<li>Embedded with ST7796S driver chip and FT6336U capacitive touch control chip, using SPI and I2C communication respectively, minimizes required IO pins</li>
+<li>Equipped with a TF card slot for convenient storage of more pictures, videos, music, etc</li>
+<li>Lead out LCD control interface, you can choose 15PIN terminal interface or 18PIN FPC slot access display screen</li>
+<li>Onboard level conversion chip, supports 3.3V/5V two operating levels</li></ul>
+<h2><span class="mw-headline" id="Interfaces">Interfaces</span></h2>
+<p><a href="/wiki/File:3.5inch-Capacitive-Touch-LCD-details-11.jpg" class="image"><img alt="3.5inch-Capacitive-Touch-LCD-details-11.jpg" src="/w/upload/e/ed/3.5inch-Capacitive-Touch-LCD-details-11.jpg" decoding="async" loading="lazy" width="960" height="568" /></a>
+<br /><span style="color:#FF0000;"><b> <big> The 3V3 pin can be used for power input or output. When used as output, ensure that the VCC pin input is 5V, and it is recommended to limit the output current to 200mA. </big></b></span>
+</p>
+<h2><span class="mw-headline" id="Dimensions">Dimensions</span></h2>
+<p><a href="/wiki/File:3.5inch-Capacitive-Touch-LCD-details-size.jpg" class="image"><img alt="3.5inch-Capacitive-Touch-LCD-details-size.jpg" src="/w/upload/d/d8/3.5inch-Capacitive-Touch-LCD-details-size.jpg" decoding="async" loading="lazy" width="960" height="1337" /></a>
+</p>
+<h2><span class="mw-headline" id="Specifications">Specifications</span></h2>
+<p><span style="color:#FF0000;"><b> <big>Please ensure that the supply voltage and logic voltage are consistent, otherwise, it may fail to function properly</big></b></span>
+</p>
+<table border="1;" style="width:700px;" align="auto">
+
+<tbody><tr>
+<td style="background:#7eb128; color:white;text-align:center;">Parameter Name
+</td>
+<td style="background:#7eb128; color:white;text-align:center;">Parameter
+</td></tr>
+<tr>
+<td style="text-align:center;">Supply Voltage
+</td>
+<td style="text-align:center;">3.3V/5V
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD Type
+</td>
+<td style="text-align:center;">IPS
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;" rowspan="2">Communication Interface
+</td>
+<td style="text-align:center;">Display: SPI
+</td></tr>
+<tr>
+<td style="text-align:center;">Touch: I2C
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;" rowspan="2">Controller Chip
+</td>
+<td style="text-align:center;">Display: ST7796S
+</td></tr>
+<tr>
+<td style="text-align:center;">Touch: FT6336U
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;">Resolution
+</td>
+<td style="text-align:center;">320(H) x 480(V)
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;">Display Size
+</td>
+<td style="text-align:center;">48.96 (H) x 73.44 (V) mm
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;">Pixel Pitch
+</td>
+<td style="text-align:center;">0.153 x 0.153mm
+</td></tr>
+<tr>
+<td>
+</td></tr>
+<tr>
+<td style="text-align:center;">Dimensions
+</td>
+<td style="text-align:center;">61.00 (H) x 92.44 (V) mm
+</td></tr></tbody></table>
+<p><br />
+</p>
+</div></div>
+<div class="wiki-pages jet-green-color">
+<h1><span class="mw-headline" id="Working_with_Raspberry_Pi">Working with Raspberry Pi</span></h1>
+<p><font color="red"><big><b>Please note that the following examples are run on Raspberry Pi 4</b></big> </font>
+</p>
+<h2><span class="mw-headline" id="Hardware_connection">Hardware connection</span></h2>
+<ul><li>15PIN connector</li></ul>
+<table border="1;" style="width:700px;" align="auto">
+
+<tbody><tr>
+<td style="background:#7eb128; color:white;text-align:center;">LCD Pin
+</td>
+<td style="background:#7eb128; color:white;text-align:center;">Raspberry Pi (BCM)
+</td></tr>
+<tr>
+<td style="text-align:center;">VCC
+</td>
+<td style="text-align:center;">3.3V
+</td></tr>
+<tr>
+<td style="text-align:center;">GND
+</td>
+<td style="text-align:center;">GND
+</td></tr>
+<tr>
+<td style="text-align:center;">MISO
+</td>
+<td style="text-align:center;">9
+</td></tr>
+<tr>
+<td style="text-align:center;">MOSI
+</td>
+<td style="text-align:center;">10
+</td></tr>
+<tr>
+<td style="text-align:center;">SCLK
+</td>
+<td style="text-align:center;">11
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_CS
+</td>
+<td style="text-align:center;">8
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_DC
+</td>
+<td style="text-align:center;">25
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_RST
+</td>
+<td style="text-align:center;">27
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_BL
+</td>
+<td style="text-align:center;">18
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SDA
+</td>
+<td style="text-align:center;">2
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SCL
+</td>
+<td style="text-align:center;">3
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_INT
+</td>
+<td style="text-align:center;">4
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_RST
+</td>
+<td style="text-align:center;">17
+</td></tr></tbody></table>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Enable_SPI_and_I2C_Interfaces">Enable SPI and I2C Interfaces</span></h2>
+<div class="mw-collapsible-content">
+<ul><li>Open the Raspberry Pi terminal and enter the following command to enter the configuration interface: <br /></li></ul>
+<pre>sudo raspi-config
+</pre>
+<ul><li>Select Interface Options -&gt; SPI -&gt; Yes to enable the SPI interface</li></ul>
+<p><a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_1.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 1.png" src="/w/upload/e/e0/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_1.png" decoding="async" loading="lazy" width="600" height="150" /></a><br /><br />
+<a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_2.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 2.png" src="/w/upload/c/c6/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_2.png" decoding="async" loading="lazy" width="600" height="150" /></a><br /><br />
+<a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_3.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 3.png" src="/w/upload/5/5b/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_3.png" decoding="async" loading="lazy" width="470" height="300" /></a><br />
+</p>
+<ul><li>Continue to enter the config interface: <br /></li></ul>
+<pre>sudo raspi-config
+</pre>
+<ul><li>Select Interface Options -&gt; I2C -&gt; Yes to enable the I2C interface</li></ul>
+<p><a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_1.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 1.png" src="/w/upload/e/e0/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_1.png" decoding="async" loading="lazy" width="600" height="150" /></a><br /><br />
+<a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_4.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 4.png" src="/w/upload/0/0a/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_4.png" decoding="async" loading="lazy" width="600" height="150" /></a><br /><br />
+<a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_5.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 5.png" src="/w/upload/0/00/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_5.png" decoding="async" loading="lazy" width="470" height="300" /></a><br /><br />
+</p>
+<ul><li>Restart Raspberry Pi<br /></li></ul>
+<pre>sudo reboot
+</pre>
+<ul><li>Check /boot/config.txt, you can see "dtparam=i2c_arm=on" and "dtparam=spi=on" are written <br /></li></ul>
+<pre>more  /boot/config.txt
+</pre>
+<p><a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_6.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 6.png" src="/w/upload/c/c1/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_6.png" decoding="async" loading="lazy" width="636" height="350" /></a><br />
+</p>
+<ul><li>To ensure that SPI is not occupied, it is recommended that other driver overlays be temporarily turned off. You can use ls /dev/spi* to check the SPI occupancy. The terminal output /dev/spidev0.0 and /dev/spidev0.1 indicates that the SPI situation is normal</li></ul>
+<pre>ls /dev/spi* 
+</pre>
+<p><a href="/wiki/File:2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_7.png" class="image"><img alt="2.8inch Capacitive Touch LCD RaspberryPi explain 7.png" src="/w/upload/c/c9/2.8inch_Capacitive_Touch_LCD_RaspberryPi_explain_7.png" decoding="async" loading="lazy" width="636" height="35" /></a>
+</p>
+</div></div>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Python_Environment">Python Environment</span></h2>
+<div class="mw-collapsible-content">
+<h3><span class="mw-headline" id="Install_libraries_files">Install libraries files</span></h3>
+<ul><li>Install libraries</li></ul>
+<pre>sudo apt-get update
+sudo apt-get install python3-pip
+sudo apt-get install python3-pil
+sudo apt-get install python3-numpy
+sudo apt-get install python3-spidev
+</pre>
+<h3><span class="mw-headline" id="Demo_operations">Demo operations</span></h3>
+<ul><li>Download the demo</li></ul>
+<pre>cd
+wget <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip">https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip</a>
+</pre>
+<ul><li>Install decompression environment (optional, skip this step if you have used the command to unzip)</li></ul>
+<pre>sudo apt-get install unzip
+</pre>
+<ul><li>Enter the file location, and execute the command to unzip<br /></li></ul>
+<pre>unzip 3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip -d ./3.5inch_Capacitive_Touch_LCD
+</pre>
+<ul><li>Enter Python file folder</li></ul>
+<pre>cd 3.5inch_Capacitive_Touch_LCD/Python
+</pre>
+<ul><li>Run the example demo will display 3 images on the screen, and it will then enter the drawing function upon completion</li></ul>
+<pre>python 3.5inch_Capacitive_Touch_LCD.py 
+</pre>
+</div></div>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="C_Environment">C Environment</span></h2>
+<div class="mw-collapsible-content">
+<h3><span class="mw-headline" id="Install_libraries_files_2">Install libraries files</span></h3>
+<ul><li>Install libraries</li></ul>
+<pre>git clone <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://github.com/WiringPi/WiringPi">https://github.com/WiringPi/WiringPi</a>
+cd WiringPi
+./build
+gpio -v
+</pre>
+<ul><li>Run gpio -v and version 70 will appear. If it does not appear, there is an installation error</li>
+<li>Download the demo file</li>
+<li>Enter the file directory, and run the demo</li></ul>
+<h3><span class="mw-headline" id="Demo_operations_2">Demo operations</span></h3>
+<ul><li>Download the demo</li></ul>
+<pre>cd
+wget <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip">https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip</a>
+</pre>
+<ul><li>Install decompression environment (optional, skip this step if you have used the command to unzip)</li></ul>
+<pre>sudo apt-get install unzip
+</pre>
+<ul><li>Enter the file location, and execute the command to unzip<br /></li></ul>
+<pre>unzip 3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip -d ./3.5inch_Capacitive_Touch_LCD
+</pre>
+<ul><li>Enter C file folder</li></ul>
+<pre>cd 3.5inch_Capacitive_Touch_LCD/C
+</pre>
+<ul><li>Clean compilation files and compile again</li></ul>
+<pre>sudo make clean
+sudo make -j
+</pre>
+<ul><li>Successfully compiled, run the example demo to perform RGB refresh on the screen, and it will then enter the drawing function upon completion</li></ul>
+<pre>sudo ./main
+</pre>
+</div></div>
+</div>
+<div class="wiki-pages blue-color">
+<h1><span class="mw-headline" id="Working_with_Raspberry_Pi_Pico">Working with Raspberry Pi Pico</span></h1>
+<h2><span class="mw-headline" id="Hardware_connection_2">Hardware connection</span></h2>
+<ul><li>15PIN connector</li></ul>
+<table border="1;" style="width:700px;" align="auto">
+
+<tbody><tr>
+<td style="background:#7eb128; color:white;text-align:center;">LCD Pin
+</td>
+<td style="background:#7eb128; color:white;text-align:center;">Raspberry Pi Pico
+</td></tr>
+<tr>
+<td style="text-align:center;">VCC
+</td>
+<td style="text-align:center;">3.3V
+</td></tr>
+<tr>
+<td style="text-align:center;">GND
+</td>
+<td style="text-align:center;">GND
+</td></tr>
+<tr>
+<td style="text-align:center;">MISO
+</td>
+<td style="text-align:center;">12
+</td></tr>
+<tr>
+<td style="text-align:center;">MOSI
+</td>
+<td style="text-align:center;">11
+</td></tr>
+<tr>
+<td style="text-align:center;">SCLK
+</td>
+<td style="text-align:center;">10
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_CS
+</td>
+<td style="text-align:center;">9
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_DC
+</td>
+<td style="text-align:center;">14
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_RST
+</td>
+<td style="text-align:center;">13
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_BL
+</td>
+<td style="text-align:center;">15
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SDA
+</td>
+<td style="text-align:center;">6
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SCL
+</td>
+<td style="text-align:center;">7
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_INT
+</td>
+<td style="text-align:center;">8
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_RST
+</td>
+<td style="text-align:center;">5
+</td></tr></tbody></table>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Python_Environment_2">Python Environment</span></h2>
+<div class="mw-collapsible-content">
+<h3><span class="mw-headline" id="Preparation">Preparation</span></h3>
+<p>1. Install Thonny (<a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/Thonny-3.3.3.zip">Thonny installation package</a>) <br />
+2. Press the "BOOTSEL" key on the Raspberry Pi Pico, and release it after powering<br />
+3. A new disk will appear on your computer, extract the (<a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/Rp2-pico-20230504-unstable-v1.20.0-50-g786013d46.zip">Raspberry Pi Pico firmware</a>) and copy the firmware (suffix uf2) to that disk (the disk will automatically disappear if the copy is successful)<br />
+4. Open Thonny, click on "Python x.x.x" at the bottom right, and select "Configure interpreter"<br />
+5. Select "Interpreter" in the pop-up window -&gt; select "MicroPython (Raspberry Pi Pico)" as the interpreter -&gt; select "Auto-detect port" as the port<br />
+6. Click on "Stop", and the Shell window will show "MicroPython v1.20.0-50-g786013d46 on 2023-05-04; Raspberry Pi Pico with RP2040 Type "help()" for more information. " It means the connection is successful<br />
+</p>
+<ul><li>The following is the procedure for steps 4 and 5: <br /></li></ul>
+<dl><dd><a href="/wiki/File:%E8%BD%AF%E4%BB%B6%E8%B0%83%E8%AF%95%E5%89%8D%E7%BD%AE%E6%93%8D%E4%BD%9C.png" class="image"><img alt="软件调试前置操作.png" src="/w/upload/c/c5/%E8%BD%AF%E4%BB%B6%E8%B0%83%E8%AF%95%E5%89%8D%E7%BD%AE%E6%93%8D%E4%BD%9C.png" decoding="async" loading="lazy" width="740" height="607" /></a><br /></dd></dl>
+<ul><li>The successful connection is shown below: <br /></li></ul>
+<dl><dd><a href="/wiki/File:%E8%BD%AF%E4%BB%B6%E8%B0%83%E8%AF%95%E5%89%8D%E7%BD%AE%E6%93%8D%E4%BD%9C5.png" class="image"><img alt="软件调试前置操作5.png" src="/w/upload/d/dd/%E8%BD%AF%E4%BB%B6%E8%B0%83%E8%AF%95%E5%89%8D%E7%BD%AE%E6%93%8D%E4%BD%9C5.png" decoding="async" loading="lazy" width="740" height="247" /></a></dd></dl>
+<h3><span class="mw-headline" id="Demo">Demo</span></h3>
+<ul><li>Download the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pico.zip">Demo</a></li></ul>
+<ul><li>Unzip the demo and open Thonny</li></ul>
+<ul><li>Open the demo, the path is: 3.5inch_Capacitive_Touch_LCD_Demo_Pico/Python/3.5inch_Capacitive_Touch_LCD.py</li></ul>
+<p><a href="/wiki/File:2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_1.png" class="image"><img alt="2inch Capacitive Touch LCD RaspberryPi Pico demo 1.png" src="/w/upload/1/16/2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_1.png" decoding="async" loading="lazy" width="565" height="575" /></a>
+</p>
+<ul><li>Run the demo to achieve the drawing board function on the screen</li></ul>
+<p><a href="/wiki/File:2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_2.png" class="image"><img alt="2inch Capacitive Touch LCD RaspberryPi Pico demo 2.png" src="/w/upload/2/21/2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_2.png" decoding="async" loading="lazy" width="642" height="562" /></a>
+</p>
+<ul><li>If you want to run the demo automatically at power-on, change the file name to main.py</li></ul>
+<p><a href="/wiki/File:2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_3.png" class="image"><img alt="2inch Capacitive Touch LCD RaspberryPi Pico demo 3.png" src="/w/upload/8/89/2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_3.png" decoding="async" loading="lazy" width="602" height="566" /></a>
+<a href="/wiki/File:2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_4.png" class="image"><img alt="2inch Capacitive Touch LCD RaspberryPi Pico demo 4.png" src="/w/upload/f/fb/2inch_Capacitive_Touch_LCD_RaspberryPi_Pico_demo_4.png" decoding="async" loading="lazy" width="249" height="217" /></a>
+</p>
+</div></div>
+</div>
+<div class="wiki-pages jet-green-color">
+<h1><span class="mw-headline" id="Working_with_ESP32S3">Working with ESP32S3</span></h1>
+<h2><span class="mw-headline" id="Hardware_connection_3">Hardware connection</span></h2>
+<ul><li>15PIN connector</li></ul>
+<table border="1;" style="width:700px;" align="auto">
+
+<tbody><tr>
+<td style="background:#7eb128; color:white;text-align:center;">LCD Pin
+</td>
+<td style="background:#7eb128; color:white;text-align:center;">ESP32S3
+</td></tr>
+<tr>
+<td style="text-align:center;">VCC
+</td>
+<td style="text-align:center;">3.3V
+</td></tr>
+<tr>
+<td style="text-align:center;">GND
+</td>
+<td style="text-align:center;">GND
+</td></tr>
+<tr>
+<td style="text-align:center;">MISO
+</td>
+<td style="text-align:center;">42
+</td></tr>
+<tr>
+<td style="text-align:center;">MOSI
+</td>
+<td style="text-align:center;">2
+</td></tr>
+<tr>
+<td style="text-align:center;">SCLK
+</td>
+<td style="text-align:center;">1
+</td></tr>
+<tr>
+<td style="text-align:center;">SD_CS
+</td>
+<td style="text-align:center;">38
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_CS
+</td>
+<td style="text-align:center;">39
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_DC
+</td>
+<td style="text-align:center;">41
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_RST
+</td>
+<td style="text-align:center;">40
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_BL
+</td>
+<td style="text-align:center;">6
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SDA
+</td>
+<td style="text-align:center;">15
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SCL
+</td>
+<td style="text-align:center;">7
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_INT
+</td>
+<td style="text-align:center;">17
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_RST
+</td>
+<td style="text-align:center;">16
+</td></tr></tbody></table>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Environment_setup">Environment setup</span></h2>
+<div class="mw-collapsible-content">
+<h3><span class="mw-headline" id="Download_and_install_Arduino_IDE">Download and install Arduino IDE</span></h3>
+<ul><li>Click to visit the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.arduino.cc/en/software">official website</a>, select the corresponding system and system bit to download. <br /><a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-software-01.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-software-01.png" src="/w/upload/7/73/ESP32-S3-AMOLED-1.91-Ar-software-01.png" decoding="async" loading="lazy" width="902" height="458" /></a></li>
+<li>Run the installer and install all by default.</li></ul>
+<h3><span class="mw-headline" id="Install_Arduino-ESP32">Install Arduino-ESP32</span></h3>
+<ul><li>To use ESP32-related motherboards in Arduino IDE, you must first install the <b>Arduino-ESP32 Board</b> library</li>
+<li>In some areas, it may not be able to <b>Install online</b> due to network factors, and <b>Install offline</b> is generally recommended</li>
+<li>To install the Arduino-ESP32 tutorial, please refer to <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/wiki/Arduino_Board_Managers_Tutorial">Arduino board manager tutorial</a></li>
+<li>Development board offline package: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://drive.google.com/file/d/1AXYTgmfmFKF6OUgjJ0BcEm2vCn9AKir2/view?usp=sharing">Arduino-ESP32 (V3.0.2) Offline component package</a></li></ul>
+<h3><span class="mw-headline" id="Install_libraries">Install libraries</span></h3><ul><li>When installing Arduino libraries, there are usually two ways to choose from: <b>Install online</b> and <b>Install offline</b>. <br /> For most libraries, users can easily search and install them through the online library manager of the Arduino software. However, some open-source libraries or custom libraries are not synchronized to the Arduino Library Manager, so they cannot be acquired through online searches. In this case, users can only manually install these libraries offline.</li>
+<li>For library installation tutorial, please refer to <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/wiki/Arduino_Library_Manager_Tutorial">Arduino library manager tutorial</a></li></ul><table class="wikitable table table-bordered" style="width:80%">
+
+
+
+</table><table class="wikitable table table-bordered" style="width:80%">
+<caption>
+</caption>
+<tbody><tr>
+<th>Library Name</th>
+<th>Description</th>
+<th>Library Installation Requirements
+</th></tr>
+<tr style="text-align:center;">
+<td>GFX_Library_for_Arduino</td>
+<td>LCD driver library</td>
+<td>Install Offline
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Run_the_First_Arduino_Demo">Run the First Arduino Demo</span></h2>
+<div class="toccolours mw-collapsible mw-collapsed">
+<div role="note" class="note note-reminder">If you are just getting started with ESP32 and Arduino, and you don't know how to create, compile, flash, and run Arduino ESP32 programs, then please expand and take a look. Hope it can help you! </div>
+<div class="mw-collapsible-content" style="padding: 10px; background-color: #f9f9f9; border-radius: 10px;">
+<div style="margin-bottom: 10px;">
+<h3><span class="mw-headline" id="New_Project">New Project</span></h3>
+<ul><li>Run the Arduino IDE and select <code><b>File</b></code> -&gt; <code><b>New Sketch</b></code> <br /> <a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-study-01.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-study-01.png" src="/w/upload/c/c6/ESP32-S3-AMOLED-1.91-Ar-study-01.png" decoding="async" loading="lazy" width="800" height="584" /></a></li>
+<li>Enter the code:</li></ul>
+<pre class="code2highlight lang-c">void setup() {
+  // put your setup code here, to run once:
+  Serial.begin(115200);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  Serial.println(&quot;Hello, World!&quot;);
+  delay(2000);
+}</pre>
+<ul><li>Save the project and select <code><b>File</b></code> -&gt; <code><b>Save As...</b></code>. In the pop-up menu, select the path to save the project, and enter a project name, such as <b>Hello_World</b>, click <code><b>Save</b></code></li></ul>
+<pre><br /><a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-study-02.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-study-02.png" src="/w/upload/4/4c/ESP32-S3-AMOLED-1.91-Ar-study-02.png" decoding="async" loading="lazy" width="800" height="584" /></a>
+</pre>
+</div>
+<div style="margin-bottom: 10px;">
+<h3><span class="mw-headline" id="Compile_and_Flash_Demos">Compile and Flash Demos</span></h3>
+<ul><li>Select the corresponding development board, take the ESP32S3 motherboard as an example:<br /></li></ul>
+<p><font color="red">①. </font>Click to select the dropdown menu option <b>Select Other Board and Port</b>; <br />
+<font color="red">②. </font>Search for the required development board model <b>esp32s3 dev module</b> and select; <br />
+<font color="red">③. </font>Select <b>COM Port</b>; <br />
+<font color="red">④. </font><b>Save</b> the selection. <br />
+<a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-study-03.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-study-03.png" src="/w/upload/d/d9/ESP32-S3-AMOLED-1.91-Ar-study-03.png" decoding="async" loading="lazy" width="800" height="584" /></a>
+</p>
+<ul><li>If the ESP32S3 mainboard only has a USB port, you need to enable <b>USB CDC</b>, as shown in the following diagram: <br /></li></ul>
+<p><a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-study-04.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-study-04.png" src="/w/upload/3/33/ESP32-S3-AMOLED-1.91-Ar-study-04.png" decoding="async" loading="lazy" width="798" height="580" /></a>
+</p>
+<ul><li>Compile and upload the program: <br /></li></ul>
+<p><font color="red">①. </font>Compile the program; <font color="red">②. </font>Compile and download the program; <font color="red">③. </font>Download successful. <br />
+<a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-study-05.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-study-05.png" src="/w/upload/d/dc/ESP32-S3-AMOLED-1.91-Ar-study-05.png" decoding="async" loading="lazy" width="800" height="583" /></a>
+</p>
+<ul><li>Open the <b>Serial Monitor</b> window, and the demo will print "Hello World!" every 2 seconds, and the operation is as follows:<br /></li></ul>
+<p><a href="/wiki/File:ESP32-S3-AMOLED-1.91-Ar-study-06.png" class="image"><img alt="ESP32-S3-AMOLED-1.91-Ar-study-06.png" src="/w/upload/6/66/ESP32-S3-AMOLED-1.91-Ar-study-06.png" decoding="async" loading="lazy" width="798" height="580" /></a>
+</p>
+</div>
+</div>
+</div>
+</div></div>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Demo_2">Demo</span></h2>
+<div class="mw-collapsible-content">
+<ul><li>Download the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3.zip">Demo</a> and unzip it</li>
+<li>Open the demo 3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3/3.5inch_Capacitive_Touch_LCD</li></ul>
+<p><a href="/wiki/File:800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_1.png" class="image"><img alt="800px-3.5inch Capacitive Touch LCD Demo ESP32S3 1.png" src="/w/upload/d/db/800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_1.png" decoding="async" loading="lazy" width="800" height="602" /></a>
+</p>
+<ul><li>Select the appropriate configuration based on the resources of your ESP32S3, compile and flash the demo</li></ul>
+<p><a href="/wiki/File:800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_2.png" class="image"><img alt="800px-3.5inch Capacitive Touch LCD Demo ESP32S3 2.png" src="/w/upload/4/41/800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_2.png" decoding="async" loading="lazy" width="800" height="599" /></a>
+</p>
+<ul><li>Successfully flashed, and enter the drawing board function</li></ul>
+<p><a href="/wiki/File:800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_3.png" class="image"><img alt="800px-3.5inch Capacitive Touch LCD Demo ESP32S3 3.png" src="/w/upload/5/55/800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_3.png" decoding="async" loading="lazy" width="800" height="604" /></a>
+</p>
+<ul><li>Open Serial Monitor, you can see the printout of the TF card's capacity size</li></ul>
+<p><a href="/wiki/File:800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_4.png" class="image"><img alt="800px-3.5inch Capacitive Touch LCD Demo ESP32S3 4.png" src="/w/upload/a/a1/800px-3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3_4.png" decoding="async" loading="lazy" width="800" height="602" /></a>
+</p>
+</div></div>
+</div>
+<div class="wiki-pages jet-green-color">
+<h1><span class="mw-headline" id="Working_with_Arduino_UNO">Working with Arduino UNO</span></h1>
+<h2><span class="mw-headline" id="Hardware_connection_4">Hardware connection</span></h2>
+<ul><li>15PIN connector</li></ul>
+<table border="1;" style="width:700px;" align="auto">
+
+<tbody><tr>
+<td style="background:#7eb128; color:white;text-align:center;">LCD Pin
+</td>
+<td style="background:#7eb128; color:white;text-align:center;">Arduino
+</td></tr>
+<tr>
+<td style="text-align:center;">VCC
+</td>
+<td style="text-align:center;">5V
+</td></tr>
+<tr>
+<td style="text-align:center;">GND
+</td>
+<td style="text-align:center;">GND
+</td></tr>
+<tr>
+<td style="text-align:center;">MISO
+</td>
+<td style="text-align:center;">NC
+</td></tr>
+<tr>
+<td style="text-align:center;">MOSI
+</td>
+<td style="text-align:center;">11
+</td></tr>
+<tr>
+<td style="text-align:center;">SCLK
+</td>
+<td style="text-align:center;">13
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_CS
+</td>
+<td style="text-align:center;">10
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_DC
+</td>
+<td style="text-align:center;">7
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_RST
+</td>
+<td style="text-align:center;">8
+</td></tr>
+<tr>
+<td style="text-align:center;">LCD_BL
+</td>
+<td style="text-align:center;">9
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SDA
+</td>
+<td style="text-align:center;">SDA
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_SCL
+</td>
+<td style="text-align:center;">SCL
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_INT
+</td>
+<td style="text-align:center;">3
+</td></tr>
+<tr>
+<td style="text-align:center;">TP_RST
+</td>
+<td style="text-align:center;">4
+</td></tr></tbody></table>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Install_libraries_2">Install libraries</span></h2>
+<div class="mw-collapsible-content">
+<ul><li>When installing Arduino libraries, there are usually two ways to choose from: <b>Install online</b> and <b>Install offline</b>. <br /> For most libraries, users can easily search and install them through the online library manager of the Arduino software. However, some open-source libraries or custom libraries are not synchronized to the Arduino Library Manager, so they cannot be acquired through online searches. In this case, users can only manually install these libraries offline.</li>
+<li>For library installation tutorial, please refer to <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/wiki/Arduino_Library_Manager_Tutorial">Arduino library manager tutorial</a></li></ul>
+<table class="wikitable table table-bordered" style="width:80%">
+<caption>
+</caption>
+<tbody><tr>
+<th>Library Name</th>
+<th>Description</th>
+<th>Library Installation Requirements
+</th></tr>
+<tr style="text-align:center;">
+<td>GFX_Library_for_Arduino</td>
+<td>LCD driver library</td>
+<td>Install Offline
+</td></tr></tbody></table>
+</div></div>
+<div class="toccolours mw-collapsible mw-collapsed">
+<h2><span class="mw-headline" id="Demo_3">Demo</span></h2>
+<div class="mw-collapsible-content">
+<ul><li>Download the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Arduino.zip">Demo</a> and unzip it</li>
+<li>Enter the sample demo file folder 3.5inch_Capacitive_Touch_LCD_Demo_Arduino/3.5inch_Capacitive_Touch_LCD , double click on 3.5inch_Capacitive_Touch_LCD.ino to open the demo</li></ul>
+<p><a href="/wiki/File:800px-3.5inch_Capacitive_Touch_LCD_Demo_Arduino_1.png" class="image"><img alt="800px-3.5inch Capacitive Touch LCD Demo Arduino 1.png" src="/w/upload/3/3b/800px-3.5inch_Capacitive_Touch_LCD_Demo_Arduino_1.png" decoding="async" loading="lazy" width="800" height="604" /></a>
+</p>
+<ul><li>Select the device and the port, compile and flash the demo</li></ul>
+<p><a href="/wiki/File:800px-3.5inch_Capacitive_Touch_LCD_Demo_Arduino_2.png" class="image"><img alt="800px-3.5inch Capacitive Touch LCD Demo Arduino 2.png" src="/w/upload/5/5a/800px-3.5inch_Capacitive_Touch_LCD_Demo_Arduino_2.png" decoding="async" loading="lazy" width="800" height="604" /></a>
+</p>
+<ul><li>Successfully flashed, and enter the drawing board function</li></ul>
+</div></div>
+</div>
+<div class="wiki-pages jet-green-color">
+<h1><span class="mw-headline" id="Resources">Resources</span></h1>
+<h2><span class="mw-headline" id="Documents">Documents</span></h2>
+<h3><span class="mw-headline" id="Schematic_Diagram">Schematic Diagram</span></h3>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Schematic.pdf">3.5inch Capacitive Touch LCD Schematic</a></li></ul>
+<h3><span class="mw-headline" id="Proiect_Diagram">Proiect Diagram</span></h3>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_3Dand2D.zip">3.5inch Capacitive Touch LCD 3D and 2D file</a></li></ul>
+<h3><span class="mw-headline" id="Datasheets">Datasheets</span></h3>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/ST7796S_Datasheet.pdf">ST7796S Datasheet</a><br /></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/FT6336U_Datasheet.pdf">FT6336U Datasheet</a></li></ul>
+<h2><span class="mw-headline" id="Demos">Demos</span></h2>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_ESP32S3.zip">ESP32S3 Demo</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pi.zip">Raspberry Pi Demo</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Pico.zip">Raspberry Pi Pico Demo</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/3.5inch%20Capacitive%20Touch%20LCD/3.5inch_Capacitive_Touch_LCD_Demo_Arduino.zip">Arduino Demo</a></li></ul>
+</div>
+<div class="tabbertab" title="FAQ" id="myfaq">
+<h1><span class="mw-headline" id="FAQ">FAQ</span></h1>
+<div class="panel-group">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h4 class="panel-title">
+							<a data-toggle="collapse" data-parent="#accordion" href="#accordion1">
+								Question:  The demo fails to run and cannot communicate? 
+							</a>
+						</h4>
+					</div>
+					<div id="accordion1" class="panel-collapse collapse in">
+						<div class="panel-body">
+<div>&#160;<b>Answer:</b></div>
+<div>
+<p>Please note whether the GPIO level on the board matches the power supply voltage of the product!
+</p>
+</div>
+<div style="display:none;"></div>
+<div style="display:none;"></div>
+<p><font color="red" style="display:none;"></font>
+</p>
+						</div>
+					</div>
+				</div>
+</div>
+<p><br />
+</p>
+<div class="panel-group">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h4 class="panel-title">
+							<a data-toggle="collapse" data-parent="#accordion" href="#accordion2">
+								Question:  What is the power consumption of the 3.5inch Capacitive Touch LCD?  
+							</a>
+						</h4>
+					</div>
+					<div id="accordion2" class="panel-collapse collapse in">
+						<div class="panel-body">
+<div>&#160;<b>Answer:</b></div>
+<div>
+<p>Its operating voltage is 3.3V and the operating current is about 63mA.
+</p>
+</div>
+<div style="display:none;"></div>
+<div style="display:none;"></div>
+<p><font color="red" style="display:none;"></font>
+</p>
+						</div>
+					</div>
+				</div>
+</div>
+<p><br />
+</p>
+<div class="panel-group">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h4 class="panel-title">
+							<a data-toggle="collapse" data-parent="#accordion" href="#accordion3">
+								Question:  What are the specifications of the 18pin FPC connector used for the 3.5inch Capacitive Touch LCD&#160;?  
+							</a>
+						</h4>
+					</div>
+					<div id="accordion3" class="panel-collapse collapse in">
+						<div class="panel-body">
+<div>&#160;<b>Answer:</b></div>
+<div>
+<p>The FPC is an 18-pin flat flexible cable (FFC) with 0.5mm pitch. 
+</p>
+</div>
+<div style="display:none;"></div>
+<div style="display:none;"></div>
+<p><font color="red" style="display:none;"></font>
+</p>
+						</div>
+					</div>
+				</div>
+</div>
+<p><br />
+</p>
+</div>
+<div class="tabbertab" title="Support" id="mysupport">
+<h2><span class="mw-headline" id="Support">Support</span></h2>
+<p><br />
+<br />
+</p>
+<div style="background:linear-gradient(to bottom right,#91C942,#7DB036); border-radius:15px; width:100%;min-width:750px;">
+<div style="display:flex;flex-direction: row;align-items: flex-start;">
+<div style="flex:l; font-size:15px; width:70%; margin-top:20px; margin-bottom:20px; margin-right:40px;padding-left:40px;">
+<p style="font-size:20px; font-weight:bold;">
+Technical Support
+</p>
+<p>
+If you need technical support or have any feedback/review, please click the <b>Submit Now</b> button to submit a ticket, Our support team will check and reply to you within 1 to 2 working days. Please be patient as we make every effort to help you to resolve the issue. 
+<br /> 
+Working Time: 9 AM - 6 PM GMT+8 (Monday to Friday)
+</p>
+</div>
+<div style="margin-top:94px;">
+<div id="service" style="display:flex; flex:r; background-color:#393939; color:white; text-align:center; font-size:20px; border-radius:20px;">
+<p><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://service.waveshare.com/">Submit Now</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- 
+NewPP limit report
+Cached time: 20261029184834
+Cache expiry: 0
+Dynamic content: true
+Complications: []
+CPU time usage: 0.184 seconds
+Real time usage: 0.302 seconds
+Preprocessor visited node count: 724/1000000
+Post‐expand include size: 10301/2097152 bytes
+Template argument size: 1562/2097152 bytes
+Highest expansion depth: 6/40
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 2295/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   79.931      1 -total
+ 33.34%   26.648      1 Template:Run_the_first_Arduino_demo
+ 24.24%   19.379      3 Template:FAQ
+ 23.78%   19.007      1 Template:Infobox_item
+ 17.25%   13.786      1 Template:Servicebox1
+ 15.84%   12.659      1 Template:Note
+-->
+</div></div>								<div class="printfooter">
+				Retrieved from "<a dir="ltr" href="https://www.waveshare.com/w/index.php?title=3.5inch_Capacitive_Touch_LCD&amp;oldid=104836">https://www.waveshare.com/w/index.php?title=3.5inch_Capacitive_Touch_LCD&amp;oldid=104836</a>"				</div>
+												<div id="catlinks" class="catlinks catlinks-allhidden" data-mw="interface"><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden categories: <ul><li><a href="/wiki/Category:SPI_interface" title="Category:SPI interface">SPI interface</a></li><li><a href="/wiki/Category:I2C_interface" title="Category:I2C interface">I2C interface</a></li></ul></div></div>												<div class="visualClear"></div>
+							</div>
+			<!-- /bodyContent -->
+		</div>
+						</div>
+				</div>
+			</div>
+			<!-- /content -->
+
+			<!-- sidebar-left -->
+			<div class="sidebar-wrapper sidebar-left-wrapper">
+				<div class="sidebar-container container">
+					<div class="row">
+						<div id="sidebar-left" class="col-md-2 col-md-offset-0">
+							<div id="tweekiTOC"></div>						</div>
+					</div>
+				</div>
+			</div>
+			<!-- /sidebar-left -->
+					<!-- footer -->
+			<div id="footer" role="contentinfo" class="footer container footer-sticky bg-light">
+			<ul id="footer-custom"><li class="dropup"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=3.5inch+Capacitive+Touch+LCD" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Login / Create Account</a></li></ul><div style="clear:both"></div>			</div>
+			<!-- /footer -->
+		
+<script>
+var fbtFancyBoxOptions = {};
+</script>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.184","walltime":"0.302","ppvisitednodes":{"value":724,"limit":1000000},"postexpandincludesize":{"value":10301,"limit":2097152},"templateargumentsize":{"value":1562,"limit":2097152},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":2295,"limit":5000000},"timingprofile":["100.00%   79.931      1 -total"," 33.34%   26.648      1 Template:Run_the_first_Arduino_demo"," 24.24%   19.379      3 Template:FAQ"," 23.78%   19.007      1 Template:Infobox_item"," 17.25%   13.786      1 Template:Servicebox1"," 15.84%   12.659      1 Template:Note"]},"cachereport":{"timestamp":"20261029184834","ttl":0,"transientcontent":true}}});mw.config.set({"wgBackendResponseTime":778});});</script>	<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5245ae9ccc9cb85',t:'MTc5MzI5OTcxMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5245ae9ccc9cb85',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

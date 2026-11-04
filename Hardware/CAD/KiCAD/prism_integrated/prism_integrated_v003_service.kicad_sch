@@ -1,0 +1,1387 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ebde52ae-1ca8-58fe-bf09-c53892d52fef")
+	(paper "A3")
+	(title_block
+		(title "POWER AND 1.8V SERVICE TEST POINTS")
+		(date "2026-10-30")
+		(rev "v0.03 PROTOTYPE")
+		(company "Stark Interests")
+		(comment 1 "PROPOSED PARTS - PENDING APPROVAL; NOT FOR FABRICATION")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 43.18 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "457e5a51-9e7d-5974-98de-36f1c3df6ad9")
+		(property "Reference" "TP1001"
+			(at 43.18 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 43.18 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 43.18 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1001")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 43.18 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "98cbb9eb-afb3-5841-aa48-ab9856a800df")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 88.9 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae357403-a911-5267-a06c-15e9f1fbae0a")
+		(property "Reference" "TP1002"
+			(at 88.9 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "SYS_BAT"
+			(at 88.9 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 88.9 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 88.9 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1002")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 88.9 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1df6100d-bcd6-5c4f-9270-ba17e0324340")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 134.62 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "590fb941-7b44-595f-956f-9682bb173f72")
+		(property "Reference" "TP1003"
+			(at 134.62 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "+3V3_TARGET"
+			(at 134.62 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 134.62 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 134.62 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1003")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 134.62 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b204d245-c69e-562f-bd25-c5ce9cfd89dc")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 180.34 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "468153d2-9f13-5be2-81fe-fae0c33ab347")
+		(property "Reference" "TP1004"
+			(at 180.34 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "+1V8_AON"
+			(at 180.34 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 180.34 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 180.34 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1004")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 180.34 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "516ec8b0-d030-5469-9b35-fd91acb9b5ae")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 226.06 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e6d23ba2-a3f2-5347-95bc-bc40bbf854b3")
+		(property "Reference" "TP1005"
+			(at 226.06 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "+1V5_DDR"
+			(at 226.06 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1005")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "31bd8710-2481-5001-9035-88e36d41a8a1")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 271.78 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fcfc10b2-b3c5-5b27-b98d-8d57cede45d6")
+		(property "Reference" "TP1006"
+			(at 271.78 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "+0V75_DDR_VTT"
+			(at 271.78 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 271.78 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 271.78 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1006")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 271.78 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "719800ce-7f64-570f-b3eb-4dabaf6d0ff6")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 317.5 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5cea03c-a27d-5bd4-8aeb-deb7b143ef95")
+		(property "Reference" "TP1007"
+			(at 317.5 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "+2V5_RF_PRE"
+			(at 317.5 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 317.5 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 317.5 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1007")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 317.5 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0e20df3b-d3fe-5cfc-824f-2f227765f3a4")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 363.22 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5ae6b02a-ca25-57e8-97c7-fcd6d8029af7")
+		(property "Reference" "TP1008"
+			(at 363.22 20.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_UART_TX"
+			(at 363.22 24.13 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 363.22 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 363.22 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1008")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 363.22 40.64 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "aa71c1a5-ef4e-54f6-9a8c-5bcd18c0c9f1")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 43.18 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "46d0e4a5-8ffe-5931-9e1d-1f4eb244d8c3")
+		(property "Reference" "TP1009"
+			(at 43.18 64.77 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_UART_RX"
+			(at 43.18 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 43.18 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 43.18 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1009")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 43.18 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7ffe1719-f7d3-59ce-9ef1-d5b88e85b448")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 88.9 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0a44366e-aa18-56dd-a4f2-9764378742ba")
+		(property "Reference" "TP1010"
+			(at 88.9 64.77 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "SOC_POR_N"
+			(at 88.9 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 88.9 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 88.9 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1010")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 88.9 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ee1cc551-4664-502e-ac5b-4d5742cb3bdf")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 134.62 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e4238e6d-d10b-5682-83f0-cafbb87a5f33")
+		(property "Reference" "TP1011"
+			(at 134.62 64.77 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PMIC_PGOOD"
+			(at 134.62 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 134.62 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 134.62 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1011")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 134.62 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "57c55d4d-8904-5732-b96e-3575f3157605")
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 180.34 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce71afb3-c48d-5fdb-a992-ca119143b898")
+		(property "Reference" "TP1012"
+			(at 180.34 64.77 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "+1V0_CORE"
+			(at 180.34 68.58 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 180.34 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "TEST ACCESS"
+			(at 180.34 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/56ec81e4-ed5e-5d13-b56a-27cba67aa32e"
+					(reference "TP1012")
+					(unit 1)
+				)
+			)
+		)
+		(property "ManufacturerPartNumber" "PCB_FEATURE"
+			(at 180.34 85.09 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a096745d-62cd-5c02-b7fc-d3c3f8389cbf")
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 40.64)
+			(xy 43.18 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "271c471a-6d11-4659-8f4a-0ec03f742a9d")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 43.18 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "8e63c264-9f05-404f-9172-be0e579029d2")
+		(property "Intersheetrefs" ""
+			(at 43.18 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 88.9 40.64)
+			(xy 88.9 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ff9d820-c0ee-41b6-bd8c-ca3ed7a15ccf")
+	)
+	(global_label "SYS_BAT"
+		(shape passive)
+		(at 88.9 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "37dc1de4-340a-47c9-bc14-3d6909f67a26")
+		(property "Intersheetrefs" ""
+			(at 88.9 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 40.64)
+			(xy 134.62 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc8edcb0-e00e-426b-a9e5-bdc2f80857b3")
+	)
+	(global_label "+3V3_TARGET"
+		(shape passive)
+		(at 134.62 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "46e10f51-89fb-4bf3-947c-491c3e392bad")
+		(property "Intersheetrefs" ""
+			(at 134.62 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 40.64)
+			(xy 180.34 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11777f51-a299-4232-8e17-5b52c11023a7")
+	)
+	(global_label "+1V8_AON"
+		(shape passive)
+		(at 180.34 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "ba6234de-ed86-44aa-a35c-8326444e7dbc")
+		(property "Intersheetrefs" ""
+			(at 180.34 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 40.64)
+			(xy 226.06 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04848023-cc50-47b7-8c16-570703f59457")
+	)
+	(global_label "+1V5_DDR"
+		(shape passive)
+		(at 226.06 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "45e15d03-e7c0-4a3e-b98b-3cbb9bfebcc5")
+		(property "Intersheetrefs" ""
+			(at 226.06 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 271.78 40.64)
+			(xy 271.78 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdb56b1f-f0fe-447d-a6b7-33f7594fa930")
+	)
+	(global_label "+0V75_DDR_VTT"
+		(shape passive)
+		(at 271.78 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "d9f13f58-ac1d-4354-a167-629a34632222")
+		(property "Intersheetrefs" ""
+			(at 271.78 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 317.5 40.64)
+			(xy 317.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64e396a5-3881-4fe0-968c-4cc4fa3fed9d")
+	)
+	(global_label "+2V5_RF_PRE"
+		(shape passive)
+		(at 317.5 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "9e4ed38c-eef8-4d8f-a252-bcd99d6a8fc6")
+		(property "Intersheetrefs" ""
+			(at 317.5 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 363.22 40.64)
+			(xy 363.22 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93e970a-617c-438c-a0db-a044610f3f0a")
+	)
+	(global_label "PWR_UART_TX"
+		(shape passive)
+		(at 363.22 43.18 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "3ef53ab1-1728-4bdc-84b9-0910204a6c3b")
+		(property "Intersheetrefs" ""
+			(at 363.22 43.18 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 85.09)
+			(xy 43.18 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "646777d6-ac9b-4298-b677-025ec2a62834")
+	)
+	(global_label "PWR_UART_RX"
+		(shape passive)
+		(at 43.18 87.63 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "e916fa52-28e0-4c6e-9a19-fabfc8b1f5b2")
+		(property "Intersheetrefs" ""
+			(at 43.18 87.63 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 88.9 85.09)
+			(xy 88.9 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a961a93c-9135-4263-93fd-64363908b1d8")
+	)
+	(global_label "SOC_POR_N"
+		(shape passive)
+		(at 88.9 87.63 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b0544793-d1c8-47ba-975c-ca0222dba47c")
+		(property "Intersheetrefs" ""
+			(at 88.9 87.63 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 85.09)
+			(xy 134.62 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45ac3414-4502-46c1-8848-565b377eb930")
+	)
+	(global_label "PMIC_PGOOD"
+		(shape passive)
+		(at 134.62 87.63 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "2f9ad96c-34e5-4a18-aa55-548896654fb0")
+		(property "Intersheetrefs" ""
+			(at 134.62 87.63 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 85.09)
+			(xy 180.34 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b44f983-9228-4a8c-a6a1-a1dbca9daf92")
+	)
+	(global_label "+1V0_CORE"
+		(shape passive)
+		(at 180.34 87.63 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "fffa44de-c198-4917-96c3-663c886e2f87")
+		(property "Intersheetrefs" ""
+			(at 180.34 87.63 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+)

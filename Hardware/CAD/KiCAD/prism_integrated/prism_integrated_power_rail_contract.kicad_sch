@@ -1,0 +1,1570 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "734ec0f4-2b1c-5a0f-8623-78f7a0ff1919")
+	(paper "A3")
+	(title_block
+		(title "POWER RAIL CONTRACT - FIRMWARE CONFIGURATION REQUIRED")
+		(date "2026-10-02")
+		(rev "v0.03 PROTOTYPE")
+		(company "Stark Interests")
+		(comment 1 "PROPOSED PARTS - PENDING APPROVAL; NOT FOR FABRICATION")
+	)
+	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 25.4 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "ef7c45b1-49fc-5ab7-829d-0a1e47e38c94")
+		(property "Reference" "#FLG001"
+			(at 25.4 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 25.4 45.72 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 25.4 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG001")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6dfd7b47-b7f6-563d-ac1c-e88907b6f200")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "acd3c329-2a1b-56e8-abc3-8f3218522907")
+		(property "Reference" "#FLG002"
+			(at 101.6 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 45.72 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 101.6 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG002")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c03f7ed-c833-58b3-a25e-f495673a4cba")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 177.8 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "5f9c2545-0ad7-5fec-b840-8b7487fc20cb")
+		(property "Reference" "#FLG003"
+			(at 177.8 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 177.8 45.72 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 177.8 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG003")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8a2dddc-cff1-5c02-8d96-ef7e56662c94")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 254.00000000000003 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "d7be7dbc-752d-5ba9-8008-13c7d4275ef5")
+		(property "Reference" "#FLG004"
+			(at 254.00000000000003 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 254.00000000000003 45.72 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254.00000000000003 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254.00000000000003 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 254.00000000000003 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG004")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "538b43b4-82a0-5364-b50b-8a335de582cf")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 330.2 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "d8a601a4-a098-5062-9280-97b318600dac")
+		(property "Reference" "#FLG005"
+			(at 330.2 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 330.2 45.72 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 330.2 50.8 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG005")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df14d230-e405-589f-b93d-7a3362f17002")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 25.4 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "12db7350-476e-5391-86df-3b764bed058e")
+		(property "Reference" "#FLG006"
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 25.4 96.52 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG006")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5498af4d-668f-56f1-8ce0-67d7b3ef7b7a")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "31aa21a4-cc98-5081-9e6a-31e579b880f3")
+		(property "Reference" "#FLG007"
+			(at 101.6 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 96.52 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 101.6 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG007")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "725dd11b-274d-5631-91c6-b40aa7ad55f3")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 177.8 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(dnp no)
+		(uuid "c590de33-9b08-5375-add9-4abcc4583803")
+		(property "Reference" "#FLG008"
+			(at 177.8 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 177.8 96.52 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 177.8 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG008")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "033642c1-3f5b-53c7-8723-8cb15fa8eb46")
+		)
+		(in_bom no)
+		(on_board no)
+	)
+	(text "Buck 0: 1.50 V DDR. Buck 1: 1.00 V core / BRAM / PS core.\nBuck 2: 1.80 V SoC auxiliary. Buck 3: 2.50 V RF LDO input. U601 supplies 3.3 V target I/O.\nLP87564W OTP is 1.10 / 0.85 / 0.85 / 1.10 V, not these values.\nHardware pulls every enable low; MCU firmware must configure and verify before enable.\nCurrent-limit and slew settings remain subject to a complete load / capacitance budget."
+		(at 200 220 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "af5cf193-60ea-4436-a66c-528993923865")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 254.00000000000003 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b81b68da-9d37-5205-a548-5314d6585cc6")
+		(property "Reference" "#FLG010"
+			(at 254.00000000000003 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 254.00000000000003 96.52 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254.00000000000003 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254.00000000000003 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "SUPPLY DECLARATION"
+			(at 254.00000000000003 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13325cab-e41e-5c43-a11b-80a33e060722")
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 330.2 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6d0a98a2-5025-58ed-9590-4e7fb6807d24")
+		(property "Reference" "#FLG011"
+			(at 330.2 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 330.2 96.52 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "PASSIVE-DERIVED RAIL"
+			(at 330.2 101.6 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG011")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35ef45f1-c30c-5528-b03a-85e23fd5d2ee")
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 25.4 152.39999999999998 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "18513196-56fb-526b-9fd1-26f9b3a37390")
+		(property "Reference" "#FLG012"
+			(at 25.4 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 25.4 147.31999999999996 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "PASSIVE-DERIVED RAIL"
+			(at 25.4 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG012")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d5e52c0-35f7-5398-9495-79b80b657a0d")
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 152.39999999999998 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e6495afd-d6a0-5fc6-883a-ad2a9135c8ee")
+		(property "Reference" "#FLG013"
+			(at 101.6 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 147.31999999999996 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "PASSIVE-DERIVED RAIL"
+			(at 101.6 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG013")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5440cd2f-333b-5b66-8d72-1dc4762400e1")
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 177.8 152.39999999999998 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "0037720a-2e2a-5ee1-9193-c1b690bb16e5")
+		(property "Reference" "#FLG014"
+			(at 177.8 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 177.8 147.31999999999996 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "PASSIVE-DERIVED RAIL"
+			(at 177.8 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG014")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36e30df1-539d-53d1-aaf3-8bc0033ba475")
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 254.00000000000003 152.39999999999998 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a628c9e4-b9d4-5a62-9012-edf7b7d45c1e")
+		(property "Reference" "#FLG015"
+			(at 254.00000000000003 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 254.00000000000003 147.31999999999996 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254.00000000000003 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254.00000000000003 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "PASSIVE-DERIVED RAIL"
+			(at 254.00000000000003 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG015")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "112d12cb-2dbb-5cef-b5fa-747388bae5d4")
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 330.2 152.39999999999998 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c752fe97-384d-5d4f-b7b1-ddcf83ed4537")
+		(property "Reference" "#FLG016"
+			(at 330.2 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 330.2 147.31999999999996 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Approval" "PASSIVE-DERIVED RAIL"
+			(at 330.2 152.39999999999998 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "prism_integrated"
+				(path "/2b60ed84-1b89-5aff-ae63-7bc46c63f319/ee53fe34-d4f3-5baf-8a2e-782a50eeec15"
+					(reference "#FLG016")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91031d8a-12d6-5e0d-9dce-05aec28820e3")
+		)
+	)
+	(wire
+		(pts
+			(xy 25.4 50.8)
+			(xy 25.4 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17282988-d654-4b8d-8da2-abcf87751105")
+	)
+	(global_label "USB_VBUS_RAW"
+		(shape passive)
+		(at 25.4 53.34 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "9a8b61fb-37fe-4dfe-8cf8-2df5705e8188")
+		(property "Intersheetrefs" ""
+			(at 25.4 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 50.8)
+			(xy 101.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5665889a-a18a-4e8c-acaf-1edae4f71e40")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 101.6 53.34 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "7b9a427c-8c59-449e-a242-2fa5356f6a52")
+		(property "Intersheetrefs" ""
+			(at 101.6 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 50.8)
+			(xy 177.8 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c09112c7-85ed-443a-bc8f-c77db0c18395")
+	)
+	(global_label "CELL_POS"
+		(shape passive)
+		(at 177.8 53.34 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "5834a9ea-1bf4-488d-a624-fb1dbd82a4ed")
+		(property "Intersheetrefs" ""
+			(at 177.8 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.0 50.8)
+			(xy 254.0 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62dc3f7f-6b2a-43a4-a9fa-b8079352ea97")
+	)
+	(global_label "CELL_NEG"
+		(shape passive)
+		(at 254.0 53.34 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "47862d41-8401-4250-bddd-575a9467395c")
+		(property "Intersheetrefs" ""
+			(at 254.0 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 330.2 50.8)
+			(xy 330.2 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "449a9818-d0ef-40e4-863c-5fea6d32d1b2")
+	)
+	(global_label "SYS_BAT"
+		(shape passive)
+		(at 330.2 53.34 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "82cd15fc-4458-47db-9623-895db94ed35e")
+		(property "Intersheetrefs" ""
+			(at 330.2 53.34 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 25.4 101.6)
+			(xy 25.4 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "774ab3b0-048e-46fc-8c8a-54ee9abdbbf7")
+	)
+	(global_label "+1V5_DDR"
+		(shape passive)
+		(at 25.4 104.14 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "f79f7435-7ded-42ac-ad40-f758cd35c1cf")
+		(property "Intersheetrefs" ""
+			(at 25.4 104.14 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 101.6)
+			(xy 101.6 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1febe501-9411-4712-81ad-a0034763fba1")
+	)
+	(global_label "+1V0_CORE"
+		(shape passive)
+		(at 101.6 104.14 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "ad6d8f45-7d94-40ca-bdc2-ee2ae8177205")
+		(property "Intersheetrefs" ""
+			(at 101.6 104.14 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 101.6)
+			(xy 177.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf59338-0ccd-49fe-9112-382d97c99505")
+	)
+	(global_label "+1V8_SOC"
+		(shape passive)
+		(at 177.8 104.14 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "9b00c9a8-4906-49c6-98e4-4586184852f0")
+		(property "Intersheetrefs" ""
+			(at 177.8 104.14 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.0 101.6)
+			(xy 254.0 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f64fa6-6306-4802-8101-7f413749f5e1")
+	)
+	(global_label "+2V5_RF_PRE"
+		(shape passive)
+		(at 254.0 104.14 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "bd1bc259-ca59-4412-9161-2c17d8a2ad87")
+		(property "Intersheetrefs" ""
+			(at 254.0 104.14 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 330.2 101.6)
+			(xy 330.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a69d6b7-2e0f-47ec-a8cb-2dbafba36335")
+	)
+	(global_label "PS_DDR_VREF0"
+		(shape passive)
+		(at 330.2 104.14 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b33e71bd-965c-44b6-863a-e9b78a442839")
+		(property "Intersheetrefs" ""
+			(at 330.2 104.14 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 25.4 152.4)
+			(xy 25.4 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e411bd1-ea9a-43d9-b626-21ad36c4ac70")
+	)
+	(global_label "PS_DDR_VREF1"
+		(shape passive)
+		(at 25.4 154.94 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "f291633c-c7c4-4aca-9bd0-d25172d476d3")
+		(property "Intersheetrefs" ""
+			(at 25.4 154.94 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 152.4)
+			(xy 101.6 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d241e0c8-89a2-4bee-8f67-da5bb386706a")
+	)
+	(global_label "+1V8_PLL"
+		(shape passive)
+		(at 101.6 154.94 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "a77bfeee-2912-4dd1-83e7-f2377087fa02")
+		(property "Intersheetrefs" ""
+			(at 101.6 154.94 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 152.4)
+			(xy 177.8 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9ad18b-f14a-4a65-8544-33a9c06e619a")
+	)
+	(global_label "FT_PHY_3V3"
+		(shape passive)
+		(at 177.8 154.94 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "019bcd89-750c-4f69-88b8-82f29091313e")
+		(property "Intersheetrefs" ""
+			(at 177.8 154.94 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.0 152.4)
+			(xy 254.0 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ec99f4-eea8-4801-aca8-214c2062a5bd")
+	)
+	(global_label "FT_PLL_3V3"
+		(shape passive)
+		(at 254.0 154.94 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "c00c90c1-ff25-4deb-827a-22cb53dfb0c2")
+		(property "Intersheetrefs" ""
+			(at 254.0 154.94 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 330.2 152.4)
+			(xy 330.2 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a2e6aca-9ef8-4dfb-9706-c9d7093df58d")
+	)
+	(global_label "+3V3_RF_CLK"
+		(shape passive)
+		(at 330.2 154.94 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b5db41b1-5bac-460b-b5e6-1fd11838efb0")
+		(property "Intersheetrefs" ""
+			(at 330.2 154.94 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+	)
+)

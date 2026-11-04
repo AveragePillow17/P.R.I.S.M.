@@ -1,0 +1,2703 @@
+
+--- PDF page 1 ---
+TPS746-Q1 Automotive, 1A LDO With Power-Good in Small Wettable Flank Packages
+1 Features
+• AEC-Q100 qualified for automotive applications:
+– Temperature grade 1: –40°C to +125°C, TA
+• Device operating junction temperature range:
+– –40°C to +150°C
+• Package:
+– 2mm × 2mm wettable flank WSON
+– 3mm × 3mm wettable flank VSON
+• Input voltage range: 1.5V to 6.0V
+• Output voltage range:
+– Fixed option: 0.65V to 5.0V
+– Adjustable option: 0.55V to 5.5V
+• High PSRR: 38dB at 100kHz
+• Output accuracy: ±0.85% typical, ±1.5% maximum
+• Power-good output options:
+– Open-drain or push-pull
+• Ultra-low dropout:
+– 265mV (max) at 1A (3.3VOUT)
+• Stable with a 1µF or larger capacitor
+• Low IQ: 25μA (typical)
+• Active output discharge
+• Functional Safety-Capable
+– Documentation available to aid functional safety 
+system design
+• Low thermal resistance:
+– DRV (6-pin WSON), RθJA = 80.3°C/W
+– DRB (8-pin VSON), RθJA = 55.5°C/W
+2 Applications
+• Automotive head units
+• Front and rear cameras
+• Automotive cluster displays
+• Telematics control units
+• Medium, short range radar
+3 Description
+The TPS746-Q1 is a 1A, ultra-low-dropout regulator 
+(LDO) with power-good functionality. This device is 
+available in a small 6-pin, 2mm × 2mm WSON 
+package and a small 8-pin, 3mm × 3mm VSON 
+package with wettable flanks to facilitate optical 
+inspection. The TPS746-Q1 consumes low quiescent 
+current and provides fast line and load transient 
+performance.
+The TPS746-Q1 is a flexible device for post-regulation 
+by supporting an input voltage range from 1.5V to 
+6.0V and an externally adjustable output range of 
+0.55V to 5.5V. The device also features fixed output 
+voltages for powering common voltage rails.
+The TPS746-Q1 has a power-good (PG) output that 
+monitors the voltage at the feedback pin to indicate 
+the status of the output voltage. The EN input and 
+PG output can be used for sequencing multiple power 
+supplies in the system.
+The TPS746-Q1 is stable with small ceramic output 
+capacitors, allowing for a small overall solution size. A 
+precision band-gap and error amplifier provides high 
+accuracy of ±0.85% (max) at 25°C and ±1.5% (max) 
+over temperature. This device includes integrated 
+thermal shutdown, current limit, and undervoltage 
+lockout (UVLO) features. The TPS746-Q1 has an 
+internal foldback current limit that helps reduce the 
+thermal dissipation during short-circuit events.
+Package Information
+PART NUMBER PACKAGE(1) PACKAGE SIZE(2)
+TPS746-Q1
+DRV (Wettable flank 
+WSON, 6) 2mm × 2mm
+DRB (Wettable flank 
+VSON, 8) 3mm × 3mm
+(1) For more information, see the Mechanical, Packaging, and 
+Orderable Information.
+(2) The package size (length × width) is a nominal value and 
+includes pins, where applicable.
+TPS746-Q1
+EN
+IN OUT
+VIN VOUT
+CIN COUT
+RPG*
+PG
+*Pull-up resistor not required 
+for push-pull option
+GND
+Typical Application: Fixed Voltage Version
+TPS746-Q1
+EN
+IN OUT
+VIN VOUT
+CIN COUT
+RPG*
+PG
+*Pull-up resistor not required 
+for push-pull option
+FB
+GND
+R1
+R2
+Cff
+Typical Application: Adjustable Voltage Version
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, 
+intellectual property matters and other important disclaimers. PRODUCTION DATA.
+
+--- PDF page 2 ---
+Table of Contents
+1 Features............................................................................1
+2 Applications.....................................................................1
+3 Description.......................................................................1
+4 Pin Configuration and Functions...................................3
+5 Specifications.................................................................. 4
+5.1 Absolute Maximum Ratings........................................ 4
+5.2 ESD Ratings............................................................... 4
+5.3 Recommended Operating Conditions.........................4
+5.4 Thermal Information....................................................5
+5.5 Electrical Characteristics.............................................5
+5.6 Timing Requirements..................................................6
+5.7 Typical Characteristics................................................7
+6 Detailed Description......................................................15
+6.1 Overview...................................................................15
+6.2 Functional Block Diagrams....................................... 15
+6.3 Feature Description...................................................17
+6.4 Device Functional Modes..........................................19
+7 Application and Implementation..................................20
+7.1 Application Information............................................. 20
+7.2 Typical Application.................................................... 27
+7.3 Power Supply Recommendations.............................28
+7.4 Layout....................................................................... 28
+8 Device and Documentation Support............................30
+8.1 Device Support......................................................... 30
+8.2 Documentation Support............................................ 30
+8.3 Receiving Notification of Documentation Updates....30
+8.4 Support Resources................................................... 30
+8.5 Trademarks...............................................................30
+8.6 Electrostatic Discharge Caution................................30
+8.7 Glossary....................................................................31
+9 Revision History............................................................ 31
+10 Mechanical, Packaging, and Orderable 
+Information.................................................................... 31
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+2 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 3 ---
+4 Pin Configuration and Functions
+1OUT 6  IN
+2FB 5  PG
+3GND 4  EN
+Not to scale
+Thermal
+Pad
+Figure 4-1. DRV Package, 6-Pin Adjustable WSON 
+(Top View) 
+1OUT 6  IN
+2NC 5  PG
+3GND 4  EN
+Not to scale
+Thermal
+Pad
+Figure 4-2. DRV Package, 6-Pin Fixed WSON
+(Top View) 
+1OUT 8  IN
+2NC 7  NC
+3FB 6  PG
+4GND 5  EN
+Not to scale
+Thermal
+Pad
+Figure 4-3. DRB Package, 8-Pin Adjustable VSON 
+(Top View) 
+1OUT 8  IN
+2NC 7  NC
+3NC 6  PG
+4GND 5  EN
+Not to scale
+Thermal
+Pad
+Figure 4-4. DRB Package, 8-Pin Fixed VSON
+(Top View) 
+Table 4-1. Pin Functions
+PIN
+I/O DESCRIPTION
+NAME DRV
+(Fixed)
+DRV
+(Adjust)
+DRB
+(Fixed)
+DRB
+(Adjust)
+EN 4 4 5 5 Input Enable pin. Drive EN greater than VEN(HI) to turn on the regulator. Drive EN less 
+than VEN(LO) to put the low-dropout regulator (LDO) into shutdown mode.
+FB — 2 — 3 — This pin is used as an input to the control loop error amplifier and is used to set 
+the output voltage of the LDO.
+GND 3 3 4 4 — Ground pin.
+IN 6 6 8 8 Input
+Input pin. For best transient response and to minimize input impedance, use 
+the recommended value or larger ceramic capacitor from IN to ground as listed 
+in the Recommended Operating Conditions table and the Input and Output 
+Capacitor Selection section. Place the input capacitor as close to the output of 
+the device as possible.
+NC 2 — 2, 3, 7 2, 7 — No internal connection. Ground this pin for better thermal performance.
+OUT 1 1 1 1 Output
+Regulated output voltage pin. A capacitor is required from OUT to ground for 
+stability. For best transient response, use the nominal recommended value or 
+larger ceramic capacitor from OUT to ground; see the Recommended Operating 
+Conditions table and the Input and Output Capacitor Selection section. Place 
+the output capacitor as close to the output of the device as possible.
+PG 5 5 6 6 Output
+Power-good output. Available in open-drain and push-pull topologies. A pullup 
+resistor is required for the open-drain version. For the open-drain version, if the 
+power-good functionality is not being used, ground this pin or leave floating. For 
+the push-pull version, if the power-good functionality is not being used, leave 
+this pin floating.
+Thermal Pad — The thermal pad is electrically connected to the GND node. Connect to the GND 
+plane for improved thermal performance.
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 3
+Product Folder Links: TPS746-Q1
+
+--- PDF page 4 ---
+5 Specifications
+5.1 Absolute Maximum Ratings
+over operating free-air temperature range (unless otherwise noted)(1)
+MIN MAX UNIT
+Voltage
+Supply, VIN –0.3 6.5
+V
+Enable, VEN –0.3 6.5
+Feedback, VFB –0.3 2.0
+Power-good, VPG –0.3 6.5
+Output, VOUT –0.3 VIN + 0.3(2)
+Current
+Output, IOUT Internally limited
+Power-good, IPG ±10 mA
+Temperature
+Operating junction, TJ –40 150
+°C
+Storage, Tstg –65 150
+(1) Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. These are stress 
+ratings only, which do not imply functional operation of the device at these or any other conditions beyond those indicated under 
+Recommended Operating Conditions. Exposure to absolute-maximum-rated conditions for extended periods may affect device 
+reliability.
+(2) The absolute maximum rating is VIN + 0.3 V or 6.0 V, whichever is smaller.
+5.2 ESD Ratings
+VALUE UNIT
+V(ESD) Electrostatic discharge
+Human-body model (HBM), per AEC Q100-002(1) ±2000
+VCharged-device model (CDM), per AEC Q100-011, corner pins ±750
+Charged-device model (CDM), per AEC Q100-011, other pins ±500
+(1) AEC Q100-002 indicates that HBM stressing shall be in accordance with the ANSI/ESDA/JEDEC JS-001 specification.
+5.3 Recommended Operating Conditions
+over operating free-air temperature range (unless otherwise noted)
+MIN NOM MAX UNIT
+VIN Input voltage 1.5 6.0 V
+VOUT Output voltage
+Adjustable version 0.55 5.5
+V
+Fixed version 0.65 5.0
+IOUT Output current 0 1 A
+CIN Input capacitor 1 µF
+COUT Output capacitor(1) 1 220 µF
+CFF Feed-forward capacitor 10 nF
+VEN Enable voltage 0 6.0 V
+fEN Enable toggle frequency 10 kHz
+VPG PG voltage 0 6.0 V
+TJ Junction temperature –40 150 °C
+(1) Minimum derated capacitance of 0.47 µF is required for stability.
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+4 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 5 ---
+5.4 Thermal Information
+THERMAL METRIC(1)
+TPS746-Q1
+UNITDRV (WSON) DRB (VSON)
+6 PINS 8 PINS
+RθJA Junction-to-ambient thermal resistance 80.3 55.5 °C/W
+RθJC(top) Junction-to-case (top) thermal resistance 98.7 70.7 °C/W
+RθJB Junction-to-board thermal resistance 44.8 28.0 °C/W
+ψJT Junction-to-top characterization parameter 6.1 4.3 °C/W
+ψJB Junction-to-board characterization parameter 45.0 28.0 °C/W
+RθJC(bot) Junction-to-case (bottom) thermal resistance 20.8 10.2 °C/W
+(1) For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application 
+report.
+5.5 Electrical Characteristics
+at operating temperature range (TJ = –40°C to +150°C), VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, 
+VEN = VIN, and CIN = COUT = 1 µF (unless otherwise noted); all typical values at TJ = 25°C
+PARAMETER TEST CONDITIONS MIN TYP MAX UNIT
+VFB Feedback voltage 0.55 V
+Output accuracy(1)
+TJ = 25°C –0.85% 0.85%
+-40°C ≤ TJ ≤ 85°C –1.00% 1.00%
+-40°C ≤ TJ ≤ 150°C –1.50% 1.50%
+Line regulation VOUT(NOM) + 0.5 V(2) ≤ VI N ≤ 6.0 V 2 7.5 mV
+Load regulation 0.1 mA ≤ IOUT ≤ 1 A, VIN ≥ 2.0 V 0.030 V/A
+IGND Ground current IOUT = 0 mA
+TJ = 25°C 25 32
+µA
+-40°C ≤ TJ ≤ 150°C 25 36
+ISHDN Shutdown current VEN ≤ 0.3 V,
+1.5 V ≤ VIN ≤ 6.0 V
+-40°C ≤ TJ ≤ 125°C 0.1 1
+µA
+-40°C ≤ TJ ≤ 150°C 0.1 1.55
+IFB Feedback pin current Adjustable only 0.01 0.1 µA
+ICL Output current limit
+VOUT(NOM) < 1 V,
+VOUT = VOUT(NOM) - 0.2 V, VIN = 2.0 V
+1.22 1.5 1.83 A
+VOUT(NOM) ≥ 1 V,
+VOUT = VOUT(NOM) × 0.85, VIN = VOUT(NOM) + 1.0 V
+ISC Short-circuit current limit VOUT = 0 V
+VOUT(NOM) < 1 V,
+VIN = 2.0 V
+500 680 850 mA
+VOUT(NOM) ≥ 1 V,
+VIN = VOUT(NOM) + 1.0 V
+VDO Dropout voltage IOUT = 1 A,
+VOUT = 0.95 x VOUT(NOM)
+0.65 V ≤ VOUT < 0.8 V(3) 895 1090
+mV
+0.8 V ≤ VOUT < 0.9 V 765 960
+0.9 V ≤ VOUT < 1.0 V 700 890
+1.0 V ≤ VOUT < 1.2 V 600 790
+1.2 V ≤ VOUT < 1.5 V 465 625
+1.5 V ≤ VOUT < 1.8 V 335 480
+1.8 V ≤ VOUT < 2.5 V 265 400
+2.5 V ≤ VOUT < 3.3 V 195 310
+3.3 V ≤ VOUT ≤ 5.5 V 160 265
+PSRR Power-supply rejection ratio
+VOUT = 1.8 V,
+VIN = 2.8 V,
+IOUT = 1 A,
+COUT = 2.2 µF
+f = 1 kHz 53
+dBf = 100 kHz 38
+f = 1 MHz 30
+VN Output noise voltage BW = 10 Hz to 100 kHz, VOUT = 0.9 V, VIN = 1.9 V 53 µVRMS
+VUVLO Undervoltage lockout
+VIN rising 1.21 1.33 1.47
+V
+VIN falling 1.17 1.29 1.42
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 5
+Product Folder Links: TPS746-Q1
+
+--- PDF page 6 ---
+5.5 Electrical Characteristics (continued)
+at operating temperature range (TJ = –40°C to +150°C), VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, 
+VEN = VIN, and CIN = COUT = 1 µF (unless otherwise noted); all typical values at TJ = 25°C
+PARAMETER TEST CONDITIONS MIN TYP MAX UNIT
+VUVLO,HYST
+Undervoltage lockout 
+hysteresis VIN hysteresis 40 mV
+tSTR Startup time From EN low-to-high transition to VOUT = VOUT(NOM) x 
+95% 200 500 650 µs
+VHI
+EN pin high voltage 
+(enabled) 1.0 V
+VLO
+EN pin low voltage 
+(disabled) 0.3 V
+VLO
+EN pin low voltage 
+(disabled) TPS74601PQWDRBRQ1 only 0.4 V
+IEN Enable pin current VIN = VEN = 6.0 V 10 nA
+RPULLDOWN Pulldown resistance VIN = 6.0 V 95 Ω
+PGHTH PG high threshold VOUT increasing 89 92 96 %VOUT
+PGLTH PG low threshold VOUT decreasing 86 90 93 %VOUT
+PGHYST PG hysteresis 2 %VOUT
+VOL(PG)
+PG pin low-level output 
+voltage
+VIN ≥ 1.5 V, ISINK = 1 mA
+300 mV
+VIN ≥ 2.75 V, ISINK = 2 mA
+VOH(PG)
+PG pin high-level output
+voltage(4)
+ 
+VOUT ≥ 1.0 V, ISOURCE = 0.04 mA
+0.8 × VOUT V
+VOUT ≥ 1.4 V, ISOURCE = 0.2 mA
+VOUT ≥ 2.5 V, ISOURCE = 0.5 mA
+VOUT ≥ 4.5 V, ISOURCE = 1.0 mA
+Ilkg(PG) PG pin leakage current(5) VOUT > PGHTH, VPG = 6.0 V 7 50 nA
+TSD Thermal shutdown
+Shutdown, temperature increasing 170
+°C
+Reset, temperature decreasing 155
+(1) When the device is connected to external feedback resistors at the FB pin, external resistor tolerances are not included.
+(2) VIN = 1.5V for VOUT < 1.0 V
+(3) Dropout is not tested for nominal output voltages below 0.65 V since the input voltage may be below UVLO.
+(4) Push-pull version only. The push-pull option is supported only for VOUT ≥ 1.0 V.
+(5) Open-drain version only.
+5.6 Timing Requirements
+PARAMETER MIN NOM MAX UNIT
+tPGDH
+PG delay time rising, time from 92% VOUT to 20% 
+of PG(1)
+135 165 178 µs
+'B' version(2) 4.5 5 5.5 ms
+tPGDL PG delay time falling, time from 90% VOUT to 80% of PG(1) 1.5 7 10 µs
+(1) Output overdrive = 10%.
+(2) See the Device Nomenclature table for more information on available PG timings. 
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+6 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 7 ---
+5.7 Typical Characteristics
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Input Voltage (V)
+Output Voltage Accuracy (%)
+3.8 4 4.2 4.4 4.6 4.8 5 5.2 5.4 5.6 5.8 6
+-0.6
+-0.45
+-0.3
+-0.15
+0
+0.15
+0.3
+0.45
+0.6
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VOUT = 3.3 V, IOUT = 1 mA
+Figure 5-1. 3.3-V Line Regulation vs VIN 
+Input Voltage (V)
+Output Voltage Accuracy (%)
+1.5 2 2.5 3 3.5 4 4.5 5 5.5 6
+-0.6
+-0.45
+-0.3
+-0.15
+0
+0.15
+0.3
+0.45
+0.6
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VOUT = 0.55 V, IOUT = 1 mA
+Figure 5-2. 0.55-V Line Regulation vs VIN 
+Input Voltage (V)
+Output Voltage Accuracy (%)
+5.5 5.6 5.7 5.8 5.9 6
+-0.3
+-0.2
+-0.1
+0
+0.1
+0.2
+0.3
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VOUT = 5.5 V, IOUT = 1 mA
+Figure 5-3. 5.5-V Line Regulation vs VIN 
+Output Current (A)
+Dropout Voltage (mV)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+0
+40
+80
+120
+160
+200
+240
+280
+320
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+ 
+Figure 5-4. 3.3-V Dropout Voltage vs IOUT 
+Output Current (A)
+Dropout Voltage (mV)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+640
+720
+800
+880
+960
+1,040
+1,120
+1,200
+1,280
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+ 
+Figure 5-5. 0.55-V Dropout Voltage vs IOUT 
+Output Current (A)
+Dropout Voltage (mV)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+0
+40
+80
+120
+160
+200
+240
+280
+320
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+ 
+Figure 5-6. 5.5-V Dropout Voltage vs IOUT 
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 7
+Product Folder Links: TPS746-Q1
+
+--- PDF page 8 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Output Voltage (V)
+Dropout Voltage (mV)
+0.5 1 1.5 2 2.5 3 3.5 4 4.5 5
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1,000
+1,100
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+IOUT = 1 A
+Figure 5-7. VDO vs VOUT 
+Output Current (A)
+Ground Pin Current (PA)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+0
+150
+300
+450
+600
+750
+900
+1,050
+1,200
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+ 
+Figure 5-8. IGND vs IOUT 
+Input Voltage (V)
+Shutdown Current (nA)
+0 0.6 1.2 1.8 2.4 3 3.6 4.2 4.8 5.4 6
+-300
+0
+300
+600
+900
+1,200
+1,500
+1,800
+2,100
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VEN = 0 V
+Figure 5-9. ISHDN vs VIN 
+Input Voltage (V)
+Ground Pin Current (PA)
+0 0.6 1.2 1.8 2.4 3 3.6 4.2 4.8 5.4 6
+-80
+0
+80
+160
+240
+320
+400
+480
+560
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VOUT = 3.3 V, IOUT = 0 mA
+Figure 5-10. IGND vs VIN 
+Output Current (A)
+Change in VOUT (%)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+-1.6
+-1.2
+-0.8
+-0.4
+0
+0.4
+0.8
+1.2
+1.6
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VIN = 3.8 V, VOUT = 3.3 V
+Figure 5-11. 3.3-V Load Regulation vs IOUT 
+Output Current (A)
+Change in VOUT (%)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+-0.8
+-0.6
+-0.4
+-0.2
+0
+0.2
+0.4
+0.6
+0.8
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VIN = 2 V, VOUT = 0.55 V
+Figure 5-12. 0.55-V Load Regulation vs IOUT 
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+8 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 9 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Output Current (A)
+Change in VOUT (%)
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+-1.2
+-0.9
+-0.6
+-0.3
+0
+0.3
+0.6
+0.9
+1.2
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VIN = 6 V, VOUT = 5 V
+Figure 5-13. 5-V Load Regulation vs IOUT 
+Pulldown Current (mA)
+Output Voltage (mV)
+0 0.5 1 1.5 2 2.5 3 3.5 4 4.5 5
+0
+80
+160
+240
+320
+400
+480
+560
+640
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+ 
+Figure 5-14. VOUT vs IOUT Pulldown Resistor
+Temperature (qC)
+PG Pin Thresholds (%)
+-50 -30 -10 10 30 50 70 90 110 130 150
+89
+89.25
+89.5
+89.75
+90
+90.25
+90.5
+90.75
+91
+91.25
+91.5
+91.75
+92
+92.25
+92.5
+PGLTH PGHTH
+ 
+Figure 5-15. PGLTH and PGHTH vs Temperature
+Temperature (qC)
+PG Leakage Current (nA)
+-50 -25 0 25 50 75 100 125 150
+-10
+-5
+0
+5
+10
+15
+20
+25
+30
+35
+40
+PG = 3.3 V PG = 5.5 V
+ 
+Figure 5-16. IIkg(PG) vs Temperature and PG Pin Voltage
+PG Pin Sink Current (mA)
+PG Pin Voltage Low (mV)
+0.2 0.4 0.6 0.8 1 1.2 1.4 1.6 1.8 2
+0
+30
+60
+90
+120
+150
+180
+210
+240
+270
+300
+TJ
+±qC
+±qC
+±qC
+0qC
+25qC
+85qC
+125qC
+150qC
+VIN = 3.8 V, VOUT = 3.3 V
+Figure 5-17. VOL(PG) vs PG Pin Sink Current
+Temperature (qC)
+PG Delay Time Rising (Ps)
+-50 -25 0 25 50 75 100 125 150
+150
+152
+154
+156
+158
+160
+162
+164
+166
+tPGDH
+ 
+Figure 5-18. tPGDH vs Temperature
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 9
+Product Folder Links: TPS746-Q1
+
+--- PDF page 10 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Temperature (qC)
+PG Delay Time Rising (ms)
+-50 -25 0 25 50 75 100 125 150
+4.8
+4.82
+4.84
+4.86
+4.88
+4.9
+4.92
+4.94
+4.96
+tPGDH
+ 
+Figure 5-19. tPGDH vs Temperature (For TPS746B Only)
+Temperature (qC)
+PG Delay Time Falling (Ps)
+-50 -25 0 25 50 75 100 125 150
+2.5
+2.9
+3.3
+3.7
+4.1
+4.5
+4.9
+5.3
+5.7
+6.1
+6.5
+tPGDL
+ 
+Figure 5-20. tPGDL vs Temperature
+Temperature (qC)
+Enable Threshold (mV)
+-50 -25 0 25 50 75 100 125 150
+440
+480
+520
+560
+600
+640
+680
+720
+760
+800
+840
+VEN(LO) VEN(HI)
+ 
+Figure 5-21. VEN(HI) and VEN(LO) vs Temperature
+Input Voltage (V)
+Enable Pin Current (PA)
+0 0.5 1 1.5 2 2.5 3 3.5 4 4.5 5 5.5
+-50
+0
+50
+100
+150
+200
+250
+300
+TJ
+±qC
+±qC
+±qC
+0qC
+125qC
+85qC
+125qC
+150qC
+VEN = 5.5 V
+Figure 5-22. IEN vs VIN 
+Output Current (A)
+Output Voltage (V)
+0 0.2 0.4 0.6 0.8 1 1.2 1.4 1.6 1.8 2
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+5
+TJ
+-50qC
+-40qC
+-20qC
+0qC
+25qC
+85qC
+125qC
+ 
+Figure 5-23. 3.3-V Foldback Current Limit vs IOUT 
+Time (ms)
+Input Voltage (V)
+AC-coupled Output Voltage (mV)
+0 0.5 1 1.5 2
+0 -45
+1 -40
+2 -35
+3 -30
+4 -25
+5 -20
+6 -15
+7 -10
+8 -5
+9 0
+10 5
+11 10
+12 15
+13 20
+14 25
+Vin
+Vout
+VOUT = 0.55 V, IOUT = 1 mA, VIN slew rate = 1 V/µs
+ 
+Figure 5-24. 0.55-V Line Transient
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+10 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 11 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Time (ms)
+Input Voltage (V)
+AC-coupled Output Voltage (mV)
+0 0.2 0.4 0.6 0.8 1 1.2 1.4 1.6 1.8 2
+3 -160
+3.5 -140
+4 -120
+4.5 -100
+5 -80
+5.5 -60
+6 -40
+6.5 -20
+7 0
+7.5 20
+8 40
+8.5 60
+9 80
+9.5 100
+10 120
+Vin
+Vout
+VOUT = 3.3 V, IOUT = 1 mA, VIN slew rate = 1 V/µs
+Figure 5-25. 3.3-V Line Transient
+Time (us)
+Output Current (A)
+AC-coupled Output Voltage (mV)
+0 50 100 150 200 250 300 350 400 450 500
+-0.5 -300
+0 -250
+0.5 -200
+1 -150
+1.5 -100
+2 -50
+2.5 0
+3 50
+3.5 100
+4 150
+4.5 200
+Iout
+Vout
+VOUT = 0.55 V, VIN = 2 V, IOUT slew rate = 1 A/µs
+Figure 5-26. 1-mA to 1-A Load Transient (0.55 V)
+Time (us)
+Output Current (A)
+AC-coupled Output Voltage (mV)
+0 50 100 150 200 250 300 350 400 450 500
+-0.5 -560
+0 -480
+0.5 -400
+1 -320
+1.5 -240
+2 -160
+2.5 -80
+3 0
+3.5 80
+4 160
+4.5 240
+Iout
+Vout
+VOUT = 5 V, VIN = 5.5 V, IOUT slew rate = 1 A/µs
+Figure 5-27. 1-mA to 1-A Load Transient (5 V)
+Time (us)
+Output Current (A)
+AC-coupled Output Voltage (mV)
+0 60 120 180 240 300 360 420 480 540 600
+-0.5 -560
+0 -480
+0.5 -400
+1 -320
+1.5 -240
+2 -160
+2.5 -80
+3 0
+3.5 80
+4 160
+4.5 240
+Iout
+Vout
+VOUT = 3.3 V, VIN = 3.8 V, IOUT slew rate = 1 A/µs
+Figure 5-28. 1-mA to 1-A Load Transient (3.3 V)
+Time (us)
+Voltage (V)
+0 200 400 600 800 1,000
+-1
+-0.5
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+5
+Vout
+Vin
+VIN = 3.8 V, VOUT = 3.3 V, IOUT = 1 mA
+Figure 5-29. VIN Power-Up
+Time (us)
+Voltage (V)
+0 200 400 600 800 1,000
+-1
+0
+1
+2
+3
+4
+5
+Vout
+Venable
+Vin
+VIN = 3.8 V, VOUT = 3.3 V, IOUT = 1 mA
+Figure 5-30. Startup With EN
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 11
+Product Folder Links: TPS746-Q1
+
+--- PDF page 12 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+D001
+VIN = 3.5 V
+VIN = 3.6 V
+VIN = 3.7 V
+VIN = 3.8 V
+VOUT = 3.3 V, IOUT = 500 mA, COUT = 2.2 µF
+Figure 5-31. PSRR vs Frequency and VIN 
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+VIN = 3.9 V
+VIN = 4.0 V
+VIN = 4.1 V
+VIN = 4.2 V
+VIN = 4.3 V
+VOUT = 3.3 V, IOUT = 500 mA, COUT = 2.2 µF
+Figure 5-32. PSRR vs Frequency and VIN 
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+VIN = 3.5 V
+VIN = 3.6 V
+VIN = 3.7 V
+VIN = 3.8 V
+VOUT = 3.3 V, IOUT = 250 mA, COUT = 2.2 µF
+Figure 5-33. PSRR vs Frequency and VIN 
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+VIN = 3.9 V
+VIN = 4.0 V
+VIN = 4.1 V
+VIN = 4.2 V
+VIN = 4.3 V
+VOUT = 3.3 V, IOUT = 250 mA, COUT = 2.2 µF
+Figure 5-34. PSRR vs Frequency and VIN 
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+VIN = 1.9 V, VOUT = 0.9 V
+VIN = 2.8 V, VOUT = 1.8 V
+VIN = 4.3 V, VOUT = 3.3 V
+IOUT = 500 mA, COUT = 2.2 µF
+Figure 5-35. PSRR vs Frequency
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+VIN = 2.3 V, VOUT = 1.8 V
+VIN = 2.8 V, VOUT = 1.8 V
+VIN = 3.8 V, VOUT = 3.3 V
+VIN = 4.3 V, VOUT = 3.3 V
+IOUT = 1 A, COUT = 2.2 µF
+Figure 5-36. PSRR vs Frequency
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+12 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 13 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+COUT = 1 PF
+COUT = 2.2 PF
+COUT = 4.7 PF
+COUT = 47 PF
+VIN = 3.8 V, VOUT = 3.3 V, IOUT = 500 mA
+Figure 5-37. PSRR vs Frequency and COUT 
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+CFF = 0 nF
+CFF = 1 nF
+CFF = 10 nF
+CFF = 100 nF
+VIN = 3.8 V, VOUT = 3.3 V, IOUT = 500 mA
+Figure 5-38. PSRR vs Frequency and CFF 
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+-10
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+ILOAD = 10 mA
+ILOAD = 100 mA
+ILOAD = 250 mA
+ILOAD = 500 mA
+ILOAD = 1 A
+VIN = 3.8 V, VOUT = 3.3 V, COUT = 2.2 µF
+ 
+Figure 5-39. PSRR vs Frequency and ILOAD 
+Frequency (Hz)
+Noise (PV/Hz)
+0.005
+0.01
+0.02
+0.05
+0.1
+0.2
+0.5
+1
+2
+5
+10
+20 20
+10 100 1k 10k 100k 1M 10M
+IOUT= 100mA, 170PVRMS
+IOUT= 500mA, 169PVRMS
+IOUT= 1A, 160PVRMS
+VIN = 3.8 V, VOUT = 3.3 V, COUT = 4.7 µF, VRMS BW = 10 Hz to 
+100 kHz
+Figure 5-40. Output Spectral Noise Density vs Frequency and 
+IOUT 
+Frequency (Hz)
+Noise (PV/Hz)
+0.005
+0.01
+0.02
+0.05
+0.1
+0.2
+0.5
+1
+2
+5
+10
+20 20
+10 100 1k 10k 100k 1M 10M
+IOUT= 10mA, 159PVRMS
+IOUT= 100mA, 160PVRMS
+IOUT= 500mA, 160PVRMS
+VIN = 3.8 V, VOUT = 3.3 V, COUT = 2.2 µF, VRMS BW = 10 Hz to 
+100 kHz
+Figure 5-41. Output Spectral Noise Density vs Frequency and 
+IOUT 
+Frequency (Hz)
+Noise (PV/Hz)
+0.005
+0.01
+0.02
+0.05
+0.1
+0.2
+0.5
+1
+2
+5
+10
+20 20
+10 100 1k 10k 100k 1M 10M
+CFF = 0 nF, 160 PVRMS
+CFF = 1 nF, 108 PVRMS
+CFF = 10 nF, 74 PVRMS
+CFF = 100 nF, 44 PVRMS
+VIN = 3.8 V, VOUT = 3.3 V, IOUT = 500 mA, COUT = 2.2 µF, VRMS 
+BW = 10 Hz to 100 kHz
+Figure 5-42. Output Spectral Noise Density vs Frequency and 
+CFF 
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 13
+Product Folder Links: TPS746-Q1
+
+--- PDF page 14 ---
+5.7 Typical Characteristics (continued)
+at operating temperature range TJ = 25°C, VIN = VOUT(NOM) + 0.5 V or 1.5 V (whichever is greater), IOUT = 1 mA, VEN = VIN, 
+and CIN = COUT = 1 μF (unless otherwise noted)
+Frequency (Hz)
+Noise (PV/Hz)
+0.005
+0.01
+0.02
+0.05
+0.1
+0.2
+0.5
+1
+2
+5
+10
+20 20
+10 100 1k 10k 100k 1M 10M
+COUT = 2.2PF, 160 PVRMS
+COUT = 4.7PF, 170 PVRMS
+COUT = 47PF, 138 PVRMS
+VIN = 3.8 V, VOUT = 3.3 V, IOUT = 100 mA, CFF = 0 µF, VRMS 
+BW = 10 Hz to 100 kHz
+Figure 5-43. Output Spectral Noise Density vs Frequency and 
+COUT 
+Frequency (Hz)
+Noise (PV/Hz)
+0.005
+0.01
+0.02
+0.05
+0.1
+0.2
+0.5
+1
+2
+5
+10
+20 20
+10 100 1k 10k 100k 1M 10M
+VIN=1.9V, VOUT=0.9V, 53PVRMS
+VIN=2.8V, VOUT=1.8V, 96PVRMS
+VIN=3.8V, VOUT=3.3V, 160PVRMS
+IOUT = 500 mA, COUT = 2.2 µF, VRMS BW = 10 Hz to 100 kHz
+ 
+Figure 5-44. Output Spectral Noise Density vs Frequency
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+14 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 15 ---
+6 Detailed Description
+6.1 Overview
+The TPS746-Q1 is a low-dropout regulator (LDO) that consumes low quiescent current and delivers excellent 
+line and load transient performance. These characteristics, combined with low noise and good PSRR with low 
+dropout voltage, make this device ideal for portable consumer applications.
+This regulator offers foldback current limit, shutdown, and thermal protection. The operating junction temperature 
+for this device is –40°C to +150°C.
+6.2 Functional Block Diagrams
++±
+Band Gap
+Thermal
+Shutdown
+UVLO
+Logic
+Current
+Limit
+95 
+IN
+EN GND
+OUT
+FB
+±
++
+PG
+0.90 x VREF
+Figure 6-1. Adjustable Version With Open-Drain Power-Good
++±
+Band Gap
+Thermal
+Shutdown
+UVLO
+Logic
+Current
+Limit
+95 
+IN
+EN GND
+OUT
+FB
+±
++
+PG
+0.90 x VREF
+Figure 6-2. Adjustable Version With Push-Pull Power-Good
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 15
+Product Folder Links: TPS746-Q1
+
+--- PDF page 16 ---
++±
+Band Gap
+Thermal
+Shutdown
+UVLO
+Logic
+Current
+Limit
+95 
+IN
+EN GND
+OUT
+±
++
+PG
+0.90 x VREF
+Figure 6-3. Fixed Voltage Version With Open-Drain Power-Good
++±
+Band Gap
+Thermal
+Shutdown
+UVLO
+Logic
+Current
+Limit
+95 
+IN
+EN GND
+OUT
+±
++
+PG
+0.90 x VREF
+Figure 6-4. Fixed Voltage Version With Push-Pull Power-Good
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+16 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 17 ---
+6.3 Feature Description
+6.3.1 Undervoltage Lockout (UVLO)
+The TPS746-Q1 uses an undervoltage lockout (UVLO) circuit that disables the output until the input voltage 
+is greater than the rising UVLO voltage (V UVLO). This circuit ensures that the device does not exhibit any 
+unpredictable behavior when the supply voltage is lower than the operational range of the internal circuitry. 
+When VIN is less than VUVLO, the output is connected to ground with a pulldown resistor (RPULLDOWN).
+6.3.2 Shutdown
+The enable pin (EN) is active high. Enable the device by forcing the EN pin to exceed V EN(HI). Turn off the device 
+by forcing the EN pin to drop below VEN(LO). If shutdown capability is not required, connect EN to IN.
+The TPS746-Q1 has an internal pulldown MOSFET that connects an R PULLDOWN resistor to ground when the 
+device is disabled. The discharge time after disabling depends on the output capacitance (C OUT) and the load 
+resistance (RL) in parallel with the pulldown resistor (RPULLDOWN). Equation 1 calculates the time constant:
+τ = ( RPULLDOWN × RL) / (RPULLDOWN + RL) (1)
+6.3.3 Foldback Current Limit
+The device has an internal current limit circuit that protects the regulator during transient high-load current faults 
+or shorting events. The current limit is a hybrid brick-wall-foldback scheme. The current limit transitions from a 
+brick-wall scheme to a foldback scheme at the foldback voltage (V FOLDBACK). In a high-load current fault with 
+the output voltage above V FOLDBACK, the brick-wall scheme limits the output current to the current limit (I CL). 
+When the voltage drops below V FOLDBACK, a foldback current limit activates that scales back the current as the 
+output voltage approaches GND. When the output is shorted, the device supplies a typical current called the 
+short-circuit current limit (ISC). ICL and ISC are listed in the Electrical Characteristics table.
+For this device, VFOLDBACK = 0.4 × VOUT(NOM).
+The output voltage is not regulated when the device is in current limit. When a current limit event occurs, the 
+device begins to heat up because of the increase in power dissipation. When the device is in brick-wall current 
+limit, the pass transistor dissipates power [(V IN – VOUT) × ICL]. When the device output is shorted and the output 
+is below V FOLDBACK, the pass transistor dissipates power [(V IN – V OUT) × I SC]. If thermal shutdown is triggered, 
+the device turns off. After the device cools down, the internal thermal shutdown circuit turns the device back on. 
+If the output current fault condition continues, the device cycles between current limit and thermal shutdown. For 
+more information on current limits, see the Know Your Limits application note.
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 17
+Product Folder Links: TPS746-Q1
+
+--- PDF page 18 ---
+Figure 6-5 shows a diagram of the foldback current limit.
+VOUT(NOM)
+0 V
+0 mA
+VOUT
+VFOLDBACK
+ICLISC IRATED
+IOUT
+Brickwall
+Foldback
+Figure 6-5. Foldback Current Limit
+6.3.4 Thermal Shutdown
+Thermal shutdown protection disables the output when the junction temperature rises to approximately 170°C. 
+Disabling the device eliminates the power dissipated by the device, allowing the device to cool. When the 
+junction temperature cools to approximately 155°C, the output circuitry is again enabled. Depending on power 
+dissipation, thermal resistance, and ambient temperature, the thermal protection circuit may cycle on and off. 
+This cycling limits regulator dissipation, protecting the LDO from damage as a result of overheating.
+Activating the thermal shutdown feature usually indicates excessive power dissipation as a result of the product 
+of the (V IN – V OUT) voltage and the load current. For reliable operation limit junction temperature to 125°C, 
+maximum. To estimate the margin of safety in a complete design, increase the ambient temperature until the 
+thermal protection is triggered; use worst-case loads and signal conditions.
+The TPS746-Q1 internal protection circuitry protects against overload conditions but is not intended to be 
+activated in normal operation. Continuously running the TPS746-Q1 into thermal shutdown degrades device 
+reliability.
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+18 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 19 ---
+6.4 Device Functional Modes
+Table 6-1 shows the conditions that lead to the different modes of operation. See the Electrical Characteristics 
+table for parameter values.
+Table 6-1. Device Functional Mode Comparison
+OPERATING MODE
+PARAMETER
+VIN VEN IOUT TJ
+Normal operation VIN > VOUT(nom) + VDO and VIN > VIN(min) VEN > VEN(HI) IOUT < IOUT(max) TJ < TSD(shutdown)
+Dropout operation VIN(min) < VIN < VOUT(nom) + VDO VEN > VEN(HI) IOUT < IOUT(max) TJ < TSD(shutdown)
+Disabled
+(any true condition 
+disables the device)
+VIN < VUVLO VEN < VEN(LOW) Not applicable TJ > TSD(shutdown)
+6.4.1 Normal Operation
+The device regulates to the nominal output voltage when the following conditions are met:
+• The input voltage is greater than the nominal output voltage plus the dropout voltage (VOUT(nom) + VDO)
+• The output current is less than the current limit (IOUT < ICL)
+• The device junction temperature is less than the thermal shutdown temperature (TJ < TSD)
+• The enable voltage has previously exceeded the enable rising threshold voltage and has not yet decreased 
+to less than the enable falling threshold
+6.4.2 Dropout Operation
+If the input voltage is lower than the nominal output voltage plus the specified dropout voltage, but all other 
+conditions are met for normal operation, the device operates in dropout mode. In this mode, the output voltage 
+tracks the input voltage. During this mode, the transient performance of the device becomes significantly 
+degraded because the pass transistor is in the ohmic or triode region, and acts as a switch. Line or load 
+transients in dropout can result in large output-voltage deviations.
+When the device is in a steady dropout state (defined as when the device is in dropout, V IN < VOUT(NOM) + VDO, 
+directly after being in a normal regulation state, but not during startup), the pass transistor is driven into the 
+ohmic or triode region. When the input voltage returns to a value greater than or equal to the nominal output 
+voltage plus the dropout voltage (V OUT(NOM) + V DO), the output voltage can overshoot for a short period of time 
+while the device pulls the pass transistor back into the linear region.
+6.4.3 Disabled
+The output of the device can be shutdown by forcing the voltage of the enable pin to less than the maximum 
+EN pin low-level input voltage (see the Electrical Characteristics table). When disabled, the pass transistor is 
+turned off, internal circuits are shutdown, and the output voltage is actively discharged to ground by an internal 
+discharge circuit from the output to ground.
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 19
+Product Folder Links: TPS746-Q1
+
+--- PDF page 20 ---
+7 Application and Implementation
+Note
+Information in the following applications sections is not part of the TI component specification, 
+and TI does not warrant its accuracy or completeness. TI’s customers are responsible for 
+determining suitability of components for their purposes, as well as validating and testing their design 
+implementation to confirm system functionality.
+7.1 Application Information
+7.1.1 Adjustable Device Feedback Resistors
+Figure 7-1 shows that the output voltage of the TPS746P-Q1 can be adjusted from 0.55 V to 5.5 V by using a 
+resistor divider network.
+TPS746-Q1
+EN
+IN OUT
+VIN VOUT
+CIN COUT
+RPG*
+PG
+*Pull-up resistor not required 
+for push-pull option
+FB
+GND
+R1
+R2
+Cff
+Figure 7-1. Adjustable Operation
+The adjustable-version device requires external feedback divider resistors to set the output voltage. V OUT is set 
+using the feedback divider resistors, R1 and R2, according to the following equation:
+VOUT = VFB × (1 + R1 / R2) (2)
+To ignore the FB pin current error term in the V OUT equation, set the feedback divider current to 100x the FB pin 
+current listed in the Electrical Characteristics table. This setting provides the maximum feedback divider series 
+resistance, as shown in the following equation:
+R1 + R2 ≤ VOUT / (IFB × 100) (3)
+7.1.2 Input and Output Capacitor Selection
+The TPS746-Q1 requires an output capacitance of 0.47 µF or larger for stability. Use X5R- and X7R-type 
+ceramic capacitors because these capacitors have minimal variation in value and equivalent series resistance 
+(ESR) over temperature. When choosing a capacitor for a specific application, pay attention to the dc bias 
+characteristics for the capacitor. Higher output voltages cause a significant derating of the capacitor. For best 
+performance, the maximum recommended output capacitance is 220 µF.
+Although an input capacitor is not required for stability, good analog design practice is to connect a capacitor 
+from IN to GND. Some input supplies have a high impedance, thus placing the input capacitor on the input 
+supply helps reduce the input impedance. This capacitor counteracts reactive input sources and improves 
+transient response, input ripple, and PSRR. If the input supply has a high impedance over a large range of 
+frequencies, several input capacitors can be used in parallel to lower the impedance over frequency. Use a 
+higher-value capacitor if large, fast, rise-time load transients are anticipated, or if the device is located several 
+inches from the input power source.
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+20 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 21 ---
+7.1.3 Dropout Voltage
+The TPS746-Q1 uses a PMOS pass transistor to achieve low dropout. When (V IN – V OUT) is less than the 
+dropout voltage (V DO), the PMOS pass device is in the linear region of operation and the input-to-output 
+resistance is the R DS(ON) of the PMOS pass element. V DO scales approximately with output current because 
+the PMOS device behaves like a resistor in dropout mode. As with any linear regulator, PSRR and transient 
+response degrade as (VIN – VOUT) approaches dropout operation.
+7.1.4 Exiting Dropout
+Some applications have transients that place the LDO into dropout, such as slower ramps on V IN during start-up. 
+As with other LDOs, the output may overshoot on recovery from these conditions. A ramping input supply 
+causes an LDO to overshoot on start-up, as shown in Figure 7-2, when the slew rate and voltage levels are in 
+the correct range. Use an enable signal to avoid this condition.
+Input Voltage
+Output Voltage
+Output Voltage in 
+normal regulation.
+Dropout 
+VOUT = VIN - VDO
+VIN = VOUT(nom) + VDO
+Response time for 
+LDO to get back into 
+regulation. Load current discharges 
+output voltage.
+Voltage
+Time
+Figure 7-2. Start-Up Into Dropout
+Line transients out of dropout can also cause overshoot on the output of the regulator. These overshoots are 
+caused by the error amplifier having to drive the gate capacitance of the pass element and bring the gate back to 
+the correct voltage for proper regulation. Figure 7-3 illustrates what is happening internally with the gate voltage 
+and how overshoot can be caused during operation. When the LDO is placed in dropout, the gate voltage (VGS) 
+is pulled all the way down to ground to give the pass device the lowest on-resistance as possible. However, if 
+a line transient occurs when the device is in dropout, the loop is not in regulation and can cause the output to 
+overshoot until the loop responds and the output current pulls the output voltage back down into regulation. If 
+these transients are not acceptable, then continue to add input capacitance in the system until the transient is 
+slow enough to reduce the overshoot.
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 21
+Product Folder Links: TPS746-Q1
+
+--- PDF page 22 ---
+Figure 7-3. Line Transients From Dropout
+7.1.5 Reverse Current
+As with most LDOs, excessive reverse current can damage this device.
+Reverse current flows through the body diode on the pass element instead of the normal conducting channel. 
+At high magnitudes, this current flow degrades the long-term reliability of the device, as a result of one of the 
+following conditions:
+• Degradation caused by electromigration
+• Excessive heat dissipation
+• Potential for a latch-up condition
+Conditions where reverse current can occur are outlined in this section, all of which can exceed the absolute 
+maximum rating of VOUT > VIN + 0.3 V:
+• If the device has a large COUT and the input supply collapses with little or no load current
+• The output is biased when the input supply is not established
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+22 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 23 ---
+• The output is biased above the input supply
+If reverse current flow is expected in the application, external protection must be used to protect the device. 
+Figure 7-4 shows one approach of protecting the device.
+Device
+IN OUT
+GND
+ 
+COUT
+ 
+CIN
+Schottky Diode
+Internal Body Diode
+Figure 7-4. Example Circuit for Reverse Current Protection Using a Schottky Diode
+7.1.6 Power Dissipation (PD)
+Circuit reliability requires consideration of the device power dissipation, location of the circuit on the printed 
+circuit board (PCB), and correct sizing of the thermal plane. The PCB area around the regulator must have few 
+or no other heat-generating devices that cause added thermal stress.
+To first-order approximation, power dissipation in the regulator depends on the input-to-output voltage difference 
+and load conditions. Equation 4 calculates power dissipation (PD).
+PD = (VIN – VOUT) × IOUT (4)
+Note
+Power dissipation can be minimized, and therefore greater efficiency can be achieved, by correct 
+selection of the system voltage rails. For the lowest power dissipation use the minimum input voltage 
+required for correct output regulation.
+For devices with a thermal pad, the primary heat conduction path for the device package is through the thermal 
+pad to the PCB. Solder the thermal pad to a copper pad area under the device. This pad area must contain an 
+array of plated vias that conduct heat to additional copper planes for increased heat dissipation.
+The maximum power dissipation determines the maximum allowable ambient temperature (T A) for the device. 
+According to Equation 5, power dissipation and junction temperature are most often related by the junction-to-
+ambient thermal resistance (RθJA) of the combined PCB and device package and the temperature of the ambient 
+air (TA).
+TJ = TA + (RθJA × PD) (5)
+Thermal resistance (R θJA) is highly dependent on the heat-spreading capability built into the particular PCB 
+design, and therefore varies according to the total copper area, copper weight, and location of the planes. 
+The junction-to-ambient thermal resistance listed in the Thermal Information table is determined by the JEDEC 
+standard PCB and copper-spreading area, and is used as a relative measure of package thermal performance.
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 23
+Product Folder Links: TPS746-Q1
+
+--- PDF page 24 ---
+Figure 7-5 and Figure 7-6 show the functions of R θJA and ψJB versus copper area and thickness. These plots 
+are generated with a 101.6-mm × 101.6-mm × 1.6-mm PCB of two and four layers. For the four layer board, the 
+inner planes use 1-oz copper thickness. Outer layers are simulated with both 1-oz and 2-oz copper thickness. A 
+2 x 1 array of thermal vias of 300-µm drill diameter and 25-µm copper (Cu) plating is located beneath the thermal 
+pad of the device. The thermal vias connect the top layer, the bottom layer and, in the case of the 4-layer board, 
+the first inner GND plane. Each of the layers has a copper plane of equal area, as shown in Figure 7-7.
+Cu Area Per Layer (cm2)
+Thermal Resistance - RTJA (qC/W)
+0 10 20 30 40 50 60 70 80 90 100
+30
+40
+50
+60
+70
+80
+90
+100
+110
+120
+130
+140
+thet
+2 layer PCB, 1 oz copper
+2 layer PCB, 2 oz copper
+4 layer PCB, 1 oz copper
+4 layer PCB, 2 oz copper
+Figure 7-5. RθJA versus Cu Area for the WSON (DRV) Package
+Cu Area Per Layer (cm2)
+Thermal Resistance - <JB (qC/W)
+0 10 20 30 40 50 60 70 80 90 100
+20
+22
+24
+26
+28
+30
+32
+34
+36
+psyJ
+2 layer PCB, 1 oz copper
+2 layer PCB, 2 oz copper
+4 layer PCB, 1 oz copper
+4 layer PCB, 2 oz copper
+Figure 7-6. ψJB versus Cu Area for the WSON (DRV) Package
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+24 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 25 ---
+As shown in Figure 7-7, each of the layers has a copper plane of equal area.
+1-mm
+2-mm
+A
+A
+Buried plane and bottom layer Cu ground 
+planes are modeled with Area = A×A
+Figure 7-7. Board Parameters Used for Simulation
+For a more comprehensive study of how thermal resistance varies with copper area and thickness, see the An 
+Empirical Analysis of the Impact of Board Layout on LDO Thermal Performance  application note . As shown in 
+Figure 7-8, modifying board layout to be more thermally enhanced can lower the R θJA value from 80.3°C/W to 
+46.8°C/W or better.
+Figure 7-8. TPS746-Q1 (WSON) RθJA vs Board Layout
+7.1.7 Power-Good Function
+The power-good circuit monitors the voltage at the feedback pin to indicate the status of the output voltage. 
+When the output voltage falls below the PG threshold voltage (PG LTH), the PG pin open-drain output engages 
+and pulls the PG pin close to GND. When the output voltage exceeds PG HTH, the PG pin becomes high 
+impedance. The open-drain output requires a pullup resistor. By connecting a pullup resistor to an external 
+supply, any downstream device can receive power-good as a logic signal that can be used for sequencing. 
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 25
+Product Folder Links: TPS746-Q1
+
+--- PDF page 26 ---
+Additionally, the open-drain output can be tied to other open-drain outputs to implement AND logic. Make sure 
+that the external pullup supply voltage results in a valid logic signal for the receiving device. Using a pullup 
+resistor from 10 k Ω to 100 k Ω is recommended. The push-pull power-good output option does not require the 
+pullup resistor and instead has a high logic signal that correlates with the output voltage of the device. The 
+push-pull option is supported only for VOUT ≥ 1.0 V. Do not tie the push-pull output to other logic outputs.
+When using a feed-forward capacitor (C FF), the time constant for the LDO startup is increased whereas the 
+power-good output time constant stays the same, possibly resulting in an invalid status of the power-good 
+output. To avoid this issue, and to receive a valid PG output, make sure that the time constant of both the 
+LDO startup and the power-good output match, which can be done by adding a capacitor in parallel with the 
+power-good pullup resistor. For more information, see the Pros and Cons of Using a Feedforward Capacitor with 
+a Low-Dropout Regulator application note.
+The state of PG is only valid when the device operates above the minimum input voltage of the device and 
+power-good is asserted, regardless of the output voltage state when the input voltage falls below the UVLO 
+threshold minus the UVLO hysteresis. When the input voltage falls below approximately 0.8 V, there is not 
+enough gate drive voltage to keep the open-drain, power-good device turned on and the power-good output 
+pulled high. Connecting the power-good pullup resistor to the output voltage can help minimize this effect.
+7.1.8 Feed-Forward Capacitor (CFF)
+For the adjustable-voltage version device, a feed-forward capacitor (C FF) can be connected from the OUT pin 
+to the FB pin. C FF improves transient, noise, and PSRR performance, but is not required for regulator stability. 
+Recommended C FF values are listed in the Recommended Operating Conditions  table. A higher capacitance 
+CFF can be used; however, the startup time increases. For a detailed description of C FF tradeoffs, see the Pros 
+and Cons of Using a Feedforward Capacitor with a Low-Dropout Regulator application note.
+7.1.9 Start-Up Sequencing
+If VEN is greater than V UVLO rising (min), the input pin (IN) must sink 1 mA of current to avoid the device being 
+turned on with a floating input pin.
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+26 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 27 ---
+7.2 Typical Application
+Figure 7-9 shows the typical application circuit for the TPS746P-Q1. Input and output capacitances must be at 
+least 1 µF.
+TPS746-Q1
+EN
+IN OUT
+VIN VOUT
+CIN COUT
+RPG*
+PG
+*Pull-up resistor not required 
+for push-pull option
+FB
+GND
+R1
+R2
+Cff
+Figure 7-9. TPS746-Q1 Typical Application
+7.2.1 Design Requirements
+Use the parameters listed in Table 7-1 for typical linear regulator applications.
+Table 7-1. Design Parameters
+PARAMETER DESIGN REQUIREMENT
+Input voltage 3.8 V
+Output voltage 3.3 V, ±1%
+Input current 1.2 A (maximum)
+Output load 1-A DC
+Maximum ambient temperature 70°C
+7.2.2 Detailed Design Procedure
+Input and output capacitors are required to achieve the output voltage transient requirements. Capacitance 
+values of 2.2 µF are selected to give the maximum output capacitance in a small, low-cost package; see the 
+Input and Output Capacitor Selection section for details.
+Figure 7-1 illustrates the output voltage of the TPS746-Q1. Set the output voltage using the resistor divider; see 
+the Adjustable Device Feedback Resistors section for details.
+7.2.2.1 Input Current
+During normal operation, the input current to the LDO is approximately equal to the output current of the LDO. 
+During startup, the input current is higher as a result of the inrush current charging the output capacitor. Use 
+Equation 6 to calculate the current through the input.
+I =OUT(t)
+COUT OUT/c180dV (t)
+dt
+VOUT(t)
+RLOAD
++
+(6)
+where:
+• VOUT(t) is the instantaneous output voltage of the turn-on ramp
+• dVOUT(t) / dt is the slope of the VOUT ramp
+• RLOAD is the resistive load impedance
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 27
+Product Folder Links: TPS746-Q1
+
+--- PDF page 28 ---
+7.2.2.2 Thermal Dissipation
+The junction temperature can be determined using the junction-to-ambient thermal resistance (R θJA) and the 
+total power dissipation (P D). Use Equation 7 to calculate the power dissipation. Multiply P D by RθJA as Equation 
+8 shows and add the ambient temperature (TA) to calculate the junction temperature (TJ).
+PD = (IGND+ IOUT) × (VIN – VOUT) (7)
+TJ = RθJA × PD + TA (8)
+Calculate the maximum ambient temperature as Equation 9 shows if the (TJ(MAX)) value does not exceed 125°C. 
+Equation 10 calculates the maximum ambient temperature with a value of 109.85°C.
+TA(MAX) = TJ(MAX) – RθJA × PD (9)
+TA(MAX) = 150°C – 80.3°C/W × (3.8 V – 3.3 V) × (1 A) = 109.85°C (10)
+7.2.3 Application Curve
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+-10
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+10 100 1k 10k 100k 1M 10M
+ILOAD = 10 mA
+ILOAD = 100 mA
+ILOAD = 250 mA
+ILOAD = 500 mA
+ILOAD = 1 A
+VIN = 3.8 V, VOUT = 3.3 V, COUT = 2.2 µF
+Figure 7-10. PSRR vs Frequency and ILOAD 
+7.3 Power Supply Recommendations
+The TPS745-Q1 is designed to operate from an input voltage supply range from 1.5 V to 6.0 V. The input voltage 
+range provides adequate headroom in order for the device to have a regulated output. This input supply must 
+be well regulated. If the input supply is noisy, additional input capacitors with low ESR may help improve output 
+noise performance. Connect a low output impedance power supply directly to the IN pin of the TPS746-Q1.
+7.4 Layout
+7.4.1 Layout Guidelines
+• Place input and output capacitors as close to the device as possible.
+• Use copper planes for device connections in order to optimize thermal performance.
+• Place thermal vias around the device to distribute heat.
+• Place a tented thermal via directly beneath the thermal pad of the DRV or DRB package. An untented via 
+can wick solder or solder paste away from the thermal pad joint during the soldering process, leading to a 
+compromised solder joint on the thermal pad.
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+28 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 29 ---
+7.4.2 Layout Examples
+1
+2
+3
+6
+5
+4
+GND PLANE
+R1Cff
+COUT CIN
+R2
+RPG
+*
+Signal via to Pin1 *Pull-up resistor not required for push-pull option
+Figure 7-11. Layout Example for the DRV Package
+1
+2
+4
+8
+7
+5
+GND PLANE
+R1Cff
+COUT
+CIN
+R2
+RPG
+*
+Signal via to Pin1 *Pull-up resistor not required for push-pull option
+63
+Figure 7-12. Layout Example for the DRB package
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 29
+Product Folder Links: TPS746-Q1
+
+--- PDF page 30 ---
+8 Device and Documentation Support
+8.1 Device Support
+8.1.1 Device Nomenclature
+Table 8-1. Device Nomenclature (1) (2) 
+PRODUCT VOUT
+TPS746)xx(x)PvQWyyyzQ1
+xx(x) is the nominal output voltage. For output voltages with a resolution of 100 mV, two digits are used 
+in the ordering number; otherwise, three digits are used (for example, 28 = 2.8 V; 125 = 1.25 V; 01 = 
+adjustable).
+P indicates an active output discharge feature. All members of the TPS746 family will actively discharge 
+the output when the device is disabled.
+v indicates the topology of the power-good output and the timing associated with the power-good delay.
+• If unused, indicates an open-drain power-good output with a 150-µs delay.
+• If B, indicates an open-drain, power-good output with a 5-ms delay.
+• If C, indicates a push-pull, power-good output with a 150-µs delay.
+Q indicates that this device is a Grade-1 device in accordance with the AEC-Q100 standard.
+W indicates the package has wettable flanks.
+yyy is the package designator.
+z is the package quantity. R is for reel (3000 pieces).
+Q1 indicates that this device is an automotive grade (AEC-Q100) device.
+(1) For the most current package and ordering information see the Package Option Addendum at the end of this document, or visit the 
+device product folder on www.ti.com.
+(2) Output voltages from 0.65 V to 5.0 V in 50-mV increments are available. Contact the factory for details and availability.
+8.2 Documentation Support
+8.2.1 Related Documentation
+For related documentation see the following:
+• Texas Instruments, Pros and Cons of Using a Feedforward Capacitor with a Low-Dropout Regulator 
+application note
+• Texas Instruments, An Empirical Analysis of the Impact of Board Layout on LDO Thermal Performance 
+application note
+8.3 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. Click on 
+Notifications to register and receive a weekly digest of any product information that has changed. For change 
+details, review the revision history included in any revised document.
+8.4 Support Resources
+TI E2E ™ support forums  are an engineer's go-to source for fast, verified answers and design help — straight 
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do 
+not necessarily reflect TI's views; see TI's Terms of Use.
+8.5 Trademarks
+TI E2E™ is a trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+8.6 Electrostatic Discharge Caution
+This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled 
+with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may 
+be more susceptible to damage because very small parametric changes could cause the device not to meet its published 
+specifications.
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+ www.ti.com
+30 Submit Document Feedback Copyright © 2025 Texas Instruments Incorporated
+Product Folder Links: TPS746-Q1
+
+--- PDF page 31 ---
+8.7 Glossary
+TI Glossary This glossary lists and explains terms, acronyms, and definitions.
+9 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision C (May 2022) to Revision D (April 2025) Page
+• Added new VLO spec line for TPS74601PQWDRBRQ1................................................................................... 5
+Changes from Revision B (January 2021) to Revision C (May 2022) Page
+• Changed DRB RθJA from 62.0°C/W to 55.5°C/W and added Functional Safety Bullet...................................... 1
+• Changed WSON to VSON for DRB package throughout document.................................................................. 1
+• Updated thermal table to reflect correct values and package name.................................................................. 5
+10 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most 
+current data available for the designated devices. This data is subject to change without notice and revision of 
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+www.ti.com
+TPS746-Q1
+SBVS358D – JUNE 2018 – REVISED APRIL 2025
+Copyright © 2025 Texas Instruments Incorporated Submit Document Feedback 31
+Product Folder Links: TPS746-Q1
+
+--- PDF page 32 ---
+PACKAGE OPTION ADDENDUM
+www.ti.com 7-Nov-2025
+PACKAGING INFORMATION
+Orderable part number Status
+(1)
+Material type
+(2)
+Package | Pins Package qty | Carrier RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C) Part marking
+(6)
+TPS74601PBQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes Call TI Level-1-260C-UNLIM -40 to 125 1S46
+TPS74601PBQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes Call TI Level-1-260C-UNLIM -40 to 125 1S46
+TPS74601PCQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes Call TI Level-1-260C-UNLIM -40 to 125 1OZ6
+TPS74601PCQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes Call TI Level-1-260C-UNLIM -40 to 125 1OZ6
+TPS74601PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74601P
+TPS74601PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74601P
+TPS74601PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1OW6
+TPS74601PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1OW6
+TPS74610PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74610P
+TPS74610PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74610P
+TPS74610PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SG6
+TPS74610PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SG6
+TPS746115PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 746115
+TPS746115PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 746115
+TPS74611PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74611P
+TPS74611PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74611P
+TPS74611PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SH6
+TPS74611PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SH6
+TPS746125PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 746125
+TPS746125PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 746125
+TPS74612PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74612P
+TPS74612PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74612P
+TPS74612PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SI6
+TPS74612PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SI6
+TPS746135PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 746135
+TPS746135PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 746135
+TPS74613PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74613P
+TPS74613PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74613P
+TPS74615PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74615P
+Addendum-Page 1
+
+--- PDF page 33 ---
+PACKAGE OPTION ADDENDUM
+www.ti.com 7-Nov-2025
+Orderable part number Status
+(1)
+Material type
+(2)
+Package | Pins Package qty | Carrier RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C) Part marking
+(6)
+TPS74615PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74615P
+TPS74615PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SJ6
+TPS74615PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SJ6
+TPS74617PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74617P
+TPS74617PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74617P
+TPS74618PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74618P
+TPS74618PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74618P
+TPS74618PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SK6
+TPS74618PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SK6
+TPS74625PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74625P
+TPS74625PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74625P
+TPS74625PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SL6
+TPS74625PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SL6
+TPS74628PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SM6
+TPS74628PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SM6
+TPS74629PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SN6
+TPS74629PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1SN6
+TPS74630PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74630P
+TPS74630PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74630P
+TPS74633PCQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes Call TI Level-1-260C-UNLIM -40 to 125 1P16
+TPS74633PCQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes Call TI Level-1-260C-UNLIM -40 to 125 1P16
+TPS74633PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74633P
+TPS74633PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74633P
+TPS74633PQWDRVRQ1 Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1OX6
+TPS74633PQWDRVRQ1.A Active Production WSON (DRV) | 6 3000 | LARGE T&R Yes SN Level-1-260C-UNLIM -40 to 125 1OX6
+TPS74634PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74634P
+TPS74634PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74634P
+TPS74650PQWDRBRQ1 Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74650P
+TPS74650PQWDRBRQ1.A Active Production SON (DRB) | 8 3000 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 125 74650P
+ 
+(1) Status:  For more details on status, see our product life cycle.
+Addendum-Page 2
+
+--- PDF page 34 ---
+PACKAGE OPTION ADDENDUM
+www.ti.com 7-Nov-2025
+ 
+(2) Material type:  When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+ 
+(3) RoHS values:  Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+ 
+(4) Lead finish/Ball material:  Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+ 
+(5) MSL rating/Peak reflow:  The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+ 
+(6) Part marking:  There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+ 
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+ 
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+ 
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+ 
+ OTHER QUALIFIED VERSIONS OF TPS746-Q1 :
+• Catalog : TPS746
+ NOTE: Qualified Version Definitions:
+• Catalog - TI's standard catalog product
+Addendum-Page 3
+
+--- PDF page 35 ---
+PACKAGE MATERIALS INFORMATION
+  
+www.ti.com 23-Jun-2023
+TAPE AND REEL INFORMATION
+Reel Width (W1)
+REEL DIMENSIONS
+A0B0K0WDimension designed to accommodate the component lengthDimension designed to accommodate the component thicknessOverall width of the carrier tapePitch between successive cavity centersDimension designed to accommodate the component width
+TAPE DIMENSIONSK0 P1B0WA0Cavity
+QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+Pocket QuadrantsSprocket HolesQ1Q1Q2Q2Q3Q3Q4Q4User Direction of Feed
+P1ReelDiameter
+ 
+*All dimensions are nominal
+Device Package
+Type
+Package
+Drawing
+Pins SPQ Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+TPS74601PBQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74601PCQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74601PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74601PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74610PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74610PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS746115PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74611PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74611PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS746125PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74612PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74612PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS746135PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74613PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74615PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74615PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+Pack Materials-Page 1
+
+--- PDF page 36 ---
+PACKAGE MATERIALS INFORMATION
+  
+www.ti.com 23-Jun-2023
+Device Package
+Type
+Package
+Drawing
+Pins SPQ Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+TPS74617PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74618PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74618PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74625PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74625PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74628PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74629PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74630PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74633PCQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74633PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74633PQWDRVRQ1 WSON DRV 6 3000 180.0 8.4 2.2 2.2 1.2 4.0 8.0 Q2
+TPS74634PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+TPS74650PQWDRBRQ1 SON DRB 8 3000 330.0 12.4 3.3 3.3 1.1 8.0 12.0 Q2
+Pack Materials-Page 2
+
+--- PDF page 37 ---
+PACKAGE MATERIALS INFORMATION
+  
+www.ti.com 23-Jun-2023
+TAPE AND REEL BOX DIMENSIONS
+Width (mm)
+W LH
+ 
+*All dimensions are nominal
+Device Package Type Package Drawing Pins SPQ Length (mm) Width (mm) Height (mm)
+TPS74601PBQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74601PCQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74601PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74601PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74610PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74610PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS746115PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74611PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74611PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS746125PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74612PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74612PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS746135PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74613PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74615PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74615PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74617PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74618PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+Pack Materials-Page 3
+
+--- PDF page 38 ---
+PACKAGE MATERIALS INFORMATION
+  
+www.ti.com 23-Jun-2023
+Device Package Type Package Drawing Pins SPQ Length (mm) Width (mm) Height (mm)
+TPS74618PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74625PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74625PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74628PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74629PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74630PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74633PCQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74633PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74633PQWDRVRQ1 WSON DRV 6 3000 200.0 183.0 25.0
+TPS74634PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+TPS74650PQWDRBRQ1 SON DRB 8 3000 367.0 367.0 35.0
+Pack Materials-Page 4
+
+--- PDF page 39 ---
+GENERIC PACKAGE VIEW
+Images above are just a representation of the package family, actual package may vary.
+Refer to the product data sheet for package details.
+DRV 6 WSON - 0.8 mm max height
+PLASTIC SMALL OUTLINE - NO LEAD
+4206925/F
+
+--- PDF page 40 ---
+AA
+www.ti.com
+PACKAGE OUTLINE
+C
+6X 0.35
+0.25
+1.6 0.1
+6X 0.35
+0.25
+2X
+1.3
+0.9 0.1
+4X 0.65
+0.8 MAX
+0.05
+0.00
+0.1 MIN
+B 2.1
+1.9
+A
+2.1
+1.9
+0.1 MIN
+SIDE WALL
+WETTABLE FLANK
+(0.2) TYP
+0.08 MAX
+WSON - 0.8 mm max heightDRV0006C
+PLASTIC SMALL OUTLINE - NO LEAD
+4223939/C   06/2026
+PIN 1 INDEX AREA
+SEATING PLANE
+0.08 C
+1
+3
+4
+6
+(OPTIONAL)
+PIN 1 ID
+0.1 C A B
+0.05 C
+THERMAL PAD
+EXPOSED
+7
+NOTES:
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M. 
+2. This drawing is subject to change without notice. 
+3. Minimum 0.1 mm solder wetting on pin side wall. Available for wettable flank version only.
+SCALE  5.500
+ A-A  40.000
+SECTION A-A
+OPTIONAL: SIDE WALL PIN DETAIL
+TYPICAL
+SCALE  40.000
+OPTIONAL: SIDE WALL PIN DETAIL
+NOTE 3
+
+--- PDF page 41 ---
+www.ti.com
+EXAMPLE BOARD LAYOUT
+0.07 MIN
+ALL AROUND
+0.07 MAX
+ALL AROUND
+4X (0.65)
+(1.9)
+6X (0.3)
+6X (0.5)
+(R0.05) TYP
+(1.1)
+(1.6)
+(0.9)
+( 0.2) TYP
+VIA
+WSON - 0.8 mm max heightDRV0006C
+PLASTIC SMALL OUTLINE - NO LEAD
+4223939/C   06/2026
+SYMM
+1
+3 4
+6
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE:25X
+7
+NOTES: (continued)
+ 
+4. For more information, see Texas Instruments literature number SLUA271 (www.ti.com/lit/slua271).
+5. Vias are optional depending on application, refer to device data sheet. If any vias are implemented, refer to their locations shown
+    on this view. It is recommended that vias under paste be filled, plugged or tented.
+SOLDER MASK
+OPENING
+SOLDER MASK
+METAL UNDER
+SOLDER MASK
+DEFINED
+EXPOSED
+METAL
+METALSOLDER MASK
+OPENING SOLDER MASK DETAILS
+NON SOLDER MASK
+DEFINED
+(PREFERRED)
+EXPOSED
+METAL
+
+--- PDF page 42 ---
+www.ti.com
+EXAMPLE STENCIL DESIGN
+6X (0.3)
+6X (0.5)
+4X (0.65)
+(1.9)
+(R0.05) TYP
+(0.9)
+(0.7)
+(0.45)
+WSON - 0.8 mm max heightDRV0006C
+PLASTIC SMALL OUTLINE - NO LEAD
+4223939/C   06/2026
+NOTES: (continued)
+ 
+6. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations. 
+ 
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+ 
+EXPOSED PAD #7:
+88% PRINTED SOLDER COVERAGE BY AREA UNDER PACKAGE
+SCALE:30X
+SYMM
+1
+3 4
+6
+SYMM
+METAL
+7
+
+--- PDF page 43 ---
+
+
+--- PDF page 44 ---
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. The package thermal pad must be soldered to the printed circuit board for optimal thermal and mechanical performance.
+PACKAGE OUTLINE
+4225036/A   06/2019
+www.ti.com
+VSON - 1 mm max height
+PLASTIC QUAD FLAT PACK- NO LEAD
+DRB0008J
+A
+0.08 C
+0.1 C A B
+0.05 C
+B
+SYMM
+SYMM
+PIN 1 INDEX AREA
+3.1
+2.9
+3.1
+2.9
+1 MAX
+0.05
+0.00
+SEATING PLANE
+C
+SECTION A-A
+TYPICAL
+(0.13)
+0.1 MIN
+1.75
+1.55
+(0.2) TYP
+(0.19)
+8X 0.36
+0.26
+2.5
+2.3
+6X 0.65
+1.95
+8X 0.5
+0.3
+PIN 1 ID
+(OPTIONAL)
+1
+4
+8
+5
+9
+
+--- PDF page 45 ---
+NOTES: (continued)
+4. This package is designed to be soldered to a thermal pad on the board. For more information, see Texas Instruments literature
+number SLUA271 (www.ti.com/lit/slua271).
+5. Vias are optional depending on application, refer to device data sheet. If any vias are implemented, refer to their locations shown
+          on this view. It is recommended that vias under paste be filled, plugged or tented.
+EXAMPLE BOARD LAYOUT
+4225036/A   06/2019
+www.ti.com
+VSON - 1 mm max heightDRB0008J
+PLASTIC QUAD FLAT PACK- NO LEAD
+SYMM
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 20X
+SOLDER MASK DETAILS
+NON- SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK
+DEFINED
+0.07 MAX
+ALL AROUND
+EXPOSED METAL
+METAL
+SOLDER MASK
+OPENING
+0.07 MIN
+ALL AROUND
+EXPOSED METAL
+SOLDER MASK
+OPENING
+METAL
+(1.65)
+(2.4)
+(2.8)
+(0.95)
+(0.575)
+8X (0.6)
+8X (0.31)
+6X (0.65)
+(1.95)
+1
+9
+4 5
+8
+(R0.05) TYP
+(Ø 0.2) VIA
+TYP
+
+--- PDF page 46 ---
+NOTES: (continued)
+6.  Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+design recommendations.
+EXAMPLE STENCIL DESIGN
+4225036/A   06/2019
+www.ti.com
+VSON - 1 mm max heightDRB0008J
+PLASTIC QUAD FLAT PACK- NO LEAD
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+EXPOSED PAD
+81% PRINTED COVERAGE BY AREA
+SCALE: 20X
+SYMM
+SYMM
+2X
+(1.51)
+2X
+(1.06)
+(2.8)
+(0.63)
+8X (0.6)
+8X (0.31)
+6X (0.65)
+(1.95)
+1
+4 5
+8
+(R0.05) TYP
+9
+METAL
+TYP
+
+--- PDF page 47 ---
+IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE 
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS” 
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY 
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD 
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate 
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable 
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an 
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license 
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully 
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on 
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable 
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products 
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+Copyright © 2026, Texas Instruments Incorporated
+Last updated 10/2025

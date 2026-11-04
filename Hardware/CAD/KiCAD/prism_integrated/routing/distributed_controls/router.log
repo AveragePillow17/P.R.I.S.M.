@@ -1,0 +1,25 @@
+2026-10-31 06:58:52.194 INFO   [604079] Loading board file 'stage.dsn'...
+Read: Success
+CLASS default ignored=true
+CLASS LMS_DIGITAL ignored=true
+CLASS POWER ignored=true
+CLASS DDR40_PRELIM ignored=true
+CLASS RF50_PRELIM ignored=true
+CLASS USB90_PRELIM ignored=true
+CLASS CONTROL_REVIEW ignored=false
+2026-10-31 06:59:04.892 WARN   Design Warning: Board has 379 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 379 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 379 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#5206 [net GND] <-> FixedVia#4673 [net GND]
+          - FixedVia#5206 [net GND] <-> FixedVia#4673 [net GND]
+          - FixedVia#5206 [net GND] <-> FixedVia#4673 [net GND]
+          - FixedVia#5206 [net GND] <-> FixedVia#4673 [net GND]
+          - FixedVia#5206 [net GND] <-> FixedVia#4673 [net GND]
+          ... and 374 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 379 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-10-31 06:59:04.938 INFO   [604079] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=23.
+2026-10-31 06:59:29.973 INFO   [604079] Auto-routing stage started on board '157bb3a9ff1fe104d485754e32d9ef96' with baseline score 316.31 for 758 unrouted items.
+2026-10-31 07:04:27.022 INFO   [604079] Auto-routing pass #1 on board '157bb3a9ff1fe104d485754e32d9ef96' was completed in 284.64 seconds with score 370.49 (683 unrouted and 379 violations).
+Saved Hardware/CAD/KiCAD/prism_integrated/routing/distributed_controls/stage.ses

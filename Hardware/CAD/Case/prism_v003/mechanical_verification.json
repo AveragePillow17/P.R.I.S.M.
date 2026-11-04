@@ -1,0 +1,251 @@
+{
+  "status": "FIT PROTOTYPE; partial component models and nominal envelopes, not physical fit certification",
+  "coordinates": {
+    "plan_to_cad": "x=x; y=case_depth-y; z=z",
+    "kicad_step_translation_mm": [
+      5,
+      133,
+      32
+    ]
+  },
+  "parts": {
+    "base": {
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 152975.65,
+      "print_size_mm": [
+        214.0,
+        138.0,
+        47.0
+      ],
+      "mesh_closed": true,
+      "facets": 18836
+    },
+    "lid": {
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 61236.11,
+      "print_size_mm": [
+        214.0,
+        138.0,
+        12.0
+      ],
+      "mesh_closed": true,
+      "facets": 8720
+    },
+    "display_clamp_left": {
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 838.27,
+      "print_size_mm": [
+        10.0,
+        51.0,
+        2.0
+      ],
+      "mesh_closed": true,
+      "facets": 1076
+    },
+    "display_clamp_right": {
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 924.79,
+      "print_size_mm": [
+        10.0,
+        51.0,
+        2.0
+      ],
+      "mesh_closed": true,
+      "facets": 1044
+    },
+    "battery_cradle": {
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 21795.48,
+      "print_size_mm": [
+        100.0,
+        79.0,
+        9.4
+      ],
+      "mesh_closed": true,
+      "facets": 3500
+    },
+    "fit_coupon": {
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 4089.49,
+      "print_size_mm": [
+        55.0,
+        25.0,
+        11.0
+      ],
+      "mesh_closed": true,
+      "facets": 5056
+    }
+  },
+  "intersections": [
+    {
+      "a": "base",
+      "b": "PCB_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "base",
+      "b": "BATTERY_PACK_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "lid",
+      "b": "PCB_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "lid",
+      "b": "DISPLAY_GLASS_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "battery_cradle",
+      "b": "BATTERY_PACK_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "ENCODER_1_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "ENCODER_2_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "lid",
+      "b": "ENCODER_1_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "lid",
+      "b": "ENCODER_2_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "base",
+      "b": "SMA_1_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "SMA_1_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "base",
+      "b": "SMA_2_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "SMA_2_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "base",
+      "b": "SMA_3_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "SMA_3_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "base",
+      "b": "SMA_4_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "SMA_4_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "base",
+      "b": "SMA_5_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "DISPLAY_REAR_ENVELOPE",
+      "b": "SMA_5_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "base",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "lid",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "battery_cradle",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "BATTERY_PACK_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "DISPLAY_REAR_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "DISPLAY_GLASS_ENVELOPE",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "display_clamp_left",
+      "intersection_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "PCB_WITH_AVAILABLE_MODELS",
+      "b": "display_clamp_right",
+      "intersection_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "all_meshes_closed": true,
+  "nominated_clearances_pass": true
+}
